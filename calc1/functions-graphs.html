@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculus 1 readiness: function notation, difference quotients, domain, transformations, piecewise functions, composition, and inverses.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#241c16">
+<title>Functions, Domain &amp; Transformations · Pre-Calculus Review</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+(function () {
+  var framed = false;
+  try { framed = window.self !== window.top; } catch (err) { framed = true; }
+  if (framed || /(?:^|[?&])embed=1(?:&|$)/.test(location.search)) {
+    document.documentElement.classList.add("is-embedded");
+  }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+        <path d="M16 5.5v21M5.5 16h21" stroke="currentColor" stroke-width="1.2"></path>
+        <circle cx="22.2" cy="9.8" r="2" fill="currentColor"></circle>
+      </svg>
+      <span>
+        <span class="brand-kicker">Moorpark College</span>
+        <span class="brand-name">Pre-Calculus Review</span>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="Site">
+      <a href="../index.html">Course hub</a>
+      <a href="../canvas-embeds.html">For instructors</a>
+    </nav>
+  </div>
+</header>
+<div class="embed-bar">
+  <a class="embed-back" href="../index.html"><span aria-hidden="true">← </span>Course hub</a>
+  <span class="embed-title">Functions, Domain &amp; Transformations</span>
+</div>
+<noscript>
+  <style>.reveal { grid-template-rows: 1fr !important; }</style>
+  <p class="noscript">JavaScript is off, so formulas stay in plain text and every hint and solution is open.</p>
+</noscript>
+<main id="main" class="narrow">
+  <nav class="track-nav" aria-label="Calculus 1 modules">
+    <a href="algebra-factoring.html" title="Algebra, Factoring and Exponents">1 · Algebra</a>
+    <a href="functions-graphs.html" aria-current="page" title="Functions, Domain and Transformations">2 · Functions</a>
+    <a href="exponentials-logs.html" title="Exponentials and Logarithms">3 · Exp &amp; logs</a>
+    <a href="trigonometry.html" title="Trigonometry and the Unit Circle">4 · Trig</a>
+    <a href="lines-limits-prep.html" title="Lines, Rates of Change and Limits Prep">5 · Lines &amp; limits</a>
+  </nav>
+  <article>
+    <header class="module-hero">
+      <p class="eyebrow">Calculus 1 Readiness · Module 2 of 5</p>
+      <h1>Functions, Domain &amp; Transformations</h1>
+      <p class="lede">Read a function carefully: what goes in, what comes out, where it is defined, and how the graph moved.</p>
+    </header>
+
+    <aside class="callout callout-why">
+      <h2>Why this matters in Calculus 1</h2>
+      <p>The derivative is itself a function. You will build it from the difference quotient</p>
+      \[
+      \frac{f(x+h)-f(x)}{h}
+      \]
+      <p>and you will need \(f(x+h)\) to mean “the same recipe, with \(x+h\) in place of \(x\).” Composition is the chain rule’s input. Inverses show up when you undo a function or read an inverse graph. Domain restrictions tell you where a derivative is even allowed to exist.</p>
+    </aside>
+
+    <section id="concepts" aria-labelledby="concepts-heading">
+      <h2 id="concepts-heading">Concept review</h2>
+      <div class="concept-copy">
+        <p>\(f(a)\) means substitute \(a\) for the input. \(f(x+h)\) is not \(f(x)+h\), and it is not \(f(x)+f(h)\) in general.</p>
+        <p>The domain is the set of allowed inputs. In this course, start from all real numbers and remove values that break the formula:</p>
+        <ul>
+          <li>A denominator cannot be \(0\).</li>
+          <li>An even root needs a nonnegative inside.</li>
+          <li>A logarithm needs a positive argument. \(\ln x\) is defined for \(x&gt;0\), not at \(0\).</li>
+        </ul>
+        <p>Parent functions worth knowing cold: \(y=x\), \(y=x^{2}\), \(y=x^{3}\), \(y=\sqrt{x}\), \(y=|x|\), \(y=\dfrac{1}{x}\), and \(y=e^{x}\). Transformations move and stretch those shapes. Apply inside changes (to \(x\)) before you read the graph, and remember that \(f(x-h)\) shifts right when \(h&gt;0\).</p>
+        <p>A piecewise function uses different formulas on different parts of the domain. Read the condition before you substitute.</p>
+        <p>Composition \((f\circ g)(x)=f(g(x))\) means do \(g\) first. An inverse \(f^{-1}\) undoes \(f\): \(f(f^{-1}(x))=x\) on the right domains. The inverse is not \(1/f(x)\). Its graph is the original reflected across \(y=x\).</p>
+      </div>
+      <h3>Key formulas</h3>
+      <ul class="formula-list">
+        <li>
+          <span class="formula-name">Difference quotient</span>
+          <span class="formula-math">\( \dfrac{f(x+h)-f(x)}{h} \), \( h\neq 0 \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Vertical shift</span>
+          <span class="formula-math">\( f(x)+k \) moves up \(k\) when \(k&gt;0\)</span>
+        </li>
+        <li>
+          <span class="formula-name">Horizontal shift</span>
+          <span class="formula-math">\( f(x-h) \) moves right \(h\) when \(h&gt;0\)</span>
+        </li>
+        <li>
+          <span class="formula-name">Vertical stretch and reflection</span>
+          <span class="formula-math">\( af(x) \): stretch by \(|a|\); reflect across the \(x\)-axis if \(a&lt;0\)</span>
+        </li>
+        <li>
+          <span class="formula-name">Composition</span>
+          <span class="formula-math">\( (f\circ g)(x)=f(g(x)) \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Inverse check</span>
+          <span class="formula-math">\( f(f^{-1}(x))=x \) and \( f^{-1}(f(x))=x \)</span>
+        </li>
+      </ul>
+    </section>
+
+    <aside class="callout callout-mistakes">
+      <h2>Common mistakes to watch for</h2>
+      <ul>
+        <li><strong>Dropping the endpoint of a root.</strong> \(\sqrt{x-2}\) is defined at \(x=2\). The domain is \([2,\infty)\), not \((2,\infty)\).</li>
+        <li><strong>Expanding \(f(x+h)\) too early.</strong> If \(f(x)=x^{2}\), then \(f(x+h)=(x+h)^{2}=x^{2}+2xh+h^{2}\), not \(x^{2}+h^{2}\).</li>
+        <li><strong>Shift direction.</strong> \(y=\sqrt{x+2}\) moves left \(2\). The sign inside is the opposite of the direction people expect.</li>
+        <li><strong>Composition order.</strong> \(f(g(x))\) and \(g(f(x))\) are different functions unless you have checked that they agree.</li>
+        <li><strong>Reciprocal versus inverse.</strong> \(f^{-1}(x)\) undoes \(f\). \(\dfrac{1}{f(x)}\) is the reciprocal, sometimes written \([f(x)]^{-1}\).</li>
+      </ul>
+    </aside>
+
+    <section id="examples" aria-labelledby="examples-heading">
+      <h2 id="examples-heading">Worked examples</h2>
+
+      <article class="example">
+        <h3>Example 1 — Simplify a difference quotient</h3>
+        <p>Let \(f(x)=x^{2}-3x\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
+        <ol class="steps">
+          <li>\(f(x+h)=(x+h)^{2}-3(x+h)=x^{2}+2xh+h^{2}-3x-3h\).</li>
+          <li>Subtract \(f(x)=x^{2}-3x\): the \(x^{2}\) and \(-3x\) cancel, leaving \(2xh+h^{2}-3h\).</li>
+          <li>Divide by \(h\): \(\dfrac{h(2x+h-3)}{h}=2x+h-3\), for \(h\neq 0\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( 2x+h-3 \), for \( h\neq 0 \). The \(h\) that remains is what a later limit sends to \(0\), leaving the derivative \(2x-3\).</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 2 — Domain with a root and a denominator</h3>
+        <p>Find the domain of \( f(x)=\dfrac{\sqrt{4-x}}{x-1} \).</p>
+        <ol class="steps">
+          <li>The square root requires \(4-x\ge 0\), so \(x\le 4\). The endpoint \(x=4\) is allowed.</li>
+          <li>The denominator requires \(x\neq 1\).</li>
+          <li>Both conditions must hold, so remove \(1\) from \((-\infty,4]\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( (-\infty,1)\cup(1,4] \).</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 3 — Transformations and a piecewise function</h3>
+        <p><strong>Part A.</strong> Describe the graph of \(y=-2(x-3)^{2}+1\) starting from \(y=x^{2}\).</p>
+        <ol class="steps">
+          <li>Replace \(x\) with \(x-3\): shift right \(3\).</li>
+          <li>Multiply by \(-2\): reflect across the \(x\)-axis and stretch vertically by \(2\). The parabola opens downward.</li>
+          <li>Add \(1\): shift up \(1\). The vertex is \((3,1)\).</li>
+        </ol>
+        <p><strong>Part B.</strong> Evaluate the piecewise function at the indicated inputs.</p>
+        \[
+        f(x)=\begin{cases} x+1 &amp; x\lt 0 \\ x^{2} &amp; x\ge 0 \end{cases}
+        \]
+        <ol class="steps">
+          <li>\(x=-2\) satisfies \(x&lt;0\), so use \(x+1\): \(f(-2)=-1\).</li>
+          <li>\(x=0\) satisfies \(x\ge 0\), so use \(x^{2}\): \(f(0)=0\).</li>
+          <li>\(x=3\) also uses \(x^{2}\): \(f(3)=9\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> The parabola opens down with vertex \((3,1)\). For the piecewise function, \(f(-2)=-1\), \(f(0)=0\), and \(f(3)=9\).</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 4 — Composition and an inverse</h3>
+        <p>Let \(f(x)=3x-5\) and \(g(x)=x^{2}\). Find \((f\circ g)(x)\), \((g\circ f)(x)\), and \(f^{-1}(x)\).</p>
+        <ol class="steps">
+          <li>\((f\circ g)(x)=f(x^{2})=3x^{2}-5\).</li>
+          <li>\((g\circ f)(x)=g(3x-5)=(3x-5)^{2}\).</li>
+          <li>To invert \(f\), set \(y=3x-5\), swap, and solve: \(x=3y-5\) gives \(y=\dfrac{x+5}{3}\).</li>
+          <li>Check: \(f\!\left(\dfrac{x+5}{3}\right)=3\cdot\dfrac{x+5}{3}-5=x\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( (f\circ g)(x)=3x^{2}-5 \), \( (g\circ f)(x)=(3x-5)^{2} \), and \( f^{-1}(x)=\dfrac{x+5}{3} \).</p>
+      </article>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-heading">
+      <h2 id="practice-heading">Quick self-check</h2>
+      <p>Try these before you open a solution. Nothing is submitted.</p>
+
+      <div class="problem">
+        <h3>Problem 1</h3>
+        <p>Let \(f(x)=\dfrac{1}{x}\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="fn-h1" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Write \(f(x+h)=\dfrac{1}{x+h}\). Combine \(\dfrac{1}{x+h}-\dfrac{1}{x}\) over the common denominator \(x(x+h)\) before you divide by \(h\).</p></div></div>
+        </div>
+        <div class="reveal" id="fn-s1" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution">
+            <p>\(\dfrac{1}{x+h}-\dfrac{1}{x}=\dfrac{x-(x+h)}{x(x+h)}=\dfrac{-h}{x(x+h)}\).</p>
+            <p>Divide by \(h\): \(\dfrac{-h}{hx(x+h)}=-\dfrac{1}{x(x+h)}\).</p>
+            <p><strong>Answer:</strong> \( -\dfrac{1}{x(x+h)} \), for \( h\neq 0 \), \( x\neq 0 \), and \( x\neq -h \).</p>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 2</h3>
+        <p>Find the domain of \( \sqrt{x-1}+\ln(5-x) \).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="fn-h2" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>The root includes its endpoint. The log excludes its endpoint. Write both inequalities, then intersect them.</p></div></div>
+        </div>
+        <div class="reveal" id="fn-s2" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution">
+            <p>Root: \(x-1\ge 0\), so \(x\ge 1\). Log: \(5-x&gt;0\), so \(x&lt;5\).</p>
+            <p><strong>Answer:</strong> \( [1,5) \). The value \(1\) is included because \(\sqrt{0}=0\). The value \(5\) is excluded because \(\ln 0\) is undefined.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 3</h3>
+        <p>Describe how the graph of \(y=\sqrt{x+2}-3\) is obtained from \(y=\sqrt{x}\), and name the new starting point.</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="fn-h3" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Inside “\(x+2\)” is a horizontal shift. The “\(-3\)” is vertical. The parent square root starts at \((0,0)\).</p></div></div>
+        </div>
+        <div class="reveal" id="fn-s3" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution">
+            <p>Shift left \(2\) and down \(3\). The point \((0,0)\) moves to \((-2,-3)\). The domain is \([-2,\infty)\).</p>
+            <p><strong>Answer:</strong> left \(2\), down \(3\), starting point \((-2,-3)\).</p>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 4</h3>
+        <p>Let \(f(x)=x-4\) and \(g(x)=x^{2}\). Compute \((f\circ g)(3)\) and \((g\circ f)(3)\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="fn-h4" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>The function closest to the \(3\) acts first. For \(f\circ g\), square first. For \(g\circ f\), subtract \(4\) first.</p></div></div>
+        </div>
+        <div class="reveal" id="fn-s4" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution">
+            <p>\(g(3)=9\) and \(f(9)=5\), so \((f\circ g)(3)=5\).</p>
+            <p>\(f(3)=-1\) and \(g(-1)=1\), so \((g\circ f)(3)=1\).</p>
+            <p><strong>Answer:</strong> \( 5 \) and \( 1 \). Order changes the value.</p>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 5</h3>
+        <p>Find \(f^{-1}(x)\) if \( f(x)=\dfrac{x+1}{4} \).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="fn-h5" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Set \(y=\dfrac{x+1}{4}\), swap \(x\) and \(y\), then solve for \(y\). Check by composing.</p></div></div>
+        </div>
+        <div class="reveal" id="fn-s5" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution">
+            <p>From \(x=\dfrac{y+1}{4}\), multiply by \(4\) to get \(4x=y+1\), so \(y=4x-1\).</p>
+            <p>Check: \(f(4x-1)=\dfrac{(4x-1)+1}{4}=x\).</p>
+            <p><strong>Answer:</strong> \( f^{-1}(x)=4x-1 \).</p>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Module sequence">
+      <a class="pager-link" href="algebra-factoring.html">
+        <span class="pager-kicker">Previous</span>
+        <span class="pager-title">Algebra, Factoring &amp; Exponents</span>
+      </a>
+      <a class="pager-link pager-next" href="exponentials-logs.html">
+        <span class="pager-kicker">Next</span>
+        <span class="pager-title">Exponentials &amp; Logarithms</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy">Pre-Calculus Review for Moorpark College calculus students. This site is static: it does not collect names, scores, or analytics. Math is typeset in your browser with KaTeX.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../index.html">Course hub</a>
+      <a href="../canvas-embeds.html">For instructors</a>
+    </nav>
+  </div>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="../js/site.js"></script>
+</body>
+</html>
