@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Copy-ready Canvas Lite iframe snippets for the Moorpark College Pre-Calculus Review site.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#241c16">
+<title>Canvas embed guide · Pre-Calculus Review</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+(function () {
+  var framed = false;
+  try { framed = window.self !== window.top; } catch (err) { framed = true; }
+  if (framed || /(?:^|[?&])embed=1(?:&|$)/.test(location.search)) {
+    document.documentElement.classList.add("is-embedded");
+  }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+        <path d="M16 5.5v21M5.5 16h21" stroke="currentColor" stroke-width="1.2"></path>
+        <circle cx="22.2" cy="9.8" r="2" fill="currentColor"></circle>
+      </svg>
+      <span>
+        <span class="brand-kicker">Moorpark College</span>
+        <span class="brand-name">Pre-Calculus Review</span>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="Site">
+      <a href="index.html">Course hub</a>
+      <a href="canvas-embeds.html" aria-current="page">For instructors</a>
+    </nav>
+  </div>
+</header>
+<div class="embed-bar">
+  <a class="embed-back" href="index.html"><span aria-hidden="true">← </span>Course hub</a>
+  <span class="embed-title">Canvas embed guide</span>
+</div>
+<noscript>
+  <p class="noscript">JavaScript is off, so the copy buttons will not run. You can still select each snippet and copy it.</p>
+</noscript>
+<main id="main" class="narrow">
+  <header class="module-hero">
+    <p class="eyebrow">For instructors</p>
+    <h1>Canvas Lite embed guide</h1>
+    <p class="lede">Each review page has its own address, so you can place the hub or a single module inside a Canvas page. The <code>?embed=1</code> flag hides this site’s header and footer and leaves a compact link back to the hub.</p>
+  </header>
+
+  <section aria-labelledby="tips-heading">
+    <h2 id="tips-heading">Pasting into Canvas</h2>
+    <ol class="tip-list">
+      <li>Edit the Canvas page and open the Rich Content Editor’s HTML view with the <code>&lt;/&gt;</code> button.</li>
+      <li>Paste one iframe snippet below. Use a separate Canvas page for each module if you want students to meet one topic at a time, and use the hub as the “start here” page.</li>
+      <li>Switch back to the visual editor and save. The published site is <code>https://mindycase8.github.io/precalc-review/</code>.</li>
+      <li>If the frame cuts off the page, or leaves a tall empty gap, change the <code>height</code> number (pixels). The hub is taller because of the diagnostic. A module is usually comfortable around 1500–1700.</li>
+      <li>Inside Canvas the page is already in an iframe, so embed mode also turns on by itself. The query parameter keeps the same clean layout if you open the link directly.</li>
+      <li>The site never asks students to sign in. Diagnostic scores stay in the browser tab and are not submitted to Canvas or to this site.</li>
+    </ol>
+    <p class="note">If Canvas strips the iframe when you save, the course HTML editor may be removing embedded frames. Keep the copied link and ask your Canvas administrator about allowing iframes, or link out to the page address instead.</p>
+  </section>
+
+  <section aria-labelledby="snippets-heading">
+    <h2 id="snippets-heading">Ready-to-paste snippets</h2>
+
+    <article class="card embed-card">
+      <h3>Course hub</h3>
+      <p>Overview, Calculus 2 and 3 placeholders, and the 10-question diagnostic.</p>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-hub">Copy link</button>
+      </div>
+      <p class="url-line" id="url-hub">https://mindycase8.github.io/precalc-review/?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-hub">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-hub">&lt;iframe src="https://mindycase8.github.io/precalc-review/?embed=1" title="Pre-Calculus Review course hub" style="width:100%;max-width:100%;height:1700px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article class="card embed-card">
+      <h3>Module 1 — Algebra, Factoring &amp; Exponents</h3>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-alg">Copy link</button>
+      </div>
+      <p class="url-line" id="url-alg">https://mindycase8.github.io/precalc-review/calc1/algebra-factoring.html?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-alg">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-alg">&lt;iframe src="https://mindycase8.github.io/precalc-review/calc1/algebra-factoring.html?embed=1" title="Algebra, Factoring and Exponents" style="width:100%;max-width:100%;height:1600px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article class="card embed-card">
+      <h3>Module 2 — Functions, Domain &amp; Transformations</h3>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-fn">Copy link</button>
+      </div>
+      <p class="url-line" id="url-fn">https://mindycase8.github.io/precalc-review/calc1/functions-graphs.html?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-fn">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-fn">&lt;iframe src="https://mindycase8.github.io/precalc-review/calc1/functions-graphs.html?embed=1" title="Functions, Domain and Transformations" style="width:100%;max-width:100%;height:1600px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article class="card embed-card">
+      <h3>Module 3 — Exponentials &amp; Logarithms</h3>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-exp">Copy link</button>
+      </div>
+      <p class="url-line" id="url-exp">https://mindycase8.github.io/precalc-review/calc1/exponentials-logs.html?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-exp">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-exp">&lt;iframe src="https://mindycase8.github.io/precalc-review/calc1/exponentials-logs.html?embed=1" title="Exponentials and Logarithms" style="width:100%;max-width:100%;height:1600px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article class="card embed-card">
+      <h3>Module 4 — Trigonometry &amp; the Unit Circle</h3>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-trig">Copy link</button>
+      </div>
+      <p class="url-line" id="url-trig">https://mindycase8.github.io/precalc-review/calc1/trigonometry.html?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-trig">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-trig">&lt;iframe src="https://mindycase8.github.io/precalc-review/calc1/trigonometry.html?embed=1" title="Trigonometry and the Unit Circle" style="width:100%;max-width:100%;height:1800px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+
+    <article class="card embed-card">
+      <h3>Module 5 — Lines, Rates of Change &amp; Limits Prep</h3>
+      <div class="snippet-head">
+        <p>Page address</p>
+        <button type="button" class="copy-btn" data-copy="url-lines">Copy link</button>
+      </div>
+      <p class="url-line" id="url-lines">https://mindycase8.github.io/precalc-review/calc1/lines-limits-prep.html?embed=1</p>
+      <div class="snippet-head">
+        <p>Iframe</p>
+        <button type="button" class="copy-btn" data-copy="frame-lines">Copy iframe</button>
+      </div>
+      <pre class="snippet"><code id="frame-lines">&lt;iframe src="https://mindycase8.github.io/precalc-review/calc1/lines-limits-prep.html?embed=1" title="Lines, Rates of Change and Limits Prep" style="width:100%;max-width:100%;height:1600px;border:0;" loading="lazy"&gt;&lt;/iframe&gt;</code></pre>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy">Pre-Calculus Review for Moorpark College calculus students. This site is static: it does not collect names, scores, or analytics. Math is typeset in your browser with KaTeX.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html">Course hub</a>
+      <a href="canvas-embeds.html">For instructors</a>
+    </nav>
+  </div>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="js/site.js"></script>
+</body>
+</html>

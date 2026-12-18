@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calculus 1 readiness: factoring, rational expressions, rationalizing, and exponent rules.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#241c16">
+<title>Algebra, Factoring &amp; Exponents · Pre-Calculus Review</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<link rel="stylesheet" href="../css/styles.css">
+<script>
+(function () {
+  var framed = false;
+  try { framed = window.self !== window.top; } catch (err) { framed = true; }
+  if (framed || /(?:^|[?&])embed=1(?:&|$)/.test(location.search)) {
+    document.documentElement.classList.add("is-embedded");
+  }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+        <path d="M16 5.5v21M5.5 16h21" stroke="currentColor" stroke-width="1.2"></path>
+        <circle cx="22.2" cy="9.8" r="2" fill="currentColor"></circle>
+      </svg>
+      <span>
+        <span class="brand-kicker">Moorpark College</span>
+        <span class="brand-name">Pre-Calculus Review</span>
+      </span>
+    </a>
+    <nav class="header-nav" aria-label="Site">
+      <a href="../index.html">Course hub</a>
+      <a href="../canvas-embeds.html">For instructors</a>
+    </nav>
+  </div>
+</header>
+<div class="embed-bar">
+  <a class="embed-back" href="../index.html"><span aria-hidden="true">← </span>Course hub</a>
+  <span class="embed-title">Algebra, Factoring &amp; Exponents</span>
+</div>
+<noscript>
+  <style>.reveal { grid-template-rows: 1fr !important; }</style>
+  <p class="noscript">JavaScript is off, so formulas stay in plain text and every hint and solution is open.</p>
+</noscript>
+<main id="main" class="narrow">
+  <nav class="track-nav" aria-label="Calculus 1 modules">
+    <a href="algebra-factoring.html" aria-current="page" title="Algebra, Factoring and Exponents">1 · Algebra</a>
+    <a href="functions-graphs.html" title="Functions, Domain and Transformations">2 · Functions</a>
+    <a href="exponentials-logs.html" title="Exponentials and Logarithms">3 · Exp &amp; logs</a>
+    <a href="trigonometry.html" title="Trigonometry and the Unit Circle">4 · Trig</a>
+    <a href="lines-limits-prep.html" title="Lines, Rates of Change and Limits Prep">5 · Lines &amp; limits</a>
+  </nav>
+  <article>
+    <header class="module-hero">
+      <p class="eyebrow">Calculus 1 Readiness · Module 1 of 5</p>
+      <h1>Algebra, Factoring &amp; Exponents</h1>
+      <p class="lede">Factor, cancel, and rewrite exponents until a messy fraction becomes something you can take a limit of.</p>
+    </header>
+
+    <aside class="callout callout-why">
+      <h2>Why this matters in Calculus 1</h2>
+      <p>The derivative is a limit of a difference quotient. Before that limit is a calculus idea, it is an algebra problem: expand, factor, cancel the \(h\) in the denominator, and sometimes rationalize a numerator.</p>
+      <p>The same skills clean up derivatives of rational functions and prepare you for horizontal asymptotes, where you compare the highest powers in a fraction.</p>
+    </aside>
+
+    <section id="concepts" aria-labelledby="concepts-heading">
+      <h2 id="concepts-heading">Concept review</h2>
+      <div class="concept-copy">
+        <p>Factoring rewrites a sum as a product. You can cancel factors that multiply the whole numerator and the whole denominator. You cannot cancel a term that is added or subtracted.</p>
+        <p>After you cancel, record the \(x\)-values that were excluded by the original denominator. Those values are holes or undefined points, and they matter as soon as you study limits.</p>
+        <p>A complex fraction is a fraction that contains fractions. Simplify the numerator and the denominator first, or multiply the top and bottom by a common denominator of the small fractions.</p>
+        <p>Negative exponents mean reciprocals. Fractional exponents mean roots. Neither operation changes the sign of the base by itself.</p>
+      </div>
+      <h3>Key formulas</h3>
+      <ul class="formula-list">
+        <li>
+          <span class="formula-name">Difference of squares</span>
+          <span class="formula-math">\( a^{2}-b^{2}=(a-b)(a+b) \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Difference of cubes</span>
+          <span class="formula-math">\( a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2}) \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Sum of cubes</span>
+          <span class="formula-math">\( a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2}) \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Quadratic, \(a=1\)</span>
+          <span class="formula-math">\( x^{2}+bx+c=(x+p)(x+q) \) where \(p+q=b\) and \(pq=c\)</span>
+        </li>
+        <li>
+          <span class="formula-name">Product and power rules</span>
+          <span class="formula-math">\( a^{m}a^{n}=a^{m+n} \), \( (a^{m})^{n}=a^{mn} \), \( \dfrac{a^{m}}{a^{n}}=a^{m-n} \)</span>
+        </li>
+        <li>
+          <span class="formula-name">Negative and fractional exponents</span>
+          <span class="formula-math">\( a^{-n}=\dfrac{1}{a^{n}} \) (\(a\neq 0\)), \( a^{m/n}=\sqrt[n]{a^{m}} \) when the root is defined</span>
+        </li>
+        <li>
+          <span class="formula-name">Conjugate</span>
+          <span class="formula-math">\( (\sqrt{u}-\sqrt{v})(\sqrt{u}+\sqrt{v})=u-v \)</span>
+        </li>
+      </ul>
+      <p class="note">For cubes, the binomial sign matches the original sign. The middle sign of the trinomial is the opposite, and the last sign is always positive.</p>
+    </section>
+
+    <aside class="callout callout-mistakes">
+      <h2>Common mistakes to watch for</h2>
+      <ul>
+        <li><strong>Canceling terms.</strong> \(\dfrac{x+2}{x}\) is not \(2\). Cancel a common factor of the entire numerator and denominator.</li>
+        <li><strong>A missing middle term.</strong> \((a+b)^{2}=a^{2}+2ab+b^{2}\), not \(a^{2}+b^{2}\).</li>
+        <li><strong>Cube-sign slip.</strong> \(a^{3}+b^{3}\) factors as \((a+b)(a^{2}-ab+b^{2})\). The middle sign is easy to flip.</li>
+        <li><strong>Negative exponents.</strong> \(x^{-2}\) is \(\dfrac{1}{x^{2}}\). It is not a negative number, and it is not \(-x^{2}\).</li>
+        <li><strong>Roots of sums.</strong> \(\sqrt{x+h}\) is not \(\sqrt{x}+\sqrt{h}\). Use the conjugate when a sum or difference of roots sits in a numerator you need to simplify.</li>
+      </ul>
+    </aside>
+
+    <section id="examples" aria-labelledby="examples-heading">
+      <h2 id="examples-heading">Worked examples</h2>
+
+      <article class="example">
+        <h3>Example 1 — Factor a quadratic with \(a\neq 1\)</h3>
+        <p>Factor \(2x^{2}-7x-4\).</p>
+        <ol class="steps">
+          <li>Multiply the leading coefficient by the constant: \(2\cdot(-4)=-8\). Find two integers that multiply to \(-8\) and add to \(-7\): \(-8\) and \(1\).</li>
+          <li>Split the middle term: \(2x^{2}-8x+x-4\).</li>
+          <li>Factor by grouping: \(2x(x-4)+1(x-4)=(2x+1)(x-4)\).</li>
+          <li>Check by multiplying: \(2x\cdot x=2x^{2}\), \(2x\cdot(-4)=-8x\), \(1\cdot x=x\), \(1\cdot(-4)=-4\). The middle terms combine to \(-7x\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( (2x+1)(x-4) \)</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 2 — Difference of cubes, then cancel</h3>
+        <p>Simplify \(\dfrac{x^{3}-8}{x-2}\).</p>
+        <ol class="steps">
+          <li>Recognize \(x^{3}-8=x^{3}-2^{3}\).</li>
+          <li>Factor: \((x-2)(x^{2}+2x+4)\).</li>
+          <li>Cancel the common factor, and keep the restriction from the original denominator.</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( x^{2}+2x+4 \) for \( x\neq 2 \). The graph has a hole at \(x=2\), and the \(y\)-value of that hole is \(4+4+4=12\). Limits will use that idea.</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 3 — Simplify a complex fraction</h3>
+        <p>Simplify \(\dfrac{\dfrac{1}{x}-\dfrac{1}{3}}{x-3}\).</p>
+        <ol class="steps">
+          <li>Combine the small fractions in the numerator: \(\dfrac{1}{x}-\dfrac{1}{3}=\dfrac{3-x}{3x}\).</li>
+          <li>Dividing by \(x-3\) multiplies by \(\dfrac{1}{x-3}\): \(\dfrac{3-x}{3x(x-3)}\).</li>
+          <li>Rewrite \(3-x=-(x-3)\) and cancel \(x-3\), which is allowed only when \(x\neq 3\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( -\dfrac{1}{3x} \) for \( x\neq 0 \) and \( x\neq 3 \).</p>
+      </article>
+
+      <article class="example">
+        <h3>Example 4 — Exponents, then a rationalized numerator</h3>
+        <p><strong>Part A.</strong> Simplify \(\dfrac{x^{2/3}}{x^{-1/3}}\).</p>
+        <ol class="steps">
+          <li>Subtract exponents: \(\dfrac{2}{3}-\left(-\dfrac{1}{3}\right)=\dfrac{2}{3}+\dfrac{1}{3}=1\).</li>
+        </ol>
+        <p class="example-answer"><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p>
+        <p><strong>Part B.</strong> Rationalize the numerator of \(\dfrac{\sqrt{x+h}-\sqrt{x}}{h}\). This is the difference quotient for \(f(x)=\sqrt{x}\).</p>
+        <ol class="steps">
+          <li>Multiply the numerator and denominator by the conjugate \(\sqrt{x+h}+\sqrt{x}\).</li>
+          <li>The numerator becomes \((x+h)-x=h\).</li>
+          <li>Cancel \(h\), using \(h\neq 0\).</li>
+        </ol>
+        \[
+        \frac{\sqrt{x+h}-\sqrt{x}}{h}\cdot\frac{\sqrt{x+h}+\sqrt{x}}{\sqrt{x+h}+\sqrt{x}}=\frac{1}{\sqrt{x+h}+\sqrt{x}}
+        \]
+        <p class="example-answer"><strong>Answer:</strong> \( \dfrac{1}{\sqrt{x+h}+\sqrt{x}} \), for \(h\neq 0\) and both roots defined. In calculus, letting \(h\) approach \(0\) produces \(\dfrac{1}{2\sqrt{x}}\).</p>
+      </article>
+    </section>
+
+    <section id="practice" aria-labelledby="practice-heading">
+      <h2 id="practice-heading">Quick self-check</h2>
+      <p>Try these before you open a solution. Nothing is submitted.</p>
+
+      <div class="problem">
+        <h3>Problem 1</h3>
+        <p>Factor \(x^{2}-9x+20\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="alg-h1" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Find two numbers that multiply to \(20\) and add to \(-9\). Both will be negative.</p></div></div>
+        </div>
+        <div class="reveal" id="alg-s1" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution"><p>\(-4\) and \(-5\) work, because \((-4)(-5)=20\) and \(-4+(-5)=-9\).</p><p><strong>Answer:</strong> \( (x-4)(x-5) \).</p></div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 2</h3>
+        <p>Factor \(8x^{3}+27\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="alg-h2" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>This is a sum of cubes: \( (2x)^{3}+3^{3} \). The middle sign of the trinomial is the opposite of the binomial’s sign.</p></div></div>
+        </div>
+        <div class="reveal" id="alg-s2" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution"><p>\(8x^{3}+27=(2x+3)\big((2x)^{2}-(2x)(3)+3^{2}\big)=(2x+3)(4x^{2}-6x+9)\).</p><p>The trinomial \(4x^{2}-6x+9\) has no real linear factors. Its discriminant is \(36-144&lt;0\).</p><p><strong>Answer:</strong> \( (2x+3)(4x^{2}-6x+9) \).</p></div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 3</h3>
+        <p>Simplify \(\dfrac{x^{2}-1}{x^{2}-x}\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="alg-h3" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Factor the numerator as a difference of squares and factor \(x\) from the denominator before you cancel.</p></div></div>
+        </div>
+        <div class="reveal" id="alg-s3" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution"><p>\(\dfrac{(x-1)(x+1)}{x(x-1)}=\dfrac{x+1}{x}\), provided \(x\neq 0\) and \(x\neq 1\).</p><p><strong>Answer:</strong> \( \dfrac{x+1}{x} \) for \( x\neq 0,1 \).</p></div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 4</h3>
+        <p>Rationalize the denominator of \(\dfrac{2}{\sqrt{5}-1}\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="alg-h4" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Multiply the numerator and denominator by \(\sqrt{5}+1\). The denominator becomes a difference of squares.</p></div></div>
+        </div>
+        <div class="reveal" id="alg-s4" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution"><p>\(\dfrac{2}{\sqrt{5}-1}\cdot\dfrac{\sqrt{5}+1}{\sqrt{5}+1}=\dfrac{2(\sqrt{5}+1)}{5-1}=\dfrac{2(\sqrt{5}+1)}{4}=\dfrac{\sqrt{5}+1}{2}\).</p><p><strong>Answer:</strong> \( \dfrac{\sqrt{5}+1}{2} \).</p></div></div>
+        </div>
+      </div>
+
+      <div class="problem">
+        <h3>Problem 5</h3>
+        <p>Rewrite \( (x^{1/3})^{6}\cdot x^{-1} \) as a single power of \(x\).</p>
+        <div class="practice-actions">
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+        </div>
+        <div class="reveal" id="alg-h5" aria-hidden="true">
+          <div class="reveal-inner"><div class="hint"><p>Raise the power first: \(\left(x^{1/3}\right)^{6}=x^{2}\). Then add the remaining exponent, and watch the domain.</p></div></div>
+        </div>
+        <div class="reveal" id="alg-s5" aria-hidden="true">
+          <div class="reveal-inner"><div class="solution"><p>\((x^{1/3})^{6}\cdot x^{-1}=x^{2}\cdot x^{-1}=x^{1}=x\), for \(x\neq 0\) because of the factor \(x^{-1}\).</p><p><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="Module sequence">
+      <a class="pager-link" href="../index.html">
+        <span class="pager-kicker">Previous</span>
+        <span class="pager-title">Course hub</span>
+      </a>
+      <a class="pager-link pager-next" href="functions-graphs.html">
+        <span class="pager-kicker">Next</span>
+        <span class="pager-title">Functions, Domain &amp; Transformations</span>
+      </a>
+    </nav>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-copy">Pre-Calculus Review for Moorpark College calculus students. This site is static: it does not collect names, scores, or analytics. Math is typeset in your browser with KaTeX.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="../index.html">Course hub</a>
+      <a href="../canvas-embeds.html">For instructors</a>
+    </nav>
+  </div>
+</footer>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="../js/site.js"></script>
+</body>
+</html>
