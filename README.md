@@ -29,7 +29,7 @@ Use these delimiters so KaTeX can find the math:
 
 Do not use single dollar signs. In a piecewise `cases` block, the alignment character has to be written as `&amp;` in the HTML source, because a raw `&` is an HTML character.
 
-JavaScript behavior (math rendering, hint toggles, the diagnostic, and the copy buttons) lives in `js/site.js`. Day-to-day content edits stay in the HTML files.
+JavaScript behavior (math rendering, hint toggles, practice problem generators, the diagnostic, and the copy buttons) lives in `js/site.js` and `js/generators.js`. Day-to-day content edits stay in the HTML files. The Generate new button builds the next practice problem in the browser. It does not store the variant.
 
 ## Embed a page in Canvas Lite
 
@@ -64,6 +64,7 @@ Then open `http://localhost:8080/` and `http://localhost:8080/?embed=1`.
 | `calc1/lines-limits-prep.html` | Lines, rates of change, and limits prep |
 | `canvas-embeds.html` | Canvas iframe snippets |
 | `css/styles.css` | Shared layout, including embed mode |
-| `js/site.js` | Math rendering, toggles, diagnostic, copy buttons |
+| `js/site.js` | Math rendering, toggles, diagnostic, copy buttons, practice refresh |
+| `js/generators.js` | Client-side practice problem generators |
 
 A `.nojekyll` file is included so GitHub Pages serves the files as they are, without running Jekyll.

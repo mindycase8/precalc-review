@@ -48,7 +48,7 @@
   <span class="embed-title">Exponentials &amp; Logarithms</span>
 </div>
 <noscript>
-  <style>.reveal { grid-template-rows: 1fr !important; }</style>
+  <style>.reveal { grid-template-rows: 1fr !important; } .generate-btn { display: none !important; }</style>
   <p class="noscript">JavaScript is off, so formulas stay in plain text and every hint and solution is open.</p>
 </noscript>
 <main id="main" class="narrow">
@@ -179,12 +179,13 @@
       <h2 id="practice-heading">Quick self-check</h2>
       <p>Try these before you open a solution. Nothing is submitted.</p>
 
-      <div class="problem">
+      <div class="problem" data-variant="5,2">
         <h3>Problem 1</h3>
-        <p>Simplify \( e^{\ln 5+2\ln x} \) for \(x&gt;0\).</p>
+        <p class="problem-prompt" aria-live="polite">Simplify \( e^{\ln 5+2\ln x} \) for \(x&gt;0\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="ex-simplify">Generate new<span class="visually-hidden"> version of problem 1</span></button>
         </div>
         <div class="reveal" id="ex-h1" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Turn the exponent into a single logarithm before you use \(e^{\ln(\text{something})}\). The power law rewrites \(2\ln x\).</p></div></div>
@@ -198,12 +199,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="1,2,1">
         <h3>Problem 2</h3>
-        <p>Expand \(\log\dfrac{ab^{2}}{c}\), assuming \(a\), \(b\), and \(c\) are positive.</p>
+        <p class="problem-prompt" aria-live="polite">Expand \(\log\dfrac{ab^{2}}{c}\), assuming \(a\), \(b\), and \(c\) are positive.</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="ex-expand">Generate new<span class="visually-hidden"> version of problem 2</span></button>
         </div>
         <div class="reveal" id="ex-h2" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Use the quotient law first, then the product law. The exponent \(2\) comes down as a coefficient.</p></div></div>
@@ -216,12 +218,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="number,3,10">
         <h3>Problem 3</h3>
-        <p>Solve \(e^{3x}=10\).</p>
+        <p class="problem-prompt" aria-live="polite">Solve \(e^{3x}=10\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="ex-solve-exp">Generate new<span class="visually-hidden"> version of problem 3</span></button>
         </div>
         <div class="reveal" id="ex-h3" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Take \(\ln\) of both sides. The inverse relationship turns \(\ln(e^{3x})\) into \(3x\).</p></div></div>
@@ -234,12 +237,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="2,3,4,2">
         <h3>Problem 4</h3>
-        <p>Solve \(\log_{2} x+\log_{2}(x-2)=3\).</p>
+        <p class="problem-prompt" aria-live="polite">Solve \(\log_{2} x+\log_{2}(x-2)=3\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="ex-solve-log">Generate new<span class="visually-hidden"> version of problem 4</span></button>
         </div>
         <div class="reveal" id="ex-h4" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Condense to one log, then rewrite \( \log_{2}(\text{something})=3 \) as “\(2^{3}\) equals that something.” Keep \(x&gt;2\).</p></div></div>
@@ -255,12 +259,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="4,1">
         <h3>Problem 5</h3>
-        <p>Evaluate \(\ln\dfrac{e^{4}}{e}\).</p>
+        <p class="problem-prompt" aria-live="polite">Evaluate \(\ln\dfrac{e^{4}}{e}\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="ex-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="ex-eval">Generate new<span class="visually-hidden"> version of problem 5</span></button>
         </div>
         <div class="reveal" id="ex-h5" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Either simplify the fraction of exponentials first, or split the log into a difference. Both paths should give the same number.</p></div></div>
@@ -298,6 +303,7 @@
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="../js/generators.js"></script>
 <script defer src="../js/site.js"></script>
 </body>
 </html>

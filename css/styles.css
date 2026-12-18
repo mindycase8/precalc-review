@@ -364,6 +364,25 @@ main {
   border-color: var(--columbia-bright);
 }
 
+.generate-btn {
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.generate-btn:hover {
+  background: var(--accent-deep);
+  border-color: var(--accent-deep);
+  color: #fff;
+}
+
+.practice-actions > button {
+  min-height: 2.75rem;
+}
+
 .section-intro h2 {
   margin-top: 0.2rem;
 }
@@ -1091,6 +1110,11 @@ legend {
   .video-walkthrough,
   .video-frame {
     border: 1px solid CanvasText;
+  }
+
+  .generate-btn,
+  .toggle {
+    border: 1px solid ButtonText;
   }
 }
 
