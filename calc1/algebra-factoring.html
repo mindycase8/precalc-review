@@ -72,208 +72,383 @@
       <p>The same skills clean up derivatives of rational functions and prepare you for horizontal asymptotes, where you compare the highest powers in a fraction.</p>
     </aside>
 
-    <section class="video-walkthrough" aria-labelledby="video-heading">
-      <h2 id="video-heading">Video Walkthrough</h2>
-      <p>If the factoring rules feel dense on the page, watch this walkthrough of how to factor completely, then come back to the formulas and practice.</p>
-      <div class="video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/2x657vOBkXY" title="How To Factor Completely, video walkthrough by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-      </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=2x657vOBkXY" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-    </section>
-
-    <section id="concepts" aria-labelledby="concepts-heading">
-      <h2 id="concepts-heading">Concept review</h2>
-      <div class="concept-copy">
-        <p>Factoring rewrites a sum as a product. You can cancel factors that multiply the whole numerator and the whole denominator. You cannot cancel a term that is added or subtracted.</p>
-        <p>After you cancel, record the \(x\)-values that were excluded by the original denominator. Those values are holes or undefined points, and they matter as soon as you study limits.</p>
-        <p>A complex fraction is a fraction that contains fractions. Simplify the numerator and the denominator first, or multiply the top and bottom by a common denominator of the small fractions.</p>
-        <p>Negative exponents mean reciprocals. Fractional exponents mean roots. Neither operation changes the sign of the base by itself.</p>
-      </div>
-      <h3>Key formulas</h3>
-      <ul class="formula-list">
-        <li>
-          <span class="formula-name">Difference of squares</span>
-          <span class="formula-math">\( a^{2}-b^{2}=(a-b)(a+b) \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Difference of cubes</span>
-          <span class="formula-math">\( a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2}) \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Sum of cubes</span>
-          <span class="formula-math">\( a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2}) \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Quadratic, \(a=1\)</span>
-          <span class="formula-math">\( x^{2}+bx+c=(x+p)(x+q) \) where \(p+q=b\) and \(pq=c\)</span>
-        </li>
-        <li>
-          <span class="formula-name">Product and power rules</span>
-          <span class="formula-math">\( a^{m}a^{n}=a^{m+n} \), \( (a^{m})^{n}=a^{mn} \), \( \dfrac{a^{m}}{a^{n}}=a^{m-n} \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Negative and fractional exponents</span>
-          <span class="formula-math">\( a^{-n}=\dfrac{1}{a^{n}} \) (\(a\neq 0\)), \( a^{m/n}=\sqrt[n]{a^{m}} \) when the root is defined</span>
-        </li>
-        <li>
-          <span class="formula-name">Conjugate</span>
-          <span class="formula-math">\( (\sqrt{u}-\sqrt{v})(\sqrt{u}+\sqrt{v})=u-v \)</span>
-        </li>
-      </ul>
-      <p class="note">For cubes, the binomial sign matches the original sign. The middle sign of the trinomial is the opposite, and the last sign is always positive.</p>
-    </section>
-
-    <aside class="callout callout-mistakes">
-      <h2>Common mistakes to watch for</h2>
+    <nav class="topic-jump" aria-label="Jump to a topic">
+      <p class="topic-jump-label">Jump to a topic</p>
       <ul>
-        <li><strong>Canceling terms.</strong> \(\dfrac{x+2}{x}\) is not \(2\). Cancel a common factor of the entire numerator and denominator.</li>
-        <li><strong>A missing middle term.</strong> \((a+b)^{2}=a^{2}+2ab+b^{2}\), not \(a^{2}+b^{2}\).</li>
-        <li><strong>Cube-sign slip.</strong> \(a^{3}+b^{3}\) factors as \((a+b)(a^{2}-ab+b^{2})\). The middle sign is easy to flip.</li>
-        <li><strong>Negative exponents.</strong> \(x^{-2}\) is \(\dfrac{1}{x^{2}}\). It is not a negative number, and it is not \(-x^{2}\).</li>
-        <li><strong>Roots of sums.</strong> \(\sqrt{x+h}\) is not \(\sqrt{x}+\sqrt{h}\). Use the conjugate when a sum or difference of roots sits in a numerator you need to simplify.</li>
+        <li><a href="#topic-1">1. Factoring</a></li>
+        <li><a href="#topic-2">2. Simplifying Rational Expressions</a></li>
+        <li><a href="#topic-3">3. Complex Fractions</a></li>
+        <li><a href="#topic-4">4. Exponent Rules</a></li>
+        <li><a href="#topic-5">5. Rationalizing</a></li>
       </ul>
-    </aside>
+    </nav>
 
-    <section id="examples" aria-labelledby="examples-heading">
-      <h2 id="examples-heading">Worked examples</h2>
+    <section class="topic" id="topic-1" aria-labelledby="topic-1-heading">
+      <h2 id="topic-1-heading">Topic 1: Factoring Polynomials</h2>
 
-      <article class="example">
-        <h3>Example 1 — Factor a quadratic with \(a\neq 1\)</h3>
-        <p>Factor \(2x^{2}-7x-4\).</p>
-        <ol class="steps">
-          <li>Multiply the leading coefficient by the constant: \(2\cdot(-4)=-8\). Find two integers that multiply to \(-8\) and add to \(-7\): \(-8\) and \(1\).</li>
-          <li>Split the middle term: \(2x^{2}-8x+x-4\).</li>
-          <li>Factor by grouping: \(2x(x-4)+1(x-4)=(2x+1)(x-4)\).</li>
-          <li>Check by multiplying: \(2x\cdot x=2x^{2}\), \(2x\cdot(-4)=-8x\), \(1\cdot x=x\), \(1\cdot(-4)=-4\). The middle terms combine to \(-7x\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( (2x+1)(x-4) \)</p>
-      </article>
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>Factoring rewrites a sum as a product. Pull out a greatest common factor first when every term shares one. Then look for a difference of squares, a sum or difference of cubes, or a quadratic you can split into two binomials.</p>
+          <p>For cubes, the binomial sign matches the original sign. The middle sign of the trinomial is the opposite, and the last sign is always positive.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Difference of squares</span>
+            <span class="formula-math">\( a^{2}-b^{2}=(a-b)(a+b) \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Difference of cubes</span>
+            <span class="formula-math">\( a^{3}-b^{3}=(a-b)(a^{2}+ab+b^{2}) \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Sum of cubes</span>
+            <span class="formula-math">\( a^{3}+b^{3}=(a+b)(a^{2}-ab+b^{2}) \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Quadratic, \(a=1\)</span>
+            <span class="formula-math">\( x^{2}+bx+c=(x+p)(x+q) \) where \(p+q=b\) and \(pq=c\)</span>
+          </li>
+        </ul>
+      </div>
 
-      <article class="example">
-        <h3>Example 2 — Difference of cubes, then cancel</h3>
-        <p>Simplify \(\dfrac{x^{3}-8}{x-2}\).</p>
-        <ol class="steps">
-          <li>Recognize \(x^{3}-8=x^{3}-2^{3}\).</li>
-          <li>Factor: \((x-2)(x^{2}+2x+4)\).</li>
-          <li>Cancel the common factor, and keep the restriction from the original denominator.</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( x^{2}+2x+4 \) for \( x\neq 2 \). The graph has a hole at \(x=2\), and the \(y\)-value of that hole is \(4+4+4=12\). Limits will use that idea.</p>
-      </article>
+      <div class="topic-video">
+        <h3>Video: Factoring Polynomials</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/mXvt9OumKH8" title="Factoring Polynomials - By GCF, AC Method, Grouping, Substitution, Sum and Difference of Cubes, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=mXvt9OumKH8" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
 
-      <article class="example">
-        <h3>Example 3 — Simplify a complex fraction</h3>
-        <p>Simplify \(\dfrac{\dfrac{1}{x}-\dfrac{1}{3}}{x-3}\).</p>
-        <ol class="steps">
-          <li>Combine the small fractions in the numerator: \(\dfrac{1}{x}-\dfrac{1}{3}=\dfrac{3-x}{3x}\).</li>
-          <li>Dividing by \(x-3\) multiplies by \(\dfrac{1}{x-3}\): \(\dfrac{3-x}{3x(x-3)}\).</li>
-          <li>Rewrite \(3-x=-(x-3)\) and cancel \(x-3\), which is allowed only when \(x\neq 3\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( -\dfrac{1}{3x} \) for \( x\neq 0 \) and \( x\neq 3 \).</p>
-      </article>
+      <aside class="callout callout-mistakes">
+        <h3>Common mistakes</h3>
+        <ul>
+          <li><strong>A missing middle term.</strong> \((a+b)^{2}=a^{2}+2ab+b^{2}\), not \(a^{2}+b^{2}\).</li>
+          <li><strong>Cube-sign slip.</strong> \(a^{3}+b^{3}\) factors as \((a+b)(a^{2}-ab+b^{2})\). The middle sign is easy to flip.</li>
+        </ul>
+      </aside>
 
-      <article class="example">
-        <h3>Example 4 — Exponents, then a rationalized numerator</h3>
-        <p><strong>Part A.</strong> Simplify \(\dfrac{x^{2/3}}{x^{-1/3}}\).</p>
-        <ol class="steps">
-          <li>Subtract exponents: \(\dfrac{2}{3}-\left(-\dfrac{1}{3}\right)=\dfrac{2}{3}+\dfrac{1}{3}=1\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p>
-        <p><strong>Part B.</strong> Rationalize the numerator of \(\dfrac{\sqrt{x+h}-\sqrt{x}}{h}\). This is the difference quotient for \(f(x)=\sqrt{x}\).</p>
-        <ol class="steps">
-          <li>Multiply the numerator and denominator by the conjugate \(\sqrt{x+h}+\sqrt{x}\).</li>
-          <li>The numerator becomes \((x+h)-x=h\).</li>
-          <li>Cancel \(h\), using \(h\neq 0\).</li>
-        </ol>
-        \[
-        \frac{\sqrt{x+h}-\sqrt{x}}{h}\cdot\frac{\sqrt{x+h}+\sqrt{x}}{\sqrt{x+h}+\sqrt{x}}=\frac{1}{\sqrt{x+h}+\sqrt{x}}
-        \]
-        <p class="example-answer"><strong>Answer:</strong> \( \dfrac{1}{\sqrt{x+h}+\sqrt{x}} \), for \(h\neq 0\) and both roots defined. In calculus, letting \(h\) approach \(0\) produces \(\dfrac{1}{2\sqrt{x}}\).</p>
-      </article>
+      <div class="topic-block">
+        <h3>Worked examples</h3>
+        <article class="example">
+          <h4>Example 1 — Factor a quadratic with \(a\neq 1\)</h4>
+          <p>Factor \(2x^{2}-7x-4\).</p>
+          <ol class="steps">
+            <li>Multiply the leading coefficient by the constant: \(2\cdot(-4)=-8\). Find two integers that multiply to \(-8\) and add to \(-7\): \(-8\) and \(1\).</li>
+            <li>Split the middle term: \(2x^{2}-8x+x-4\).</li>
+            <li>Factor by grouping: \(2x(x-4)+1(x-4)=(2x+1)(x-4)\).</li>
+            <li>Check by multiplying: \(2x\cdot x=2x^{2}\), \(2x\cdot(-4)=-8x\), \(1\cdot x=x\), \(1\cdot(-4)=-4\). The middle terms combine to \(-7x\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( (2x+1)(x-4) \)</p>
+        </article>
+        <article class="example">
+          <h4>Example 2 — Factor a difference of cubes</h4>
+          <p>Factor \(x^{3}-8\). This is the factoring half of simplifying \(\dfrac{x^{3}-8}{x-2}\), which continues in Topic 2.</p>
+          <ol class="steps">
+            <li>Recognize \(x^{3}-8=x^{3}-2^{3}\).</li>
+            <li>Factor: \((x-2)(x^{2}+2x+4)\).</li>
+            <li>The trinomial \(x^{2}+2x+4\) has discriminant \(4-16&lt;0\), so it does not factor further over the reals.</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( (x-2)(x^{2}+2x+4) \)</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="-5,-4">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(x^{2}-9x+20\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-quadratic">Generate new<span class="visually-hidden"> version of problem 1</span></button>
+          </div>
+          <div class="reveal" id="alg-h1" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Find two numbers that multiply to \(20\) and add to \(-9\). Both will be negative.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-s1" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(-4\) and \(-5\) work, because \((-4)(-5)=20\) and \(-4+(-5)=-9\).</p><p><strong>Answer:</strong> \( (x-4)(x-5) \).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="2,3,1">
+          <h4>Problem 2</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(8x^{3}+27\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-cubes">Generate new<span class="visually-hidden"> version of problem 2</span></button>
+          </div>
+          <div class="reveal" id="alg-h2" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>This is a sum of cubes: \( (2x)^{3}+3^{3} \). The middle sign of the trinomial is the opposite of the binomial’s sign.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-s2" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(8x^{3}+27=(2x+3)\big((2x)^{2}-(2x)(3)+3^{2}\big)=(2x+3)(4x^{2}-6x+9)\).</p><p>The trinomial \(4x^{2}-6x+9\) has no real linear factors. Its discriminant is \(36-144&lt;0\).</p><p><strong>Answer:</strong> \( (2x+3)(4x^{2}-6x+9) \).</p></div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
-    <section id="practice" aria-labelledby="practice-heading">
-      <h2 id="practice-heading">Quick self-check</h2>
-      <p>Try these before you open a solution. Nothing is submitted.</p>
+    <section class="topic" id="topic-2" aria-labelledby="topic-2-heading">
+      <h2 id="topic-2-heading">Topic 2: Simplifying Rational Expressions</h2>
 
-      <div class="problem" data-variant="-5,-4">
-        <h3>Problem 1</h3>
-        <p class="problem-prompt" aria-live="polite">Factor \(x^{2}-9x+20\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="alg-quadratic">Generate new<span class="visually-hidden"> version of problem 1</span></button>
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>Factor first. You can cancel a factor that multiplies the whole numerator and the whole denominator. You cannot cancel a term that is added or subtracted.</p>
+          <p>After you cancel, record the \(x\)-values that were excluded by the original denominator. Those values are holes or undefined points, and they matter as soon as you study limits.</p>
         </div>
-        <div class="reveal" id="alg-h1" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Find two numbers that multiply to \(20\) and add to \(-9\). Both will be negative.</p></div></div>
-        </div>
-        <div class="reveal" id="alg-s1" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution"><p>\(-4\) and \(-5\) work, because \((-4)(-5)=20\) and \(-4+(-5)=-9\).</p><p><strong>Answer:</strong> \( (x-4)(x-5) \).</p></div></div>
-        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Cancel a factor</span>
+            <span class="formula-math">\( \dfrac{(x-a)\cdot p(x)}{(x-a)\cdot q(x)}=\dfrac{p(x)}{q(x)} \) for \( x\neq a \), when \(q(a)\neq 0\)</span>
+          </li>
+        </ul>
       </div>
 
-      <div class="problem" data-variant="2,3,1">
-        <h3>Problem 2</h3>
-        <p class="problem-prompt" aria-live="polite">Factor \(8x^{3}+27\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="alg-cubes">Generate new<span class="visually-hidden"> version of problem 2</span></button>
+      <div class="topic-video">
+        <h3>Video: Simplifying Rational Expressions</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/uVpsz-xpnPo" title="Simplifying Rational Expressions, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <div class="reveal" id="alg-h2" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>This is a sum of cubes: \( (2x)^{3}+3^{3} \). The middle sign of the trinomial is the opposite of the binomial’s sign.</p></div></div>
-        </div>
-        <div class="reveal" id="alg-s2" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution"><p>\(8x^{3}+27=(2x+3)\big((2x)^{2}-(2x)(3)+3^{2}\big)=(2x+3)(4x^{2}-6x+9)\).</p><p>The trinomial \(4x^{2}-6x+9\) has no real linear factors. Its discriminant is \(36-144&lt;0\).</p><p><strong>Answer:</strong> \( (2x+3)(4x^{2}-6x+9) \).</p></div></div>
-        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=uVpsz-xpnPo" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
       </div>
 
-      <div class="problem" data-variant="1,minus">
-        <h3>Problem 3</h3>
-        <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{x^{2}-1}{x^{2}-x}\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="alg-rational">Generate new<span class="visually-hidden"> version of problem 3</span></button>
-        </div>
-        <div class="reveal" id="alg-h3" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Factor the numerator as a difference of squares and factor \(x\) from the denominator before you cancel.</p></div></div>
-        </div>
-        <div class="reveal" id="alg-s3" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution"><p>\(\dfrac{(x-1)(x+1)}{x(x-1)}=\dfrac{x+1}{x}\), provided \(x\neq 0\) and \(x\neq 1\).</p><p><strong>Answer:</strong> \( \dfrac{x+1}{x} \) for \( x\neq 0,1 \).</p></div></div>
-        </div>
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Canceling terms.</strong> \(\dfrac{x+2}{x}\) is not \(2\). Cancel a common factor of the entire numerator and denominator.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Difference of cubes, then cancel</h4>
+          <p>Simplify \(\dfrac{x^{3}-8}{x-2}\).</p>
+          <ol class="steps">
+            <li>Factor the numerator from Topic 1: \(x^{3}-8=(x-2)(x^{2}+2x+4)\).</li>
+            <li>Rewrite the fraction: \(\dfrac{(x-2)(x^{2}+2x+4)}{x-2}\).</li>
+            <li>Cancel the common factor, and keep the restriction from the original denominator.</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( x^{2}+2x+4 \) for \( x\neq 2 \). The graph has a hole at \(x=2\), and the \(y\)-value of that hole is \(4+4+4=12\). Limits will use that idea.</p>
+        </article>
       </div>
 
-      <div class="problem" data-variant="2,5,1,-1">
-        <h3>Problem 4</h3>
-        <p class="problem-prompt" aria-live="polite">Rationalize the denominator of \(\dfrac{2}{\sqrt{5}-1}\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="alg-rationalize">Generate new<span class="visually-hidden"> version of problem 4</span></button>
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="1,minus">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{x^{2}-1}{x^{2}-x}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rational">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="alg-h3" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Factor the numerator as a difference of squares and factor \(x\) from the denominator before you cancel.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-s3" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{(x-1)(x+1)}{x(x-1)}=\dfrac{x+1}{x}\), provided \(x\neq 0\) and \(x\neq 1\).</p><p><strong>Answer:</strong> \( \dfrac{x+1}{x} \) for \( x\neq 0,1 \).</p></div></div>
+          </div>
         </div>
-        <div class="reveal" id="alg-h4" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Multiply the numerator and denominator by \(\sqrt{5}+1\). The denominator becomes a difference of squares.</p></div></div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-3" aria-labelledby="topic-3-heading">
+      <h2 id="topic-3-heading">Topic 3: Simplifying Complex Fractions</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>A complex fraction is a fraction that contains fractions. Simplify the numerator and the denominator first, or multiply the top and bottom by a common denominator of the small fractions.</p>
+          <p>Division by a quantity is multiplication by its reciprocal. Watch the sign when a difference such as \(3-x\) is the same as \(-(x-3)\).</p>
         </div>
-        <div class="reveal" id="alg-s4" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution"><p>\(\dfrac{2}{\sqrt{5}-1}\cdot\dfrac{\sqrt{5}+1}{\sqrt{5}+1}=\dfrac{2(\sqrt{5}+1)}{5-1}=\dfrac{2(\sqrt{5}+1)}{4}=\dfrac{\sqrt{5}+1}{2}\).</p><p><strong>Answer:</strong> \( \dfrac{\sqrt{5}+1}{2} \).</p></div></div>
-        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Dividing by a binomial</span>
+            <span class="formula-math">\( \dfrac{\left(\dfrac{A}{B}\right)}{C}=\dfrac{A}{BC} \) when \(B\neq 0\) and \(C\neq 0\)</span>
+          </li>
+          <li>
+            <span class="formula-name">Opposite differences</span>
+            <span class="formula-math">\( a-b=-(b-a) \)</span>
+          </li>
+        </ul>
       </div>
 
-      <div class="problem" data-variant="1/3,6,-1">
-        <h3>Problem 5</h3>
-        <p class="problem-prompt" aria-live="polite">Rewrite \( (x^{1/3})^{6}\cdot x^{-1} \) as a single power of \(x\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="alg-exponents">Generate new<span class="visually-hidden"> version of problem 5</span></button>
+      <div class="topic-video">
+        <h3>Video: Simplifying Complex Fractions</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/ifDEetTq8bM" title="Simplifying Complex Rational Expressions, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <div class="reveal" id="alg-h5" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Raise the power first: \(\left(x^{1/3}\right)^{6}=x^{2}\). Then add the remaining exponent, and watch the domain.</p></div></div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=ifDEetTq8bM" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Dropping the opposite sign.</strong> \(3-x=-(x-3)\), not \(x-3\). Without that minus, the canceled fraction has the wrong sign.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Simplify a complex fraction</h4>
+          <p>Simplify \(\dfrac{\dfrac{1}{x}-\dfrac{1}{3}}{x-3}\).</p>
+          <ol class="steps">
+            <li>Combine the small fractions in the numerator: \(\dfrac{1}{x}-\dfrac{1}{3}=\dfrac{3-x}{3x}\).</li>
+            <li>Dividing by \(x-3\) multiplies by \(\dfrac{1}{x-3}\): \(\dfrac{3-x}{3x(x-3)}\).</li>
+            <li>Rewrite \(3-x=-(x-3)\) and cancel \(x-3\), which is allowed only when \(x\neq 3\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( -\dfrac{1}{3x} \) for \( x\neq 0 \) and \( x\neq 3 \).</p>
+        </article>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-4" aria-labelledby="topic-4-heading">
+      <h2 id="topic-4-heading">Topic 4: Exponent Rules, Negative &amp; Fractional Exponents</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>Negative exponents mean reciprocals. Fractional exponents mean roots. Neither operation changes the sign of the base by itself.</p>
+          <p>When you divide powers of the same base, subtract the exponents. A negative exponent in the denominator moves that factor to the numerator.</p>
         </div>
-        <div class="reveal" id="alg-s5" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution"><p>\((x^{1/3})^{6}\cdot x^{-1}=x^{2}\cdot x^{-1}=x^{1}=x\), for \(x\neq 0\) because of the factor \(x^{-1}\).</p><p><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p></div></div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Product and power rules</span>
+            <span class="formula-math">\( a^{m}a^{n}=a^{m+n} \), \( (a^{m})^{n}=a^{mn} \), \( \dfrac{a^{m}}{a^{n}}=a^{m-n} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Negative and fractional exponents</span>
+            <span class="formula-math">\( a^{-n}=\dfrac{1}{a^{n}} \) (\(a\neq 0\)), \( a^{m/n}=\sqrt[n]{a^{m}} \) when the root is defined</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Exponent Rules, Negative &amp; Fractional Exponents</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/Zt2fdy3zrZU" title="Simplifying Exponents With Fractions, Variables, Negative Exponents, Multiplication and Division, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=Zt2fdy3zrZU" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Negative exponents.</strong> \(x^{-2}\) is \(\dfrac{1}{x^{2}}\). It is not a negative number, and it is not \(-x^{2}\).</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Subtract exponents</h4>
+          <p>Simplify \(\dfrac{x^{2/3}}{x^{-1/3}}\).</p>
+          <ol class="steps">
+            <li>Subtract exponents: \(\dfrac{2}{3}-\left(-\dfrac{1}{3}\right)=\dfrac{2}{3}+\dfrac{1}{3}=1\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="1/3,6,-1">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Rewrite \( (x^{1/3})^{6}\cdot x^{-1} \) as a single power of \(x\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-exponents">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="alg-h5" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Raise the power first: \(\left(x^{1/3}\right)^{6}=x^{2}\). Then add the remaining exponent, and watch the domain.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-s5" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\((x^{1/3})^{6}\cdot x^{-1}=x^{2}\cdot x^{-1}=x^{1}=x\), for \(x\neq 0\) because of the factor \(x^{-1}\).</p><p><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p></div></div>
+          </div>
         </div>
       </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-5" aria-labelledby="topic-5-heading">
+      <h2 id="topic-5-heading">Topic 5: Rationalizing with Conjugates</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>The conjugate of \(\sqrt{u}-\sqrt{v}\) is \(\sqrt{u}+\sqrt{v}\). Multiplying by it turns a difference of roots into a difference of the insides, which is how a difference quotient with a square root loses the \(h\) that you cannot cancel yet.</p>
+          <p>The same move clears a root from a denominator. Multiply the numerator and the denominator by the conjugate, then simplify.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Conjugate</span>
+            <span class="formula-math">\( (\sqrt{u}-\sqrt{v})(\sqrt{u}+\sqrt{v})=u-v \)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Rationalizing with Conjugates</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/5j8a75aHaSE" title="Rationalize The Denominator, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=5j8a75aHaSE" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Roots of sums.</strong> \(\sqrt{x+h}\) is not \(\sqrt{x}+\sqrt{h}\). Use the conjugate when a sum or difference of roots sits in a numerator you need to simplify.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Rationalize a numerator</h4>
+          <p>Rationalize the numerator of \(\dfrac{\sqrt{x+h}-\sqrt{x}}{h}\). This is the difference quotient for \(f(x)=\sqrt{x}\).</p>
+          <ol class="steps">
+            <li>Multiply the numerator and denominator by the conjugate \(\sqrt{x+h}+\sqrt{x}\).</li>
+            <li>The numerator becomes \((x+h)-x=h\).</li>
+            <li>Cancel \(h\), using \(h\neq 0\).</li>
+          </ol>
+          \[
+          \frac{\sqrt{x+h}-\sqrt{x}}{h}\cdot\frac{\sqrt{x+h}+\sqrt{x}}{\sqrt{x+h}+\sqrt{x}}=\frac{1}{\sqrt{x+h}+\sqrt{x}}
+          \]
+          <p class="example-answer"><strong>Answer:</strong> \( \dfrac{1}{\sqrt{x+h}+\sqrt{x}} \), for \(h\neq 0\) and both roots defined. In calculus, letting \(h\) approach \(0\) produces \(\dfrac{1}{2\sqrt{x}}\).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="2,5,1,-1">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Rationalize the denominator of \(\dfrac{2}{\sqrt{5}-1}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rationalize">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="alg-h4" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Multiply the numerator and denominator by \(\sqrt{5}+1\). The denominator becomes a difference of squares.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-s4" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{2}{\sqrt{5}-1}\cdot\dfrac{\sqrt{5}+1}{\sqrt{5}+1}=\dfrac{2(\sqrt{5}+1)}{5-1}=\dfrac{2(\sqrt{5}+1)}{4}=\dfrac{\sqrt{5}+1}{2}\).</p><p><strong>Answer:</strong> \( \dfrac{\sqrt{5}+1}{2} \).</p></div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
     <nav class="pager" aria-label="Module sequence">

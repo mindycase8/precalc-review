@@ -72,25 +72,111 @@
       <p>Inverse trig appears as soon as you solve for an angle or differentiate \(\arcsin\), \(\arccos\), and \(\arctan\). The derivative formulas use the restricted ranges, so the range is part of the answer, not a footnote.</p>
     </aside>
 
-    <section class="video-walkthrough" aria-labelledby="video-heading">
-      <h2 id="video-heading">Video Walkthrough</h2>
-      <p>If the unit circle feels dense on the page, watch this walkthrough of radians and exact values, then come back to the diagram and practice.</p>
-      <div class="video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/57VrEiEPD1I" title="The Unit Circle, Basic Introduction to Trigonometry, video walkthrough by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <nav class="topic-jump" aria-label="Jump to a topic">
+      <p class="topic-jump-label">Jump to a topic</p>
+      <ul>
+        <li><a href="#topic-1">1. Radians &amp; Degrees</a></li>
+        <li><a href="#topic-2">2. Unit Circle</a></li>
+        <li><a href="#topic-3">3. Trig Identities</a></li>
+        <li><a href="#topic-4">4. Solving Trig Equations</a></li>
+        <li><a href="#topic-5">5. Inverse Trig</a></li>
+        <li><a href="#topic-6">6. Trig Graphs</a></li>
+      </ul>
+    </nav>
+
+    <section class="topic" id="topic-1" aria-labelledby="topic-1-heading">
+      <h2 id="topic-1-heading">Topic 1: Radians &amp; Degrees</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>A radian measures an angle by arc length on the unit circle: \(\theta=s/r\). A full turn is \(2\pi\) radians, and \(180^{\circ}=\pi\) radians.</p>
+          <p>Calculus arguments are radians unless a problem explicitly says degrees. Convert before you differentiate, take a limit, or use a calculator.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Degrees to radians</span>
+            <span class="formula-math">multiply by \( \dfrac{\pi}{180} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Radians to degrees</span>
+            <span class="formula-math">multiply by \( \dfrac{180}{\pi} \)</span>
+          </li>
+        </ul>
       </div>
-      <p class="video-fallback"><a href="https://www.youtube.com/watch?v=57VrEiEPD1I" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+
+      <div class="topic-video">
+        <h3>Video: Radians &amp; Degrees</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/JmLN3QxshlE" title="Radians and Degrees, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=JmLN3QxshlE" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Degree mode.</strong> Calculus arguments are radians unless a problem explicitly says degrees. \(\sin(\pi/6)=1/2\), while \(\sin(\pi/6\text{ degrees})\) is a different, tiny number.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Convert degrees to radians</h4>
+          <p>Convert \(240^{\circ}\) to radians.</p>
+          <ol class="steps">
+            <li>Multiply by \(\dfrac{\pi}{180}\): \(240\cdot\dfrac{\pi}{180}=\dfrac{240\pi}{180}\).</li>
+            <li>Reduce \(\dfrac{240}{180}\) by \(60\): \(\dfrac{4}{3}\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( \dfrac{4\pi}{3} \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="150">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Convert \(150^{\circ}\) to radians.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="tr-radians">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="tr-h1" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Multiply by \(\dfrac{\pi}{180}\) and reduce the fraction \(\dfrac{150}{180}\).</p></div></div>
+          </div>
+          <div class="reveal" id="tr-s1" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(150\cdot\dfrac{\pi}{180}=\dfrac{150\pi}{180}=\dfrac{5\pi}{6}\).</p>
+              <p><strong>Answer:</strong> \( \dfrac{5\pi}{6} \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
-    <section id="concepts" aria-labelledby="concepts-heading">
-      <h2 id="concepts-heading">Concept review</h2>
-      <div class="concept-copy">
-        <p>A radian measures an angle by arc length on the unit circle: \(\theta=s/r\). In particular, \(180^{\circ}=\pi\) radians, so multiply degrees by \(\dfrac{\pi}{180}\).</p>
-        <p>On the unit circle, the terminal point of an angle \(\theta\) in standard position is \((\cos\theta,\sin\theta)\). Tangent is the ratio \(\dfrac{\sin\theta}{\cos\theta}\), undefined where cosine is \(0\).</p>
-        <p>Memorize the first quadrant, then attach the quadrant sign. Sine of \(\pi/6\), \(\pi/4\), and \(\pi/3\) is \(\dfrac{1}{2}\), \(\dfrac{\sqrt{2}}{2}\), \(\dfrac{\sqrt{3}}{2}\). Cosine is that list reversed. The signs of \((\cos\theta,\sin\theta)\) are I \((+,+)\), II \((-,+)\), III \((-,-)\), IV \((+,-)\).</p>
-        <p>\(y=\sin x\) and \(y=\cos x\) have domain \(\mathbb{R}\), range \([-1,1]\), and period \(2\pi\). The period of \(\sin(Bx)\) or \(\cos(Bx)\) is \(\dfrac{2\pi}{|B|}\). \(y=\tan x\) has period \(\pi\) and vertical asymptotes at \(x=\dfrac{\pi}{2}+k\pi\), where \(k\) is any integer.</p>
-        <p>Inverse functions return one angle. \(\arcsin x\) returns a value in \(\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\). \(\arccos x\) returns a value in \([0,\pi]\). \(\arctan x\) returns a value in \(\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)\).</p>
-      </div>
+    <section class="topic" id="topic-2" aria-labelledby="topic-2-heading">
+      <h2 id="topic-2-heading">Topic 2: The Unit Circle &amp; Exact Trig Values</h2>
 
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>On the unit circle, the terminal point of an angle \(\theta\) in standard position is \((\cos\theta,\sin\theta)\). Tangent is the ratio \(\dfrac{\sin\theta}{\cos\theta}\), undefined where cosine is \(0\).</p>
+          <p>Memorize the first quadrant, then attach the quadrant sign. Sine of \(\pi/6\), \(\pi/4\), and \(\pi/3\) is \(\dfrac{1}{2}\), \(\dfrac{\sqrt{2}}{2}\), \(\dfrac{\sqrt{3}}{2}\). Cosine is that list reversed.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Point on the unit circle</span>
+            <span class="formula-math">\( (\cos\theta,\sin\theta) \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Even and odd</span>
+            <span class="formula-math">\( \sin(-\theta)=-\sin\theta \), \( \cos(-\theta)=\cos\theta \)</span>
+          </li>
+        </ul>
       <h3>Unit circle reference</h3>
       <p>The shaded quarter is quadrant I. The labeled points are the first-quadrant special angles and the four intercepts. Every other standard angle uses one of these reference values with the sign of its quadrant.</p>
       <div class="circle-layout">
@@ -163,194 +249,354 @@
         </table>
       </div>
 
-      <h3>Key formulas</h3>
-      <ul class="formula-list">
-        <li>
-          <span class="formula-name">Pythagorean</span>
-          <span class="formula-math">\( \sin^{2}\theta+\cos^{2}\theta=1 \), \( 1+\tan^{2}\theta=\sec^{2}\theta \), \( 1+\cot^{2}\theta=\csc^{2}\theta \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Reciprocal</span>
-          <span class="formula-math">\( \csc\theta=\dfrac{1}{\sin\theta} \), \( \sec\theta=\dfrac{1}{\cos\theta} \), \( \cot\theta=\dfrac{1}{\tan\theta} \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Double-angle</span>
-          <span class="formula-math">\( \sin(2\theta)=2\sin\theta\cos\theta \), \( \cos(2\theta)=\cos^{2}\theta-\sin^{2}\theta \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Cosine, other forms</span>
-          <span class="formula-math">\( \cos(2\theta)=2\cos^{2}\theta-1=1-2\sin^{2}\theta \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Even and odd</span>
-          <span class="formula-math">\( \sin(-\theta)=-\sin\theta \), \( \cos(-\theta)=\cos\theta \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Inverse ranges</span>
-          <span class="formula-math">\( \arcsin: \left[-\frac{\pi}{2},\frac{\pi}{2}\right] \), \( \arccos: [0,\pi] \), \( \arctan: \left(-\frac{\pi}{2},\frac{\pi}{2}\right) \)</span>
-        </li>
-      </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: The Unit Circle &amp; Exact Trig Values</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/57VrEiEPD1I" title="The Unit Circle, Basic Introduction, Trigonometry, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=57VrEiEPD1I" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Coordinate order.</strong> The point is \((\cos\theta,\sin\theta)\). Cosine is the \(x\)-coordinate, sine is the \(y\)-coordinate.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Exact values from a reference angle</h4>
+          <p>Find \(\sin\dfrac{5\pi}{6}\), \(\cos\dfrac{5\pi}{6}\), and \(\tan\dfrac{5\pi}{6}\).</p>
+          <ol class="steps">
+            <li>\(\dfrac{5\pi}{6}\) is in quadrant II. The reference angle is \(\pi-\dfrac{5\pi}{6}=\dfrac{\pi}{6}\).</li>
+            <li>First-quadrant values: \(\sin\dfrac{\pi}{6}=\dfrac{1}{2}\) and \(\cos\dfrac{\pi}{6}=\dfrac{\sqrt{3}}{2}\).</li>
+            <li>In quadrant II, sine is positive and cosine is negative. Tangent, a quotient of those, is negative.</li>
+            <li>\(\tan\dfrac{5\pi}{6}=\dfrac{1/2}{-\sqrt{3}/2}=-\dfrac{1}{\sqrt{3}}=-\dfrac{\sqrt{3}}{3}\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( \dfrac{1}{2} \), \( -\dfrac{\sqrt{3}}{2} \), \( -\dfrac{\sqrt{3}}{3} \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="cos:1/3|sin:3/2">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Give the exact values of \(\cos\dfrac{\pi}{3}\) and \(\sin\dfrac{3\pi}{2}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="tr-exact">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="tr-h2" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>\(\pi/3\) is a first-quadrant angle, so cosine is the shorter adjacent side over \(2\). \(3\pi/2\) is the bottom intercept of the unit circle.</p></div></div>
+          </div>
+          <div class="reveal" id="tr-s2" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(\cos\dfrac{\pi}{3}=\dfrac{1}{2}\). The point at \(\dfrac{3\pi}{2}\) is \((0,-1)\), so the sine is \(-1\).</p>
+              <p><strong>Answer:</strong> \( \dfrac{1}{2} \) and \( -1 \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
-    <aside class="callout callout-mistakes">
-      <h2>Common mistakes to watch for</h2>
-      <ul>
-        <li><strong>Degree mode.</strong> Calculus arguments are radians unless a problem explicitly says degrees. \(\sin(\pi/6)=1/2\), while \(\sin(\pi/6\text{ degrees})\) is a different, tiny number.</li>
-        <li><strong>Distributing sine.</strong> \(\sin(a+b)\) is not \(\sin a+\sin b\). Use an identity or a reference angle.</li>
-        <li><strong>Coordinate order.</strong> The point is \((\cos\theta,\sin\theta)\). Cosine is the \(x\)-coordinate, sine is the \(y\)-coordinate.</li>
-        <li><strong>Tangent at the vertical asymptote.</strong> \(\tan(\pi/2)\) is undefined. It is not \(0\), and it is not infinity as a real number you can plug into the next step.</li>
-        <li><strong>Inverse outputs.</strong> \(\arccos\) never returns a negative angle. \(\arctan(-1)=-\pi/4\), not \(3\pi/4\), because \(3\pi/4\) is outside the range of arctangent.</li>
-      </ul>
-    </aside>
+    <section class="topic" id="topic-3" aria-labelledby="topic-3-heading">
+      <h2 id="topic-3-heading">Topic 3: Trigonometric Identities</h2>
 
-    <section id="examples" aria-labelledby="examples-heading">
-      <h2 id="examples-heading">Worked examples</h2>
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>An identity is true for every allowed angle. The Pythagorean identities come from the unit circle equation \(x^{2}+y^{2}=1\). Double-angle formulas rewrite \(\sin(2\theta)\) and \(\cos(2\theta)\) in terms of a single angle.</p>
+          <p>Use an identity when a problem asks you to simplify. Do not invent a “distribution” rule for sine or cosine of a sum.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Pythagorean</span>
+            <span class="formula-math">\( \sin^{2}\theta+\cos^{2}\theta=1 \), \( 1+\tan^{2}\theta=\sec^{2}\theta \), \( 1+\cot^{2}\theta=\csc^{2}\theta \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Reciprocal</span>
+            <span class="formula-math">\( \csc\theta=\dfrac{1}{\sin\theta} \), \( \sec\theta=\dfrac{1}{\cos\theta} \), \( \cot\theta=\dfrac{1}{\tan\theta} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Double-angle</span>
+            <span class="formula-math">\( \sin(2\theta)=2\sin\theta\cos\theta \), \( \cos(2\theta)=\cos^{2}\theta-\sin^{2}\theta \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Cosine, other forms</span>
+            <span class="formula-math">\( \cos(2\theta)=2\cos^{2}\theta-1=1-2\sin^{2}\theta \)</span>
+          </li>
+        </ul>
+      </div>
 
-      <article class="example">
-        <h3>Example 1 — Exact values from a reference angle</h3>
-        <p>Find \(\sin\dfrac{5\pi}{6}\), \(\cos\dfrac{5\pi}{6}\), and \(\tan\dfrac{5\pi}{6}\).</p>
-        <ol class="steps">
-          <li>\(\dfrac{5\pi}{6}\) is in quadrant II. The reference angle is \(\pi-\dfrac{5\pi}{6}=\dfrac{\pi}{6}\).</li>
-          <li>First-quadrant values: \(\sin\dfrac{\pi}{6}=\dfrac{1}{2}\) and \(\cos\dfrac{\pi}{6}=\dfrac{\sqrt{3}}{2}\).</li>
-          <li>In quadrant II, sine is positive and cosine is negative. Tangent, a quotient of those, is negative.</li>
-          <li>\(\tan\dfrac{5\pi}{6}=\dfrac{1/2}{-\sqrt{3}/2}=-\dfrac{1}{\sqrt{3}}=-\dfrac{\sqrt{3}}{3}\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( \dfrac{1}{2} \), \( -\dfrac{\sqrt{3}}{2} \), \( -\dfrac{\sqrt{3}}{3} \).</p>
-      </article>
+      <div class="video-pair">
+        <div class="topic-video">
+          <h3>Video: Pythagorean Identities</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/TpADRvW8zm8" title="Pythagorean Identities - Examples and Practice Problems, Trigonometry, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=TpADRvW8zm8" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        </div>
+        <div class="topic-video">
+          <h3>Video: Double-Angle Identities</h3>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/SE5SBTgrwH8" title="Double Angle Identities and Formulas of Sin, Cos and Tan, Trigonometry, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <p class="video-fallback"><a href="https://www.youtube.com/watch?v=SE5SBTgrwH8" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        </div>
+      </div>
 
-      <article class="example">
-        <h3>Example 2 — Simplify with a double-angle identity</h3>
-        <p>Simplify \(\dfrac{\sin(2\theta)}{2\sin\theta}\), assuming \(\sin\theta\neq 0\).</p>
-        <ol class="steps">
-          <li>Replace \(\sin(2\theta)\) with \(2\sin\theta\cos\theta\).</li>
-          <li>Cancel the common factor \(2\sin\theta\). The assumption \(\sin\theta\neq 0\) is what makes that legal. In radians, that excludes \(\theta=k\pi\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( \cos\theta \), for \(\sin\theta\neq 0\).</p>
-      </article>
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Distributing sine.</strong> \(\sin(a+b)\) is not \(\sin a+\sin b\). Use an identity or a reference angle.</li>
+        </ul>
+      </aside>
 
-      <article class="example">
-        <h3>Example 3 — Solve a cosine equation on one full turn</h3>
-        <p>Solve \(\cos\theta=\dfrac{1}{2}\) for \(\theta\) in \([0,2\pi)\).</p>
-        <ol class="steps">
-          <li>Cosine is positive in quadrants I and IV.</li>
-          <li>The reference angle with cosine \(\dfrac{1}{2}\) is \(\dfrac{\pi}{3}\).</li>
-          <li>Quadrant I gives \(\dfrac{\pi}{3}\). Quadrant IV gives \(2\pi-\dfrac{\pi}{3}=\dfrac{5\pi}{3}\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( \theta=\dfrac{\pi}{3} \) or \( \theta=\dfrac{5\pi}{3} \).</p>
-      </article>
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Simplify with a double-angle identity</h4>
+          <p>Simplify \(\dfrac{\sin(2\theta)}{2\sin\theta}\), assuming \(\sin\theta\neq 0\).</p>
+          <ol class="steps">
+            <li>Replace \(\sin(2\theta)\) with \(2\sin\theta\cos\theta\).</li>
+            <li>Cancel the common factor \(2\sin\theta\). The assumption \(\sin\theta\neq 0\) is what makes that legal. In radians, that excludes \(\theta=k\pi\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( \cos\theta \), for \(\sin\theta\neq 0\).</p>
+        </article>
+      </div>
 
-      <article class="example">
-        <h3>Example 4 — Inverse values and their ranges</h3>
-        <p>Evaluate \(\arccos\left(-\dfrac{1}{2}\right)\) and \(\arctan(-1)\).</p>
-        <ol class="steps">
-          <li>Arccosine returns an angle in \([0,\pi]\). Cosine is \(-\dfrac{1}{2}\) at \(\dfrac{2\pi}{3}\), which sits in that interval.</li>
-          <li>Arctangent returns an angle in \(\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)\). Tangent is \(-1\) at \(-\dfrac{\pi}{4}\).</li>
-          <li>\(\dfrac{3\pi}{4}\) also has tangent \(-1\), but it is outside the range of arctangent, so it is not the value of the inverse.</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( \arccos\left(-\dfrac{1}{2}\right)=\dfrac{2\pi}{3} \) and \( \arctan(-1)=-\dfrac{\pi}{4} \).</p>
-      </article>
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="tan-sum">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Complete the identity: \(1+\tan^{2}\theta=\) ?</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="tr-identity">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="tr-h3" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Divide \(\sin^{2}\theta+\cos^{2}\theta=1\) by \(\cos^{2}\theta\), or remember that tangent’s partner among the reciprocal functions is secant.</p></div></div>
+          </div>
+          <div class="reveal" id="tr-s3" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(\dfrac{\sin^{2}\theta}{\cos^{2}\theta}+1=\dfrac{1}{\cos^{2}\theta}\), so \(1+\tan^{2}\theta=\sec^{2}\theta\).</p>
+              <p><strong>Answer:</strong> \( \sec^{2}\theta \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
-    <section id="practice" aria-labelledby="practice-heading">
-      <h2 id="practice-heading">Quick self-check</h2>
-      <p>Try these before you open a solution. Nothing is submitted.</p>
+    <section class="topic" id="topic-4" aria-labelledby="topic-4-heading">
+      <h2 id="topic-4-heading">Topic 4: Solving Trigonometric Equations</h2>
 
-      <div class="problem" data-variant="150">
-        <h3>Problem 1</h3>
-        <p class="problem-prompt" aria-live="polite">Convert \(150^{\circ}\) to radians.</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="tr-radians">Generate new<span class="visually-hidden"> version of problem 1</span></button>
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>Isolate the trig function, find the reference angle, then place that angle in every quadrant where the sign matches. On \([0,2\pi)\), most equations have two solutions. Add the period only when the problem asks for all solutions.</p>
         </div>
-        <div class="reveal" id="tr-h1" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Multiply by \(\dfrac{\pi}{180}\) and reduce the fraction \(\dfrac{150}{180}\).</p></div></div>
-        </div>
-        <div class="reveal" id="tr-s1" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(150\cdot\dfrac{\pi}{180}=\dfrac{150\pi}{180}=\dfrac{5\pi}{6}\).</p>
-            <p><strong>Answer:</strong> \( \dfrac{5\pi}{6} \).</p>
-          </div></div>
-        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Cosine on one full turn</span>
+            <span class="formula-math">\( \cos\theta=c \) in \([0,2\pi)\): one angle in quadrant I or II, and its match in quadrant IV or III</span>
+          </li>
+          <li>
+            <span class="formula-name">All solutions</span>
+            <span class="formula-math">add \( 2\pi k \) for sine and cosine, and \( \pi k \) for tangent, once the solutions on one period are known</span>
+          </li>
+        </ul>
       </div>
 
-      <div class="problem" data-variant="cos:1/3|sin:3/2">
-        <h3>Problem 2</h3>
-        <p class="problem-prompt" aria-live="polite">Give the exact values of \(\cos\dfrac{\pi}{3}\) and \(\sin\dfrac{3\pi}{2}\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="tr-exact">Generate new<span class="visually-hidden"> version of problem 2</span></button>
+      <div class="topic-video">
+        <h3>Video: Solving Trigonometric Equations</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/kEcbxiLeGTc" title="Solving Trigonometric Equations By Finding All Solutions, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <div class="reveal" id="tr-h2" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>\(\pi/3\) is a first-quadrant angle, so cosine is the shorter adjacent side over \(2\). \(3\pi/2\) is the bottom intercept of the unit circle.</p></div></div>
-        </div>
-        <div class="reveal" id="tr-s2" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(\cos\dfrac{\pi}{3}=\dfrac{1}{2}\). The point at \(\dfrac{3\pi}{2}\) is \((0,-1)\), so the sine is \(-1\).</p>
-            <p><strong>Answer:</strong> \( \dfrac{1}{2} \) and \( -1 \).</p>
-          </div></div>
-        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=kEcbxiLeGTc" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
       </div>
 
-      <div class="problem" data-variant="tan-sum">
-        <h3>Problem 3</h3>
-        <p class="problem-prompt" aria-live="polite">Complete the identity: \(1+\tan^{2}\theta=\) ?</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="tr-identity">Generate new<span class="visually-hidden"> version of problem 3</span></button>
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Stopping at the reference angle.</strong> \(\cos\theta=\dfrac{1}{2}\) is true in quadrant I and quadrant IV. On \([0,2\pi)\) that is two answers, \(\dfrac{\pi}{3}\) and \(\dfrac{5\pi}{3}\), not one.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Solve a cosine equation on one full turn</h4>
+          <p>Solve \(\cos\theta=\dfrac{1}{2}\) for \(\theta\) in \([0,2\pi)\).</p>
+          <ol class="steps">
+            <li>Cosine is positive in quadrants I and IV.</li>
+            <li>The reference angle with cosine \(\dfrac{1}{2}\) is \(\dfrac{\pi}{3}\).</li>
+            <li>Quadrant I gives \(\dfrac{\pi}{3}\). Quadrant IV gives \(2\pi-\dfrac{\pi}{3}=\dfrac{5\pi}{3}\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( \theta=\dfrac{\pi}{3} \) or \( \theta=\dfrac{5\pi}{3} \).</p>
+        </article>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-5" aria-labelledby="topic-5-heading">
+      <h2 id="topic-5-heading">Topic 5: Inverse Trig Functions &amp; Their Ranges</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>Inverse functions return one angle. The range is part of the answer: an angle that has the right sine, cosine, or tangent still does not count if it sits outside that range.</p>
         </div>
-        <div class="reveal" id="tr-h3" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Divide \(\sin^{2}\theta+\cos^{2}\theta=1\) by \(\cos^{2}\theta\), or remember that tangent’s partner among the reciprocal functions is secant.</p></div></div>
-        </div>
-        <div class="reveal" id="tr-s3" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(\dfrac{\sin^{2}\theta}{\cos^{2}\theta}+1=\dfrac{1}{\cos^{2}\theta}\), so \(1+\tan^{2}\theta=\sec^{2}\theta\).</p>
-            <p><strong>Answer:</strong> \( \sec^{2}\theta \).</p>
-          </div></div>
-        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Inverse ranges</span>
+            <span class="formula-math">\( \arcsin: \left[-\frac{\pi}{2},\frac{\pi}{2}\right] \), \( \arccos: [0,\pi] \), \( \arctan: \left(-\frac{\pi}{2},\frac{\pi}{2}\right) \)</span>
+          </li>
+        </ul>
       </div>
 
-      <div class="problem" data-variant="all">
-        <h3>Problem 4</h3>
-        <p class="problem-prompt" aria-live="polite">State the range of \(\arcsin\), \(\arccos\), and \(\arctan\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="tr-range">Generate new<span class="visually-hidden"> version of problem 4</span></button>
+      <div class="topic-video">
+        <h3>Video: Inverse Trig Functions &amp; Their Ranges</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/jt7p-mCC0ng" title="Evaluating Inverse Trigonometric Functions, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-        <div class="reveal" id="tr-h4" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Arcsine and arctangent live around the right half of the \(y\)-axis, including negative angles. Arccosine lives on \([0,\pi]\), so it can return quadrant II angles and never returns a negative angle.</p></div></div>
-        </div>
-        <div class="reveal" id="tr-s4" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(\arcsin x\in\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\).</p>
-            <p>\(\arccos x\in[0,\pi]\).</p>
-            <p>\(\arctan x\in\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)\). The endpoints are not included, because tangent has vertical asymptotes there.</p>
-          </div></div>
-        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=jt7p-mCC0ng" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
       </div>
 
-      <div class="problem" data-variant="sin,2,1">
-        <h3>Problem 5</h3>
-        <p class="problem-prompt" aria-live="polite">What is the period of \(y=\sin(2x)\), and what is the domain of \(y=\tan x\)?</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="tr-period">Generate new<span class="visually-hidden"> version of problem 5</span></button>
-        </div>
-        <div class="reveal" id="tr-h5" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>The period of \(\sin(Bx)\) is \(\dfrac{2\pi}{|B|}\). Tangent is undefined where cosine is \(0\).</p></div></div>
-        </div>
-        <div class="reveal" id="tr-s5" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>Here \(B=2\), so the period is \(\dfrac{2\pi}{2}=\pi\).</p>
-            <p>Cosine is \(0\) at \(\dfrac{\pi}{2}+k\pi\). Those inputs are removed from the domain of tangent.</p>
-            <p><strong>Answer:</strong> period \(\pi\); domain all real \(x\) except \( x=\dfrac{\pi}{2}+k\pi \), \(k\) any integer.</p>
-          </div></div>
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Inverse outputs.</strong> \(\arccos\) never returns a negative angle. \(\arctan(-1)=-\pi/4\), not \(3\pi/4\), because \(3\pi/4\) is outside the range of arctangent.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Inverse values and their ranges</h4>
+          <p>Evaluate \(\arccos\left(-\dfrac{1}{2}\right)\) and \(\arctan(-1)\).</p>
+          <ol class="steps">
+            <li>Arccosine returns an angle in \([0,\pi]\). Cosine is \(-\dfrac{1}{2}\) at \(\dfrac{2\pi}{3}\), which sits in that interval.</li>
+            <li>Arctangent returns an angle in \(\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)\). Tangent is \(-1\) at \(-\dfrac{\pi}{4}\).</li>
+            <li>\(\dfrac{3\pi}{4}\) also has tangent \(-1\), but it is outside the range of arctangent, so it is not the value of the inverse.</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( \arccos\left(-\dfrac{1}{2}\right)=\dfrac{2\pi}{3} \) and \( \arctan(-1)=-\dfrac{\pi}{4} \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="all">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">State the range of \(\arcsin\), \(\arccos\), and \(\arctan\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="tr-range">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="tr-h4" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Arcsine and arctangent live around the right half of the \(y\)-axis, including negative angles. Arccosine lives on \([0,\pi]\), so it can return quadrant II angles and never returns a negative angle.</p></div></div>
+          </div>
+          <div class="reveal" id="tr-s4" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(\arcsin x\in\left[-\dfrac{\pi}{2},\dfrac{\pi}{2}\right]\).</p>
+              <p>\(\arccos x\in[0,\pi]\).</p>
+              <p>\(\arctan x\in\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)\). The endpoints are not included, because tangent has vertical asymptotes there.</p>
+            </div></div>
+          </div>
         </div>
       </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-6" aria-labelledby="topic-6-heading">
+      <h2 id="topic-6-heading">Topic 6: Trig Graphs, Period &amp; Domain</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>\(y=\sin x\) and \(y=\cos x\) have domain \(\mathbb{R}\), range \([-1,1]\), and period \(2\pi\). Stretching the input by \(B\) shortens or lengthens that period.</p>
+          <p>\(y=\tan x\) has period \(\pi\) and vertical asymptotes where cosine is \(0\). Those asymptotes are not values of the function.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Sine and cosine period</span>
+            <span class="formula-math">period of \( \sin(Bx) \) or \( \cos(Bx) \) is \( \dfrac{2\pi}{|B|} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Tangent period</span>
+            <span class="formula-math">period of \( \tan(Bx) \) is \( \dfrac{\pi}{|B|} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Domain of tangent</span>
+            <span class="formula-math">all real \(x\) except \( x=\dfrac{\pi}{2}+k\pi \), \(k\) any integer</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Trig Graphs, Period &amp; Domain</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/bm8oYKKlCXI" title="How To Graph Trigonometric Functions, Trigonometry, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=bm8oYKKlCXI" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistakes</h3>
+        <ul>
+          <li><strong>One period for every graph.</strong> Sine and cosine repeat every \(2\pi\). Tangent repeats every \(\pi\), and \(\sin(Bx)\) repeats every \(\dfrac{2\pi}{|B|}\), not every \(2\pi\), once \(B\) is not \(1\).</li>
+          <li><strong>Tangent at the vertical asymptote.</strong> \(\tan(\pi/2)\) is undefined. It is not \(0\), and it is not infinity as a real number you can plug into the next step.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Period and the domain of tangent</h4>
+          <p>What is the period of \(y=\cos(3x)\), and what is the domain of \(y=\tan x\)?</p>
+          <ol class="steps">
+            <li>For cosine, \(B=3\), so the period is \(\dfrac{2\pi}{3}\).</li>
+            <li>Tangent is undefined where cosine is \(0\), at \(x=\dfrac{\pi}{2}+k\pi\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> period \( \dfrac{2\pi}{3} \); domain all real \(x\) except \( x=\dfrac{\pi}{2}+k\pi \), \(k\) any integer.</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="sin,2,1">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">What is the period of \(y=\sin(2x)\), and what is the domain of \(y=\tan x\)?</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="tr-period">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="tr-h5" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The period of \(\sin(Bx)\) is \(\dfrac{2\pi}{|B|}\). Tangent is undefined where cosine is \(0\).</p></div></div>
+          </div>
+          <div class="reveal" id="tr-s5" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>Here \(B=2\), so the period is \(\dfrac{2\pi}{2}=\pi\).</p>
+              <p>Cosine is \(0\) at \(\dfrac{\pi}{2}+k\pi\). Those inputs are removed from the domain of tangent.</p>
+              <p><strong>Answer:</strong> period \(\pi\); domain all real \(x\) except \( x=\dfrac{\pi}{2}+k\pi \), \(k\) any integer.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
     <nav class="pager" aria-label="Module sequence">

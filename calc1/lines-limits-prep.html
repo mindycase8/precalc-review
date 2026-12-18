@@ -75,215 +75,362 @@
       <p>You do not need to evaluate that limit yet. You do need to recognize the fraction as a secant slope, and to know how a rational function behaves at a bad \(x\)-value and as \(x\) grows large. Those are the first limit questions of the semester.</p>
     </aside>
 
-    <section class="video-walkthrough" aria-labelledby="video-heading">
-      <h2 id="video-heading">Video Walkthrough</h2>
-      <p>If the limit preview feels dense on the page, watch this introduction to limits, then come back to the slope and asymptote practice.</p>
+    <nav class="topic-jump" aria-label="Jump to a topic">
+      <p class="topic-jump-label">Jump to a topic</p>
+      <ul>
+        <li><a href="#topic-1">1. Slope &amp; Point-Slope</a></li>
+        <li><a href="#topic-2">2. Average Rate of Change</a></li>
+        <li><a href="#topic-3">3. Asymptotes &amp; Holes</a></li>
+        <li><a href="#topic-4">4. End Behavior</a></li>
+        <li><a class="jump-preview" href="#preview">Preview: Limits</a></li>
+      </ul>
+    </nav>
+
+    <section class="topic" id="topic-1" aria-labelledby="topic-1-heading">
+      <h2 id="topic-1-heading">Topic 1: Slope &amp; Point-Slope Form</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>The slope between \((x_{1},y_{1})\) and \((x_{2},y_{2})\) is the change in \(y\) divided by the change in \(x\), provided \(x_{1}\neq x_{2}\). A vertical line has undefined slope.</p>
+          <p>Point-slope form uses a known point and that slope. It is the shape of a tangent-line answer once calculus supplies the slope.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Slope</span>
+            <span class="formula-math">\( m=\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}} \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Point-slope line</span>
+            <span class="formula-math">\( y-y_{1}=m(x-x_{1}) \)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Slope &amp; Point-Slope Form</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/yoHs1h5qtuQ" title="Point Slope Form - Basic Introduction - Algebra, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=yoHs1h5qtuQ" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistakes</h3>
+        <ul>
+          <li><strong>A swapped or half-applied sign.</strong> The slope from \((1,-2)\) uses \(y-(-2)\) in point-slope form, which is \(y+2\), not \(y-2\).</li>
+          <li><strong>Forgetting to distribute.</strong> \(y-5=3(x-2)\) becomes \(y-5=3x-6\), so \(y=3x-1\). Stopping at \(y=3x-6\) drops the \(+5\).</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — A line from a point and a slope</h4>
+          <p>Write the line through \((2,5)\) with slope \(3\), in point-slope form and in slope-intercept form.</p>
+          <ol class="steps">
+            <li>Point-slope: \(y-5=3(x-2)\).</li>
+            <li>Distribute: \(y-5=3x-6\).</li>
+            <li>Add \(5\): \(y=3x-1\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> \( y-5=3(x-2) \), or \( y=3x-1 \). This is the shape of a tangent-line answer once calculus supplies the slope.</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="1,-2,4">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Write the line through \((1,-2)\) with slope \(4\), in point-slope form.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="ln-point">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="ln-h1" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Subtract the \(y\)-coordinate, including its sign: \(y-(-2)\).</p></div></div>
+          </div>
+          <div class="reveal" id="ln-s1" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(y-(-2)=4(x-1)\), which is \(y+2=4(x-1)\).</p>
+              <p>If you want slope-intercept form as a check: \(y+2=4x-4\), so \(y=4x-6\).</p>
+              <p><strong>Answer:</strong> \( y+2=4(x-1) \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-2" aria-labelledby="topic-2-heading">
+      <h2 id="topic-2-heading">Topic 2: Average Rate of Change &amp; Secant Lines</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>On an interval \([a,b]\), the average rate of change of \(f\) is the slope of the secant line through \((a,f(a))\) and \((b,f(b))\). On a straight line, that rate is the slope, on every interval.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Average rate of change</span>
+            <span class="formula-math">\( \dfrac{f(b)-f(a)}{b-a} \)</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Average Rate of Change &amp; Secant Lines</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/f_Q0qlwlclQ" title="Average Rate of Change of a Function Over an Interval, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=f_Q0qlwlclQ" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Reporting only the change in output.</strong> The average rate of change divides \(f(b)-f(a)\) by \(b-a\). The numerator alone is not the rate.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — Average rate of change as a secant slope</h4>
+          <p>Find the average rate of change of \(f(x)=x^{2}\) on \([1,4]\), and write the secant line through the endpoints.</p>
+          <ol class="steps">
+            <li>\(f(4)=16\) and \(f(1)=1\).</li>
+            <li>Rate: \(\dfrac{16-1}{4-1}=\dfrac{15}{3}=5\).</li>
+            <li>The secant passes through \((1,1)\) with slope \(5\): \(y-1=5(x-1)\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> the average rate of change is \(5\). The secant line is \( y-1=5(x-1) \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="linear,3,-1,0,5">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Find the average rate of change of \(f(x)=3x-1\) from \(x=0\) to \(x=5\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="ln-rate">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="ln-h2" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Evaluate \(f(5)\) and \(f(0)\), then divide the change in output by \(5-0\). On a line, predict the result before you calculate.</p></div></div>
+          </div>
+          <div class="reveal" id="ln-s2" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(f(5)=14\) and \(f(0)=-1\), so \(\dfrac{14-(-1)}{5}=3\).</p>
+              <p>The function is already a line of slope \(3\), so every average rate of change equals that slope.</p>
+              <p><strong>Answer:</strong> \( 3 \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-3" aria-labelledby="topic-3-heading">
+      <h2 id="topic-3-heading">Topic 3: Vertical &amp; Horizontal Asymptotes and Holes</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>For a rational function, factor first. A factor that cancels is a hole, as long as it is not still in the denominator. A factor that remains in the denominator, and makes the numerator nonzero, is a vertical asymptote.</p>
+          <p>Horizontal asymptotes describe end behavior. Compare the degree of the numerator with the degree of the denominator. A curve may cross a horizontal asymptote somewhere in the middle. A vertical asymptote is different: the function is undefined there, and the graph does not cross it.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Numerator degree lower</span>
+            <span class="formula-math">horizontal asymptote \( y=0 \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Degrees equal</span>
+            <span class="formula-math">horizontal asymptote \( y= \) ratio of leading coefficients</span>
+          </li>
+          <li>
+            <span class="formula-name">Numerator degree higher</span>
+            <span class="formula-math">no horizontal asymptote. If it is higher by exactly \(1\), there is a slant asymptote.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: Vertical &amp; Horizontal Asymptotes and Holes</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/qGCKjuhA4eQ" title="Horizontal and Vertical Asymptotes - Slant / Oblique - Holes - Rational Function - Domain and Range, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=qGCKjuhA4eQ" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistakes</h3>
+        <ul>
+          <li><strong>Calling every canceled factor an asymptote.</strong> If the factor cancels and the simplified formula is defined, the original function has a hole, and the limit there can still exist.</li>
+          <li><strong>Mixing up \(x=\) and \(y=\).</strong> Vertical asymptotes are vertical lines \(x=\text{constant}\). Horizontal asymptotes are horizontal lines \(y=\text{constant}\).</li>
+          <li><strong>Treating a horizontal asymptote as a fence.</strong> \(y=\dfrac{x}{x^{2}+1}\) has horizontal asymptote \(y=0\) and still passes through the origin.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked examples</h3>
+        <article class="example">
+          <h4>Example 1 — Vertical and horizontal asymptotes</h4>
+          <p>Describe the asymptotes of \( f(x)=\dfrac{2x^{2}+3}{x^{2}-4} \).</p>
+          <ol class="steps">
+            <li>Factor the denominator: \((x-2)(x+2)\). The numerator \(2x^{2}+3\) is never \(0\), so nothing cancels.</li>
+            <li>The denominator is \(0\) at \(x=2\) and \(x=-2\), and the numerator is not. Both are vertical asymptotes.</li>
+            <li>The degrees are equal. The leading coefficients are \(2\) and \(1\), so the horizontal asymptote is \(y=2\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> vertical asymptotes \( x=2 \) and \( x=-2 \); horizontal asymptote \( y=2 \).</p>
+        </article>
+        <article class="example">
+          <h4>Example 2 — A hole is not an asymptote</h4>
+          <p>Describe \( g(x)=\dfrac{x^{2}-4}{x-2} \) near \(x=2\) and as \(x\) grows large.</p>
+          <ol class="steps">
+            <li>Factor: \(\dfrac{(x-2)(x+2)}{x-2}\).</li>
+            <li>For \(x\neq 2\), this equals \(x+2\). At \(x=2\) the original formula is undefined, so there is a hole. The \(y\)-value of the hole is \(2+2=4\).</li>
+            <li>There is no vertical asymptote. As \(x\to\pm\infty\), \(g(x)\) follows the line \(y=x+2\), so there is no horizontal asymptote. The degree of the numerator is exactly one more than the degree of the denominator, which is the slant-asymptote case. Here the slant asymptote is the line itself.</li>
+            <li>The limit statement, which is the calculus sentence for the hole, is \(\displaystyle\lim_{x\to 2} g(x)=4\), even though \(g(2)\) does not exist.</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> hole at \((2,4)\), no vertical or horizontal asymptote, and the graph otherwise matches \(y=x+2\).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="5,3,1,1,3,-2">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">Find the horizontal asymptote of \( y=\dfrac{5x^{3}+1}{x^{3}-2} \).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="ln-horizontal">Generate new<span class="visually-hidden"> version of problem 1</span></button>
+          </div>
+          <div class="reveal" id="ln-h3" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The degrees match. Use the leading coefficients, and ignore the lower-degree terms when you are only describing the ends.</p></div></div>
+          </div>
+          <div class="reveal" id="ln-s3" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>Both degrees are \(3\). The ratio of leading coefficients is \(\dfrac{5}{1}=5\).</p>
+              <p><strong>Answer:</strong> \( y=5 \).</p>
+            </div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="nohole:-3,3:-1">
+          <h4>Problem 2</h4>
+          <p class="problem-prompt" aria-live="polite">Find the vertical asymptotes of \( y=\dfrac{x+1}{x^{2}-9} \).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="ln-vertical">Generate new<span class="visually-hidden"> version of problem 2</span></button>
+          </div>
+          <div class="reveal" id="ln-h4" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Factor \(x^{2}-9\) as a difference of squares. A vertical asymptote happens where the denominator is \(0\) and the numerator is not.</p></div></div>
+          </div>
+          <div class="reveal" id="ln-s4" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>\(x^{2}-9=(x-3)(x+3)\). The numerator is \(0\) at \(x=-1\), which is not a denominator zero, so nothing cancels.</p>
+              <p>The denominator is \(0\) at \(x=3\) and \(x=-3\).</p>
+              <p><strong>Answer:</strong> \( x=3 \) and \( x=-3 \). As a bonus, the horizontal asymptote is \(y=0\) because the denominator has higher degree.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <section class="topic" id="topic-4" aria-labelledby="topic-4-heading">
+      <h2 id="topic-4-heading">Topic 4: End Behavior &amp; Limits at Infinity</h2>
+
+      <div class="topic-block">
+        <h3>Concept &amp; key formulas</h3>
+        <div class="concept-copy">
+          <p>End behavior is the limit as \(x\to\infty\) and as \(x\to-\infty\). For a rational function, only the leading terms survive. That limit is the height of the horizontal asymptote when the limit is a finite number.</p>
+        </div>
+        <ul class="formula-list">
+          <li>
+            <span class="formula-name">Lower degree on top</span>
+            <span class="formula-math">\( \displaystyle\lim_{x\to\pm\infty} \dfrac{p(x)}{q(x)}=0 \)</span>
+          </li>
+          <li>
+            <span class="formula-name">Equal degrees</span>
+            <span class="formula-math">the limit is the ratio of the leading coefficients</span>
+          </li>
+          <li>
+            <span class="formula-name">Higher degree on top</span>
+            <span class="formula-math">the limit is not a finite number</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="topic-video">
+        <h3>Video: End Behavior &amp; Limits at Infinity</h3>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/zdojAcdFjOc" title="Limits at Infinity of Rational Functions, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="video-fallback"><a href="https://www.youtube.com/watch?v=zdojAcdFjOc" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+
+      <aside class="callout callout-mistakes">
+        <h3>Common mistake</h3>
+        <ul>
+          <li><strong>Keeping the lower-degree terms in the ratio.</strong> As \(x\to\infty\), \(\dfrac{x^{2}}{2x^{2}+7}\) approaches \(\dfrac{1}{2}\). The constant \(7\) does not change that limit.</li>
+        </ul>
+      </aside>
+
+      <div class="topic-block">
+        <h3>Worked example</h3>
+        <article class="example">
+          <h4>Example — A limit at infinity</h4>
+          <p>What happens to \( \dfrac{3x+1}{x^{2}+4} \) as \(x\to\infty\)?</p>
+          <ol class="steps">
+            <li>The numerator has degree \(1\). The denominator has degree \(2\).</li>
+            <li>The denominator grows faster, so the fraction is squeezed toward \(0\).</li>
+          </ol>
+          <p class="example-answer"><strong>Answer:</strong> the expression approaches \( 0 \). The horizontal asymptote is \( y=0 \).</p>
+        </article>
+      </div>
+
+      <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="end,1,2,0,2,2,7">
+          <h4>Problem 1</h4>
+          <p class="problem-prompt" aria-live="polite">What happens to \( \dfrac{x^{2}}{2x^{2}+7} \) as \(x\to\infty\)?</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="ln-end">Generate new<span class="visually-hidden"> version of this problem</span></button>
+          </div>
+          <div class="reveal" id="ln-h5" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Degrees are equal. The constant \(7\) cannot compete with \(2x^{2}\) when \(x\) is huge.</p></div></div>
+          </div>
+          <div class="reveal" id="ln-s5" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution">
+              <p>Leading terms: \(\dfrac{x^{2}}{2x^{2}}=\dfrac{1}{2}\). So the horizontal asymptote is \(y=\dfrac{1}{2}\), and that is the end behavior in both directions.</p>
+              <p><strong>Answer:</strong> the expression approaches \( \dfrac{1}{2} \).</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+      <p class="topic-back"><a href="#main">Back to top</a></p>
+    </section>
+
+    <aside class="preview-card" id="preview" aria-labelledby="preview-heading">
+      <p class="eyebrow">Optional</p>
+      <h2 id="preview-heading">Calculus 1 Preview: Introduction to Limits</h2>
+      <p>This video is a preview of what comes next in Calculus 1. You do not need it to finish the topics above.</p>
       <div class="video-frame">
-        <iframe src="https://www.youtube-nocookie.com/embed/YNstP0ESndU" title="Calculus 1: Introduction to Limits, video walkthrough by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/YNstP0ESndU" title="Calculus 1 - Introduction to Limits, by the Organic Chemistry Tutor" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <p class="video-fallback"><a href="https://www.youtube.com/watch?v=YNstP0ESndU" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></p>
-    </section>
-
-    <section id="concepts" aria-labelledby="concepts-heading">
-      <h2 id="concepts-heading">Concept review</h2>
-      <div class="concept-copy">
-        <p>The slope between \((x_{1},y_{1})\) and \((x_{2},y_{2})\) is \(m=\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}}\), provided \(x_{1}\neq x_{2}\). A vertical line has undefined slope. Point-slope form uses a known point and that slope: \(y-y_{1}=m(x-x_{1})\).</p>
-        <p>On an interval \([a,b]\), the average rate of change of \(f\) is \(\dfrac{f(b)-f(a)}{b-a}\). It is the slope of the secant line through \((a,f(a))\) and \((b,f(b))\). On a straight line, that rate is the slope, on every interval.</p>
-        <p>For a rational function, factor first. A factor that cancels is a hole, as long as it is not still in the denominator. A factor that remains in the denominator, and makes the numerator nonzero, is a vertical asymptote.</p>
-        <p>Horizontal asymptotes describe end behavior, the limits as \(x\to\infty\) and as \(x\to-\infty\). Compare the degree of the numerator with the degree of the denominator.</p>
-      </div>
-      <h3>Key formulas</h3>
-      <ul class="formula-list">
-        <li>
-          <span class="formula-name">Slope</span>
-          <span class="formula-math">\( m=\dfrac{y_{2}-y_{1}}{x_{2}-x_{1}} \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Point-slope line</span>
-          <span class="formula-math">\( y-y_{1}=m(x-x_{1}) \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Average rate of change</span>
-          <span class="formula-math">\( \dfrac{f(b)-f(a)}{b-a} \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Numerator degree lower</span>
-          <span class="formula-math">horizontal asymptote \( y=0 \)</span>
-        </li>
-        <li>
-          <span class="formula-name">Degrees equal</span>
-          <span class="formula-math">horizontal asymptote \( y= \) ratio of leading coefficients</span>
-        </li>
-        <li>
-          <span class="formula-name">Numerator degree higher</span>
-          <span class="formula-math">no horizontal asymptote. If it is higher by exactly \(1\), there is a slant asymptote.</span>
-        </li>
-      </ul>
-      <p class="note">A horizontal asymptote is about the ends of the graph. A curve may cross that horizontal line somewhere in the middle. A vertical asymptote is different: the function is undefined there, and the graph does not cross it.</p>
-    </section>
-
-    <aside class="callout callout-mistakes">
-      <h2>Common mistakes to watch for</h2>
-      <ul>
-        <li><strong>A swapped or half-applied sign.</strong> The slope from \((1,-2)\) uses \(y-(-2)\) in point-slope form, which is \(y+2\), not \(y-2\).</li>
-        <li><strong>Forgetting to distribute.</strong> \(y-5=3(x-2)\) becomes \(y-5=3x-6\), so \(y=3x-1\). Stopping at \(y=3x-6\) drops the \(+5\).</li>
-        <li><strong>Calling every canceled factor an asymptote.</strong> If the factor cancels and the simplified formula is defined, the original function has a hole, and the limit there can still exist.</li>
-        <li><strong>Mixing up \(x=\) and \(y=\).</strong> Vertical asymptotes are vertical lines \(x=\text{constant}\). Horizontal asymptotes are horizontal lines \(y=\text{constant}\).</li>
-        <li><strong>Treating a horizontal asymptote as a fence.</strong> \(y=\dfrac{x}{x^{2}+1}\) has horizontal asymptote \(y=0\) and still passes through the origin.</li>
-      </ul>
     </aside>
-
-    <section id="examples" aria-labelledby="examples-heading">
-      <h2 id="examples-heading">Worked examples</h2>
-
-      <article class="example">
-        <h3>Example 1 — A line from a point and a slope</h3>
-        <p>Write the line through \((2,5)\) with slope \(3\), in point-slope form and in slope-intercept form.</p>
-        <ol class="steps">
-          <li>Point-slope: \(y-5=3(x-2)\).</li>
-          <li>Distribute: \(y-5=3x-6\).</li>
-          <li>Add \(5\): \(y=3x-1\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> \( y-5=3(x-2) \), or \( y=3x-1 \). This is the shape of a tangent-line answer once calculus supplies the slope.</p>
-      </article>
-
-      <article class="example">
-        <h3>Example 2 — Average rate of change as a secant slope</h3>
-        <p>Find the average rate of change of \(f(x)=x^{2}\) on \([1,4]\), and write the secant line through the endpoints.</p>
-        <ol class="steps">
-          <li>\(f(4)=16\) and \(f(1)=1\).</li>
-          <li>Rate: \(\dfrac{16-1}{4-1}=\dfrac{15}{3}=5\).</li>
-          <li>The secant passes through \((1,1)\) with slope \(5\): \(y-1=5(x-1)\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> the average rate of change is \(5\). The secant line is \( y-1=5(x-1) \).</p>
-      </article>
-
-      <article class="example">
-        <h3>Example 3 — Vertical and horizontal asymptotes</h3>
-        <p>Describe the asymptotes of \( f(x)=\dfrac{2x^{2}+3}{x^{2}-4} \).</p>
-        <ol class="steps">
-          <li>Factor the denominator: \((x-2)(x+2)\). The numerator \(2x^{2}+3\) is never \(0\), so nothing cancels.</li>
-          <li>The denominator is \(0\) at \(x=2\) and \(x=-2\), and the numerator is not. Both are vertical asymptotes.</li>
-          <li>The degrees are equal. The leading coefficients are \(2\) and \(1\), so the horizontal asymptote is \(y=2\).</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> vertical asymptotes \( x=2 \) and \( x=-2 \); horizontal asymptote \( y=2 \).</p>
-      </article>
-
-      <article class="example">
-        <h3>Example 4 — A hole is not an asymptote</h3>
-        <p>Describe \( g(x)=\dfrac{x^{2}-4}{x-2} \) near \(x=2\) and as \(x\) grows large.</p>
-        <ol class="steps">
-          <li>Factor: \(\dfrac{(x-2)(x+2)}{x-2}\).</li>
-          <li>For \(x\neq 2\), this equals \(x+2\). At \(x=2\) the original formula is undefined, so there is a hole. The \(y\)-value of the hole is \(2+2=4\).</li>
-          <li>There is no vertical asymptote. As \(x\to\pm\infty\), \(g(x)\) follows the line \(y=x+2\), so there is no horizontal asymptote. The degree of the numerator is exactly one more than the degree of the denominator, which is the slant-asymptote case. Here the slant asymptote is the line itself.</li>
-          <li>The limit statement, which is the calculus sentence for the hole, is \(\displaystyle\lim_{x\to 2} g(x)=4\), even though \(g(2)\) does not exist.</li>
-        </ol>
-        <p class="example-answer"><strong>Answer:</strong> hole at \((2,4)\), no vertical or horizontal asymptote, and the graph otherwise matches \(y=x+2\).</p>
-      </article>
-    </section>
-
-    <section id="practice" aria-labelledby="practice-heading">
-      <h2 id="practice-heading">Quick self-check</h2>
-      <p>Try these before you open a solution. Nothing is submitted.</p>
-
-      <div class="problem" data-variant="1,-2,4">
-        <h3>Problem 1</h3>
-        <p class="problem-prompt" aria-live="polite">Write the line through \((1,-2)\) with slope \(4\), in point-slope form.</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="ln-point">Generate new<span class="visually-hidden"> version of problem 1</span></button>
-        </div>
-        <div class="reveal" id="ln-h1" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Subtract the \(y\)-coordinate, including its sign: \(y-(-2)\).</p></div></div>
-        </div>
-        <div class="reveal" id="ln-s1" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(y-(-2)=4(x-1)\), which is \(y+2=4(x-1)\).</p>
-            <p>If you want slope-intercept form as a check: \(y+2=4x-4\), so \(y=4x-6\).</p>
-            <p><strong>Answer:</strong> \( y+2=4(x-1) \).</p>
-          </div></div>
-        </div>
-      </div>
-
-      <div class="problem" data-variant="linear,3,-1,0,5">
-        <h3>Problem 2</h3>
-        <p class="problem-prompt" aria-live="polite">Find the average rate of change of \(f(x)=3x-1\) from \(x=0\) to \(x=5\).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="ln-rate">Generate new<span class="visually-hidden"> version of problem 2</span></button>
-        </div>
-        <div class="reveal" id="ln-h2" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Evaluate \(f(5)\) and \(f(0)\), then divide the change in output by \(5-0\). On a line, predict the result before you calculate.</p></div></div>
-        </div>
-        <div class="reveal" id="ln-s2" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(f(5)=14\) and \(f(0)=-1\), so \(\dfrac{14-(-1)}{5}=3\).</p>
-            <p>The function is already a line of slope \(3\), so every average rate of change equals that slope.</p>
-            <p><strong>Answer:</strong> \( 3 \).</p>
-          </div></div>
-        </div>
-      </div>
-
-      <div class="problem" data-variant="5,3,1,1,3,-2">
-        <h3>Problem 3</h3>
-        <p class="problem-prompt" aria-live="polite">Find the horizontal asymptote of \( y=\dfrac{5x^{3}+1}{x^{3}-2} \).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="ln-horizontal">Generate new<span class="visually-hidden"> version of problem 3</span></button>
-        </div>
-        <div class="reveal" id="ln-h3" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>The degrees match. Use the leading coefficients, and ignore the lower-degree terms when you are only describing the ends.</p></div></div>
-        </div>
-        <div class="reveal" id="ln-s3" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>Both degrees are \(3\). The ratio of leading coefficients is \(\dfrac{5}{1}=5\).</p>
-            <p><strong>Answer:</strong> \( y=5 \).</p>
-          </div></div>
-        </div>
-      </div>
-
-      <div class="problem" data-variant="nohole:-3,3:-1">
-        <h3>Problem 4</h3>
-        <p class="problem-prompt" aria-live="polite">Find the vertical asymptotes of \( y=\dfrac{x+1}{x^{2}-9} \).</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="ln-vertical">Generate new<span class="visually-hidden"> version of problem 4</span></button>
-        </div>
-        <div class="reveal" id="ln-h4" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Factor \(x^{2}-9\) as a difference of squares. A vertical asymptote happens where the denominator is \(0\) and the numerator is not.</p></div></div>
-        </div>
-        <div class="reveal" id="ln-s4" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>\(x^{2}-9=(x-3)(x+3)\). The numerator is \(0\) at \(x=-1\), which is not a denominator zero, so nothing cancels.</p>
-            <p>The denominator is \(0\) at \(x=3\) and \(x=-3\).</p>
-            <p><strong>Answer:</strong> \( x=3 \) and \( x=-3 \). As a bonus, the horizontal asymptote is \(y=0\) because the denominator has higher degree.</p>
-          </div></div>
-        </div>
-      </div>
-
-      <div class="problem" data-variant="end,1,2,0,2,2,7">
-        <h3>Problem 5</h3>
-        <p class="problem-prompt" aria-live="polite">What happens to \( \dfrac{x^{2}}{2x^{2}+7} \) as \(x\to\infty\)?</p>
-        <div class="practice-actions">
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
-          <button type="button" class="toggle" aria-expanded="false" aria-controls="ln-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
-          <button type="button" class="generate-btn" data-generator="ln-end">Generate new<span class="visually-hidden"> version of problem 5</span></button>
-        </div>
-        <div class="reveal" id="ln-h5" aria-hidden="true">
-          <div class="reveal-inner"><div class="hint"><p>Degrees are equal. The constant \(7\) cannot compete with \(2x^{2}\) when \(x\) is huge.</p></div></div>
-        </div>
-        <div class="reveal" id="ln-s5" aria-hidden="true">
-          <div class="reveal-inner"><div class="solution">
-            <p>Leading terms: \(\dfrac{x^{2}}{2x^{2}}=\dfrac{1}{2}\). So the horizontal asymptote is \(y=\dfrac{1}{2}\), and that is the end behavior in both directions.</p>
-            <p><strong>Answer:</strong> the expression approaches \( \dfrac{1}{2} \).</p>
-          </div></div>
-        </div>
-      </div>
-    </section>
 
     <nav class="pager" aria-label="Module sequence">
       <a class="pager-link" href="trigonometry.html">
