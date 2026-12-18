@@ -20,11 +20,11 @@
     }
   }
 
-  function typesetMath() {
+  function typesetMath(root) {
     if (typeof window.renderMathInElement !== "function") {
       return;
     }
-    window.renderMathInElement(document.body, {
+    window.renderMathInElement(root || document.body, {
       delimiters: [
         { left: "\\[", right: "\\]", display: true },
         { left: "\\(", right: "\\)", display: false }
@@ -259,6 +259,42 @@
     return numbers.slice(0, -1).join(", ") + ", and " + numbers[numbers.length - 1];
   }
 
+  function initPractice() {
+    if (!window.PracticeGenerators) {
+      return;
+    }
+    var buttons = document.querySelectorAll(".generate-btn[data-generator]");
+    Array.prototype.forEach.call(buttons, function (button) {
+      button.addEventListener("click", function () {
+        var card = button.closest(".problem");
+        if (!card) {
+          return;
+        }
+        var variant = window.PracticeGenerators.generate(
+          button.getAttribute("data-generator"),
+          card.getAttribute("data-variant") || ""
+        );
+        var prompt = card.querySelector(".problem-prompt");
+        var hint = card.querySelector(".hint");
+        var solution = card.querySelector(".solution");
+        if (!prompt || !hint || !solution) {
+          return;
+        }
+        prompt.innerHTML = variant.prompt;
+        hint.innerHTML = variant.hint;
+        solution.innerHTML = variant.solution;
+        card.setAttribute("data-variant", variant.key);
+        Array.prototype.forEach.call(card.querySelectorAll(".toggle[aria-controls]"), function (toggle) {
+          var panel = document.getElementById(toggle.getAttribute("aria-controls"));
+          if (panel) {
+            setToggle(toggle, panel, false);
+          }
+        });
+        typesetMath(card);
+      });
+    });
+  }
+
   function initCopy() {
     var buttons = document.querySelectorAll(".copy-btn[data-copy]");
     Array.prototype.forEach.call(buttons, function (button) {
@@ -322,6 +358,7 @@
   function start() {
     typesetMath();
     initToggles();
+    initPractice();
     initDiagnostic();
     initCopy();
   }

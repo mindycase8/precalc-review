@@ -48,7 +48,7 @@
   <span class="embed-title">Trigonometry &amp; the Unit Circle</span>
 </div>
 <noscript>
-  <style>.reveal { grid-template-rows: 1fr !important; }</style>
+  <style>.reveal { grid-template-rows: 1fr !important; } .generate-btn { display: none !important; }</style>
   <p class="noscript">JavaScript is off, so formulas stay in plain text and every hint and solution is open.</p>
 </noscript>
 <main id="main" class="narrow">
@@ -246,12 +246,13 @@
       <h2 id="practice-heading">Quick self-check</h2>
       <p>Try these before you open a solution. Nothing is submitted.</p>
 
-      <div class="problem">
+      <div class="problem" data-variant="150">
         <h3>Problem 1</h3>
-        <p>Convert \(150^{\circ}\) to radians.</p>
+        <p class="problem-prompt" aria-live="polite">Convert \(150^{\circ}\) to radians.</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="tr-radians">Generate new<span class="visually-hidden"> version of problem 1</span></button>
         </div>
         <div class="reveal" id="tr-h1" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Multiply by \(\dfrac{\pi}{180}\) and reduce the fraction \(\dfrac{150}{180}\).</p></div></div>
@@ -264,12 +265,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="cos:1/3|sin:3/2">
         <h3>Problem 2</h3>
-        <p>Give the exact values of \(\cos\dfrac{\pi}{3}\) and \(\sin\dfrac{3\pi}{2}\).</p>
+        <p class="problem-prompt" aria-live="polite">Give the exact values of \(\cos\dfrac{\pi}{3}\) and \(\sin\dfrac{3\pi}{2}\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="tr-exact">Generate new<span class="visually-hidden"> version of problem 2</span></button>
         </div>
         <div class="reveal" id="tr-h2" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>\(\pi/3\) is a first-quadrant angle, so cosine is the shorter adjacent side over \(2\). \(3\pi/2\) is the bottom intercept of the unit circle.</p></div></div>
@@ -282,12 +284,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="tan-sum">
         <h3>Problem 3</h3>
-        <p>Complete the identity: \(1+\tan^{2}\theta=\) ?</p>
+        <p class="problem-prompt" aria-live="polite">Complete the identity: \(1+\tan^{2}\theta=\) ?</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="tr-identity">Generate new<span class="visually-hidden"> version of problem 3</span></button>
         </div>
         <div class="reveal" id="tr-h3" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Divide \(\sin^{2}\theta+\cos^{2}\theta=1\) by \(\cos^{2}\theta\), or remember that tangent’s partner among the reciprocal functions is secant.</p></div></div>
@@ -300,12 +303,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="all">
         <h3>Problem 4</h3>
-        <p>State the range of \(\arcsin\), \(\arccos\), and \(\arctan\).</p>
+        <p class="problem-prompt" aria-live="polite">State the range of \(\arcsin\), \(\arccos\), and \(\arctan\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="tr-range">Generate new<span class="visually-hidden"> version of problem 4</span></button>
         </div>
         <div class="reveal" id="tr-h4" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Arcsine and arctangent live around the right half of the \(y\)-axis, including negative angles. Arccosine lives on \([0,\pi]\), so it can return quadrant II angles and never returns a negative angle.</p></div></div>
@@ -319,12 +323,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="sin,2,1">
         <h3>Problem 5</h3>
-        <p>What is the period of \(y=\sin(2x)\), and what is the domain of \(y=\tan x\)?</p>
+        <p class="problem-prompt" aria-live="polite">What is the period of \(y=\sin(2x)\), and what is the domain of \(y=\tan x\)?</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="tr-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="tr-period">Generate new<span class="visually-hidden"> version of problem 5</span></button>
         </div>
         <div class="reveal" id="tr-h5" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>The period of \(\sin(Bx)\) is \(\dfrac{2\pi}{|B|}\). Tangent is undefined where cosine is \(0\).</p></div></div>
@@ -362,6 +367,7 @@
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="../js/generators.js"></script>
 <script defer src="../js/site.js"></script>
 </body>
 </html>

@@ -360,6 +360,25 @@ main {
   border-color: #e0c48a;
 }
 
+.generate-btn {
+  background: var(--link);
+  color: #fffdf9;
+  border: 1px solid var(--link);
+  padding: 0.45rem 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.generate-btn:hover {
+  background: #0e2c44;
+  border-color: #0e2c44;
+  color: #fffdf9;
+}
+
+.practice-actions > button {
+  min-height: 2.75rem;
+}
+
 .section-intro h2 {
   margin-top: 0.2rem;
 }
@@ -1042,8 +1061,10 @@ legend {
   .example,
   .option,
   .pager-link,
-  .snippet {
-    border: 1px solid CanvasText;
+  .snippet,
+  .generate-btn,
+  .toggle {
+    border: 1px solid ButtonText;
   }
 }
 

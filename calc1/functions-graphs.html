@@ -48,7 +48,7 @@
   <span class="embed-title">Functions, Domain &amp; Transformations</span>
 </div>
 <noscript>
-  <style>.reveal { grid-template-rows: 1fr !important; }</style>
+  <style>.reveal { grid-template-rows: 1fr !important; } .generate-btn { display: none !important; }</style>
   <p class="noscript">JavaScript is off, so formulas stay in plain text and every hint and solution is open.</p>
 </noscript>
 <main id="main" class="narrow">
@@ -191,12 +191,13 @@
       <h2 id="practice-heading">Quick self-check</h2>
       <p>Try these before you open a solution. Nothing is submitted.</p>
 
-      <div class="problem">
+      <div class="problem" data-variant="recip,0">
         <h3>Problem 1</h3>
-        <p>Let \(f(x)=\dfrac{1}{x}\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
+        <p class="problem-prompt" aria-live="polite">Let \(f(x)=\dfrac{1}{x}\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s1" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="fn-difference">Generate new<span class="visually-hidden"> version of problem 1</span></button>
         </div>
         <div class="reveal" id="fn-h1" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Write \(f(x+h)=\dfrac{1}{x+h}\). Combine \(\dfrac{1}{x+h}-\dfrac{1}{x}\) over the common denominator \(x(x+h)\) before you divide by \(h\).</p></div></div>
@@ -210,12 +211,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="1,5,left">
         <h3>Problem 2</h3>
-        <p>Find the domain of \( \sqrt{x-1}+\ln(5-x) \).</p>
+        <p class="problem-prompt" aria-live="polite">Find the domain of \( \sqrt{x-1}+\ln(5-x) \).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s2" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="fn-domain">Generate new<span class="visually-hidden"> version of problem 2</span></button>
         </div>
         <div class="reveal" id="fn-h2" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>The root includes its endpoint. The log excludes its endpoint. Write both inequalities, then intersect them.</p></div></div>
@@ -228,12 +230,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="-2,-3">
         <h3>Problem 3</h3>
-        <p>Describe how the graph of \(y=\sqrt{x+2}-3\) is obtained from \(y=\sqrt{x}\), and name the new starting point.</p>
+        <p class="problem-prompt" aria-live="polite">Describe how the graph of \(y=\sqrt{x+2}-3\) is obtained from \(y=\sqrt{x}\), and name the new starting point.</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s3" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="fn-transform">Generate new<span class="visually-hidden"> version of problem 3</span></button>
         </div>
         <div class="reveal" id="fn-h3" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Inside “\(x+2\)” is a horizontal shift. The “\(-3\)” is vertical. The parent square root starts at \((0,0)\).</p></div></div>
@@ -246,12 +249,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="1,-4,3">
         <h3>Problem 4</h3>
-        <p>Let \(f(x)=x-4\) and \(g(x)=x^{2}\). Compute \((f\circ g)(3)\) and \((g\circ f)(3)\).</p>
+        <p class="problem-prompt" aria-live="polite">Let \(f(x)=x-4\) and \(g(x)=x^{2}\). Compute \((f\circ g)(3)\) and \((g\circ f)(3)\).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s4" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="fn-compose">Generate new<span class="visually-hidden"> version of problem 4</span></button>
         </div>
         <div class="reveal" id="fn-h4" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>The function closest to the \(3\) acts first. For \(f\circ g\), square first. For \(g\circ f\), subtract \(4\) first.</p></div></div>
@@ -265,12 +269,13 @@
         </div>
       </div>
 
-      <div class="problem">
+      <div class="problem" data-variant="frac,4,1">
         <h3>Problem 5</h3>
-        <p>Find \(f^{-1}(x)\) if \( f(x)=\dfrac{x+1}{4} \).</p>
+        <p class="problem-prompt" aria-live="polite">Find \(f^{-1}(x)\) if \( f(x)=\dfrac{x+1}{4} \).</p>
         <div class="practice-actions">
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
           <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-s5" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+          <button type="button" class="generate-btn" data-generator="fn-inverse">Generate new<span class="visually-hidden"> version of problem 5</span></button>
         </div>
         <div class="reveal" id="fn-h5" aria-hidden="true">
           <div class="reveal-inner"><div class="hint"><p>Set \(y=\dfrac{x+1}{4}\), swap \(x\) and \(y\), then solve for \(y\). Check by composing.</p></div></div>
@@ -308,6 +313,7 @@
 </footer>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<script defer src="../js/generators.js"></script>
 <script defer src="../js/site.js"></script>
 </body>
 </html>
