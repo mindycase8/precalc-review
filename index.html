@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Pre-calculus review for Moorpark College calculus students. A private, static Calculus 1 readiness hub with a self-check diagnostic.">
+<meta name="description" content="Pre-calculus review for Moorpark College calculus students. A private, static Calculus 1 readiness hub with a 20-question diagnostic.">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#111317">
 <title>Pre-Calculus Review · Moorpark College</title>
@@ -143,139 +143,340 @@
 
     <section class="section-intro" id="diagnostic" aria-labelledby="diagnostic-heading">
       <h2 id="diagnostic-heading">Calculus 1 readiness diagnostic</h2>
-      <p>Ten questions, two from each module. It is a self-check, not a grade. Your answers stay in this browser tab and disappear when you refresh.</p>
+      <p>Twenty questions, four from each module. These are not warm-ups. The wrong answers are the mistakes calculus actually punishes: a sign error, an extra root, a closed endpoint, a canceled term instead of a factor. It is a self-check, not a grade.</p>
+      <p>A module is ready only at 4 out of 4. Three out of 4 still names the topic you missed. Two or fewer means start that module from the beginning. Your answers stay in this browser tab and disappear when you refresh or reset. Nothing is saved or sent.</p>
     </section>
 
     <div class="card quiz-card">
       <p id="quiz-alert" class="quiz-alert" role="alert" hidden></p>
-      <form id="diagnostic-form">
+      <form id="diagnostic-form" aria-labelledby="diagnostic-heading" autocomplete="off">
         <ol class="quiz-list">
-          <li class="quiz-item" data-module="algebra-factoring" data-answer="a">
-            <p class="q-topic">Question 1 · Algebra, Factoring &amp; Exponents</p>
+          <li id="question-1" class="quiz-item" data-module="algebra-factoring" data-topic="1" data-topic-title="Factoring Polynomials" data-answer="c">
+            <p class="q-topic">Question 1 · Algebra, Factoring &amp; Exponents · Topic 1</p>
             <fieldset>
-              <legend>Factor \(x^{2}-5x+6\).</legend>
+              <legend>Factor \(6x^{2}-11x-10\) completely.</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q1" value="a"> \( (x-2)(x-3) \)</label>
-                <label class="option"><input type="radio" name="q1" value="b"> \( (x+2)(x+3) \)</label>
-                <label class="option"><input type="radio" name="q1" value="c"> \( (x-1)(x-6) \)</label>
-                <label class="option"><input type="radio" name="q1" value="d"> \( (x-2)(x+3) \)</label>
+                <label class="option"><input type="radio" name="q1" value="a"> \( (2x+5)(3x-2) \)</label>
+                <label class="option"><input type="radio" name="q1" value="b"> \( (6x+5)(x-2) \)</label>
+                <label class="option"><input type="radio" name="q1" value="c"> \( (2x-5)(3x+2) \)</label>
+                <label class="option"><input type="radio" name="q1" value="d"> \( (3x-10)(2x+1) \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>The product \(ac=6\cdot(-10)=-60\). The pair that multiplies to \(-60\) and adds to \(-11\) is \(4\) and \(-15\). Split the middle term: \(6x^{2}+4x-15x-10=2x(3x+2)-5(3x+2)=(2x-5)(3x+2)\). The other three products expand to \(6x^{2}+11x-10\), \(6x^{2}-7x-10\), and \(6x^{2}-17x-10\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="algebra-factoring" data-answer="a">
-            <p class="q-topic">Question 2 · Algebra, Factoring &amp; Exponents</p>
+          <li id="question-2" class="quiz-item" data-module="algebra-factoring" data-topic="3" data-topic-title="Simplifying Complex Fractions" data-answer="a">
+            <p class="q-topic">Question 2 · Algebra, Factoring &amp; Exponents · Topic 3</p>
             <fieldset>
-              <legend>For \(x\neq 3\), simplify \(\dfrac{x^{2}-9}{x-3}\).</legend>
+              <legend>For \(h\neq 0\), \(x\neq 0\), and \(x\neq -h\), simplify \(\dfrac{\dfrac{1}{x+h}-\dfrac{1}{x}}{h}\).</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q2" value="a"> \( x+3 \)</label>
-                <label class="option"><input type="radio" name="q2" value="b"> \( x-3 \)</label>
-                <label class="option"><input type="radio" name="q2" value="c"> \( x^{2}-3 \)</label>
-                <label class="option"><input type="radio" name="q2" value="d"> \( 3 \)</label>
+                <label class="option"><input type="radio" name="q2" value="a"> \( -\dfrac{1}{x(x+h)} \)</label>
+                <label class="option"><input type="radio" name="q2" value="b"> \( \dfrac{1}{x(x+h)} \)</label>
+                <label class="option"><input type="radio" name="q2" value="c"> \( -\dfrac{1}{x^{2}} \)</label>
+                <label class="option"><input type="radio" name="q2" value="d"> \( -\dfrac{h}{x(x+h)} \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Subtract over a common denominator: \(\dfrac{1}{x+h}-\dfrac{1}{x}=\dfrac{x-(x+h)}{x(x+h)}=\dfrac{-h}{x(x+h)}\). Divide by \(h\) and cancel that factor: \(\dfrac{-h}{x(x+h)}\cdot\dfrac{1}{h}=-\dfrac{1}{x(x+h)}\). The positive fraction reverses the subtraction. \(-\dfrac{1}{x^{2}}\) is the limit as \(h\to 0\), not this quotient. \(-\dfrac{h}{x(x+h)}\) still has to be divided by \(h\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="functions-graphs" data-answer="a">
-            <p class="q-topic">Question 3 · Functions, Domain &amp; Transformations</p>
+          <li id="question-3" class="quiz-item" data-module="algebra-factoring" data-topic="4" data-topic-title="Exponent Rules, Negative &amp; Fractional Exponents" data-answer="d">
+            <p class="q-topic">Question 3 · Algebra, Factoring &amp; Exponents · Topic 4</p>
             <fieldset>
-              <legend>What is the domain of \(f(x)=\sqrt{x-2}\)?</legend>
+              <legend>For \(x&gt;0\), which expression is equivalent to \(x^{-1/2}-3x^{1/2}\)?</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q3" value="a"> \( [2,\infty) \)</label>
-                <label class="option"><input type="radio" name="q3" value="b"> \( (2,\infty) \)</label>
-                <label class="option"><input type="radio" name="q3" value="c"> \( (-\infty,2] \)</label>
-                <label class="option"><input type="radio" name="q3" value="d"> All real numbers</label>
+                <label class="option"><input type="radio" name="q3" value="a"> \( \dfrac{1}{\sqrt{x}}-3 \)</label>
+                <label class="option"><input type="radio" name="q3" value="b"> \( \dfrac{1-3x^{-1}}{\sqrt{x}} \)</label>
+                <label class="option"><input type="radio" name="q3" value="c"> \( \sqrt{x}\,(1-3x) \)</label>
+                <label class="option"><input type="radio" name="q3" value="d"> \( \dfrac{1-3x}{\sqrt{x}} \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Factor out the lowest power, \(x^{-1/2}\). The second exponent falls by \(\dfrac{1}{2}-\left(-\dfrac{1}{2}\right)=1\), so \(x^{-1/2}-3x^{1/2}=x^{-1/2}(1-3x)=\dfrac{1-3x}{\sqrt{x}}\). \(\dfrac{1}{\sqrt{x}}-3\) never factors the second term. \(\dfrac{1-3x^{-1}}{\sqrt{x}}\) sends that exponent the wrong direction. \(\sqrt{x}(1-3x)\) factors out the higher power instead.</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="functions-graphs" data-answer="a">
-            <p class="q-topic">Question 4 · Functions, Domain &amp; Transformations</p>
+          <li id="question-4" class="quiz-item" data-module="algebra-factoring" data-topic="5" data-topic-title="Rationalizing with Conjugates" data-answer="b">
+            <p class="q-topic">Question 4 · Algebra, Factoring &amp; Exponents · Topic 5</p>
             <fieldset>
-              <legend>If \(f(x)=x^{2}\) and \(g(x)=x+1\), what is \((f\circ g)(x)\)?</legend>
+              <legend>For \(x&gt;0\), which expression is equivalent to \(\dfrac{\sqrt{x+4}-2}{x}\)?</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q4" value="a"> \( (x+1)^{2} \)</label>
-                <label class="option"><input type="radio" name="q4" value="b"> \( x^{2}+1 \)</label>
-                <label class="option"><input type="radio" name="q4" value="c"> \( x^{2}+x+1 \)</label>
-                <label class="option"><input type="radio" name="q4" value="d"> \( x^{2}(x+1) \)</label>
+                <label class="option"><input type="radio" name="q4" value="a"> \( \dfrac{1}{\sqrt{x+4}-2} \)</label>
+                <label class="option"><input type="radio" name="q4" value="b"> \( \dfrac{1}{\sqrt{x+4}+2} \)</label>
+                <label class="option"><input type="radio" name="q4" value="c"> \( \dfrac{x+2}{x\left(\sqrt{x+4}+2\right)} \)</label>
+                <label class="option"><input type="radio" name="q4" value="d"> \( \dfrac{\sqrt{x+4}+2}{x} \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Multiply the numerator and the denominator by the conjugate \(\sqrt{x+4}+2\). The numerator becomes \((x+4)-4=x\), so \(\dfrac{x}{x\left(\sqrt{x+4}+2\right)}=\dfrac{1}{\sqrt{x+4}+2}\). The \(2\) has to be squared. A minus sign left in the denominator, or the conjugate parked over \(x\), is a different function. Stopping at \(x+2\) in the numerator means the \(2\) was not squared.</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="exponentials-logs" data-answer="a">
-            <p class="q-topic">Question 5 · Exponentials &amp; Logarithms</p>
+          <li id="question-5" class="quiz-item" data-module="functions-graphs" data-topic="1" data-topic-title="Function Notation &amp; the Difference Quotient" data-answer="c">
+            <p class="q-topic">Question 5 · Functions, Domain &amp; Transformations · Topic 1</p>
             <fieldset>
-              <legend>Solve \(e^{2x}=7\).</legend>
+              <legend>Simplify \(\dfrac{f(x+h)-f(x)}{h}\) for \(f(x)=2x^{2}-3x\), where \(h\neq 0\).</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q5" value="a"> \( x=\dfrac{1}{2}\ln 7 \)</label>
-                <label class="option"><input type="radio" name="q5" value="b"> \( x=\ln 7 \)</label>
-                <label class="option"><input type="radio" name="q5" value="c"> \( x=2\ln 7 \)</label>
-                <label class="option"><input type="radio" name="q5" value="d"> \( x=\ln\dfrac{7}{2} \)</label>
+                <label class="option"><input type="radio" name="q5" value="a"> \( 4x-3 \)</label>
+                <label class="option"><input type="radio" name="q5" value="b"> \( 4x+2h+3 \)</label>
+                <label class="option"><input type="radio" name="q5" value="c"> \( 4x+2h-3 \)</label>
+                <label class="option"><input type="radio" name="q5" value="d"> \( 4x+h-3 \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>\(f(x+h)=2(x+h)^{2}-3(x+h)=2x^{2}+4xh+2h^{2}-3x-3h\). Subtract \(f(x)\) to get \(4xh+2h^{2}-3h\). Divide by \(h\): \(4x+2h-3\). The expression \(4x-3\) is the derivative, which drops the \(h\) term this quotient still has. \(4x+2h+3\) comes from distributing \(-3(x+h)\) as \(-3x+3h\). \(4x+h-3\) loses the coefficient when \(2h^{2}\) is divided by \(h\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="exponentials-logs" data-answer="a">
-            <p class="q-topic">Question 6 · Exponentials &amp; Logarithms</p>
+          <li id="question-6" class="quiz-item" data-module="functions-graphs" data-topic="2" data-topic-title="Finding the Domain of a Function" data-answer="b">
+            <p class="q-topic">Question 6 · Functions, Domain &amp; Transformations · Topic 2</p>
             <fieldset>
-              <legend>For \(x&gt;0\) and \(y&gt;0\), expand \(\ln\dfrac{x^{2}}{y}\).</legend>
+              <legend>What is the domain of \(f(x)=\dfrac{\ln(5-x)}{\sqrt{x+2}}\)?</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q6" value="a"> \( 2\ln x-\ln y \)</label>
-                <label class="option"><input type="radio" name="q6" value="b"> \( 2\ln x+\ln y \)</label>
-                <label class="option"><input type="radio" name="q6" value="c"> \( \ln(2x)-\ln y \)</label>
-                <label class="option"><input type="radio" name="q6" value="d"> \( (\ln x)^{2}-\ln y \)</label>
+                <label class="option"><input type="radio" name="q6" value="a"> \( [-2,5) \)</label>
+                <label class="option"><input type="radio" name="q6" value="b"> \( (-2,5) \)</label>
+                <label class="option"><input type="radio" name="q6" value="c"> \( (-2,5] \)</label>
+                <label class="option"><input type="radio" name="q6" value="d"> \( [-2,5] \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>The logarithm needs \(5-x&gt;0\), so \(x&lt;5\). The square root is in the denominator, so \(x+2&gt;0\), which means \(x&gt;-2\), not \(x\ge -2\). At \(x=-2\) the denominator is \(0\). At \(x=5\), \(\ln 0\) is undefined. Both endpoints are out, and the domain is the open interval \((-2,5)\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="trigonometry" data-answer="a">
-            <p class="q-topic">Question 7 · Trigonometry &amp; the Unit Circle</p>
+          <li id="question-7" class="quiz-item" data-module="functions-graphs" data-topic="3" data-topic-title="Parent Functions &amp; Transformations" data-answer="a">
+            <p class="q-topic">Question 7 · Functions, Domain &amp; Transformations · Topic 3</p>
             <fieldset>
-              <legend>What is \(\sin\dfrac{\pi}{6}\)?</legend>
+              <legend>The point \((3,4)\) lies on the graph of \(y=f(x)\). Which point lies on the graph of \(y=-2f(x-5)\)?</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q7" value="a"> \( \dfrac{1}{2} \)</label>
-                <label class="option"><input type="radio" name="q7" value="b"> \( \dfrac{\sqrt{3}}{2} \)</label>
-                <label class="option"><input type="radio" name="q7" value="c"> \( \dfrac{\sqrt{2}}{2} \)</label>
-                <label class="option"><input type="radio" name="q7" value="d"> \( 0 \)</label>
+                <label class="option"><input type="radio" name="q7" value="a"> \( (8,-8) \)</label>
+                <label class="option"><input type="radio" name="q7" value="b"> \( (-2,-8) \)</label>
+                <label class="option"><input type="radio" name="q7" value="c"> \( (8,-4) \)</label>
+                <label class="option"><input type="radio" name="q7" value="d"> \( (8,8) \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>The input \(x-5\) shifts the graph right \(5\). The factor \(-2\) stretches heights by \(2\) and reflects them across the \(x\)-axis. The \(x\)-coordinate \(3\) moves to \(8\), and the \(y\)-coordinate \(4\) becomes \(-2\cdot 4=-8\). The image is \((8,-8)\). \((-2,-8)\) shifts left. \((8,-4)\) reflects without the stretch. \((8,8)\) stretches without the reflection.</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="trigonometry" data-answer="a">
-            <p class="q-topic">Question 8 · Trigonometry &amp; the Unit Circle</p>
+          <li id="question-8" class="quiz-item" data-module="functions-graphs" data-topic="6" data-topic-title="Inverse Functions" data-answer="d">
+            <p class="q-topic">Question 8 · Functions, Domain &amp; Transformations · Topic 6</p>
             <fieldset>
-              <legend>Which equation is an identity?</legend>
+              <legend>If \(f(x)=\dfrac{2x-1}{x+3}\), what is \(f^{-1}(x)\)?</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q8" value="a"> \( \sin^{2}\theta+\cos^{2}\theta=1 \)</label>
-                <label class="option"><input type="radio" name="q8" value="b"> \( \sin\theta+\cos\theta=1 \)</label>
-                <label class="option"><input type="radio" name="q8" value="c"> \( 1+\tan^{2}\theta=\csc^{2}\theta \)</label>
-                <label class="option"><input type="radio" name="q8" value="d"> \( \cos(2\theta)=\cos^{2}\theta+\sin^{2}\theta \)</label>
+                <label class="option"><input type="radio" name="q8" value="a"> \( \dfrac{x+3}{2x-1} \)</label>
+                <label class="option"><input type="radio" name="q8" value="b"> \( \dfrac{3x-1}{2-x} \)</label>
+                <label class="option"><input type="radio" name="q8" value="c"> \( \dfrac{2x+1}{3-x} \)</label>
+                <label class="option"><input type="radio" name="q8" value="d"> \( \dfrac{3x+1}{2-x} \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Set \(y=\dfrac{2x-1}{x+3}\). Then \(y(x+3)=2x-1\), so \(xy+3y=2x-1\) and \(xy-2x=-3y-1\). Factor: \(x(y-2)=-(3y+1)\), hence \(x=\dfrac{3y+1}{2-y}\). Rename the input: \(f^{-1}(x)=\dfrac{3x+1}{2-x}\). The reciprocal \(\dfrac{x+3}{2x-1}\) swaps the formula without solving it. \(\dfrac{3x-1}{2-x}\) loses the sign on the constant \(1\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="lines-limits-prep" data-answer="a">
-            <p class="q-topic">Question 9 · Lines, Rates of Change &amp; Limits Prep</p>
+          <li id="question-9" class="quiz-item" data-module="exponentials-logs" data-topic="1" data-topic-title="Exponential &amp; Logarithmic Basics" data-answer="b">
+            <p class="q-topic">Question 9 · Exponentials &amp; Logarithms · Topic 1</p>
             <fieldset>
-              <legend>What is the slope of the line through \((1,2)\) and \((4,8)\)?</legend>
+              <legend>Simplify \(e^{2\ln 3-\ln 5}\).</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q9" value="a"> \( 2 \)</label>
-                <label class="option"><input type="radio" name="q9" value="b"> \( \dfrac{1}{2} \)</label>
-                <label class="option"><input type="radio" name="q9" value="c"> \( 6 \)</label>
-                <label class="option"><input type="radio" name="q9" value="d"> \( 3 \)</label>
+                <label class="option"><input type="radio" name="q9" value="a"> \( \dfrac{6}{5} \)</label>
+                <label class="option"><input type="radio" name="q9" value="b"> \( \dfrac{9}{5} \)</label>
+                <label class="option"><input type="radio" name="q9" value="c"> \( 4 \)</label>
+                <label class="option"><input type="radio" name="q9" value="d"> \( \dfrac{3}{5} \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>\(e^{2\ln 3-\ln 5}=e^{\ln(3^{2})-\ln 5}=e^{\ln(9/5)}=\dfrac{9}{5}\). The coefficient \(2\) becomes a power, so \(2\ln 3=\ln 9\), not \(\ln 6\). The value \(4\) is \(9-5\), which distributes the exponential over a subtraction. \(\dfrac{3}{5}\) drops the coefficient \(2\).</p>
+            </div>
           </li>
-          <li class="quiz-item" data-module="lines-limits-prep" data-answer="a">
-            <p class="q-topic">Question 10 · Lines, Rates of Change &amp; Limits Prep</p>
+          <li id="question-10" class="quiz-item" data-module="exponentials-logs" data-topic="2" data-topic-title="Log Properties — Expanding &amp; Condensing" data-answer="c">
+            <p class="q-topic">Question 10 · Exponentials &amp; Logarithms · Topic 2</p>
             <fieldset>
-              <legend>What is the horizontal asymptote of \(y=\dfrac{2x^{2}+1}{x^{2}-4}\)?</legend>
+              <legend>For \(x&gt;0\), \(y&gt;0\), and \(z&gt;0\), expand completely: \(\ln\left(\dfrac{x^{3}\sqrt{y}}{z^{2}}\right)\).</legend>
               <div class="options">
-                <label class="option"><input type="radio" name="q10" value="a"> \( y=2 \)</label>
-                <label class="option"><input type="radio" name="q10" value="b"> \( y=0 \)</label>
-                <label class="option"><input type="radio" name="q10" value="c"> \( y=1 \)</label>
-                <label class="option"><input type="radio" name="q10" value="d"> \( x=2 \)</label>
+                <label class="option"><input type="radio" name="q10" value="a"> \( 3\ln x+\dfrac{1}{2}\ln y+2\ln z \)</label>
+                <label class="option"><input type="radio" name="q10" value="b"> \( 3\ln x+2\ln y-2\ln z \)</label>
+                <label class="option"><input type="radio" name="q10" value="c"> \( 3\ln x+\dfrac{1}{2}\ln y-2\ln z \)</label>
+                <label class="option"><input type="radio" name="q10" value="d"> \( 3\ln x+\dfrac{1}{2}\ln y-\ln z \)</label>
               </div>
             </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>\(\ln\left(\dfrac{x^{3}y^{1/2}}{z^{2}}\right)=\ln(x^{3})+\ln(y^{1/2})-\ln(z^{2})=3\ln x+\dfrac{1}{2}\ln y-2\ln z\). The quotient subtracts. The square root is the exponent \(\dfrac{1}{2}\), not \(2\). The power on \(z\) stays on the logarithm as the coefficient \(2\).</p>
+            </div>
+          </li>
+          <li id="question-11" class="quiz-item" data-module="exponentials-logs" data-topic="3" data-topic-title="Solving Exponential Equations" data-answer="a">
+            <p class="q-topic">Question 11 · Exponentials &amp; Logarithms · Topic 3</p>
+            <fieldset>
+              <legend>Solve \(e^{2x}-5e^{x}+6=0\).</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q11" value="a"> \( x=\ln 2 \) or \( x=\ln 3 \)</label>
+                <label class="option"><input type="radio" name="q11" value="b"> \( x=2 \) or \( x=3 \)</label>
+                <label class="option"><input type="radio" name="q11" value="c"> \( x=\ln 4 \) or \( x=\ln 6 \)</label>
+                <label class="option"><input type="radio" name="q11" value="d"> \( x=\ln 2 \) only</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Let \(u=e^{x}&gt;0\). Then \(u^{2}-5u+6=(u-2)(u-3)=0\), so \(u=2\) or \(u=3\). Both are positive, and both count: \(x=\ln 2\) or \(x=\ln 3\). Reporting \(2\) and \(3\) skips the logarithm. \(\ln 4\) and \(\ln 6\) skip the division by \(2\) in the quadratic formula. Keeping only \(\ln 2\) drops a valid root.</p>
+            </div>
+          </li>
+          <li id="question-12" class="quiz-item" data-module="exponentials-logs" data-topic="4" data-topic-title="Solving Logarithmic Equations &amp; Checking Domain" data-answer="d">
+            <p class="q-topic">Question 12 · Exponentials &amp; Logarithms · Topic 4</p>
+            <fieldset>
+              <legend>Solve \(\log_{2}(x)+\log_{2}(x-6)=4\).</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q12" value="a"> \( x=8 \) and \( x=-2 \)</label>
+                <label class="option"><input type="radio" name="q12" value="b"> \( x=16 \)</label>
+                <label class="option"><input type="radio" name="q12" value="c"> \( x=11 \)</label>
+                <label class="option"><input type="radio" name="q12" value="d"> \( x=8 \) only</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Combine the logs: \(\log_{2}\big(x(x-6)\big)=4\), so \(x(x-6)=2^{4}=16\). Then \(x^{2}-6x-16=0\) and \((x-8)(x+2)=0\). The candidates are \(x=8\) and \(x=-2\). Both arguments must be positive, so \(x&gt;0\) and \(x-6&gt;0\), which means \(x&gt;6\). Reject \(x=-2\). The check \(\log_{2}8+\log_{2}2=3+1=4\) confirms \(x=8\) only. Listing both roots skips the domain. \(x=16\) uses \(4\) instead of \(2^{4}\). \(x=11\) adds the arguments instead of multiplying them.</p>
+            </div>
+          </li>
+          <li id="question-13" class="quiz-item" data-module="trigonometry" data-topic="2" data-topic-title="The Unit Circle &amp; Exact Trig Values" data-answer="b">
+            <p class="q-topic">Question 13 · Trigonometry &amp; the Unit Circle · Topic 2</p>
+            <fieldset>
+              <legend>What is the exact value of \(\sec\left(\dfrac{5\pi}{6}\right)\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q13" value="a"> \( \dfrac{2\sqrt{3}}{3} \)</label>
+                <label class="option"><input type="radio" name="q13" value="b"> \( -\dfrac{2\sqrt{3}}{3} \)</label>
+                <label class="option"><input type="radio" name="q13" value="c"> \( -2 \)</label>
+                <label class="option"><input type="radio" name="q13" value="d"> \( -\dfrac{\sqrt{3}}{2} \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>\(\dfrac{5\pi}{6}\) is in quadrant II, and the reference angle is \(\dfrac{\pi}{6}\). Cosine is negative there: \(\cos\dfrac{5\pi}{6}=-\dfrac{\sqrt{3}}{2}\). The secant is the reciprocal, \(-\dfrac{2}{\sqrt{3}}=-\dfrac{2\sqrt{3}}{3}\). The positive value drops the quadrant sign. \(-2\) is \(\sec\dfrac{2\pi}{3}\). \(-\dfrac{\sqrt{3}}{2}\) is the cosine, not the secant.</p>
+            </div>
+          </li>
+          <li id="question-14" class="quiz-item" data-module="trigonometry" data-topic="3" data-topic-title="Trigonometric Identities" data-answer="c">
+            <p class="q-topic">Question 14 · Trigonometry &amp; the Unit Circle · Topic 3</p>
+            <fieldset>
+              <legend>Wherever both sides are defined, which expression equals \(\dfrac{1-\cos(2x)}{\sin x}\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q14" value="a"> \( 2\cos x \)</label>
+                <label class="option"><input type="radio" name="q14" value="b"> \( \sin x \)</label>
+                <label class="option"><input type="radio" name="q14" value="c"> \( 2\sin x \)</label>
+                <label class="option"><input type="radio" name="q14" value="d"> \( 2\csc x \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Use \(\cos(2x)=1-2\sin^{2}x\). Then \(1-\cos(2x)=2\sin^{2}x\), and \(\dfrac{2\sin^{2}x}{\sin x}=2\sin x\) when \(\sin x\neq 0\). Replacing \(1-\cos(2x)\) with \(\sin(2x)\) produces \(2\cos x\) instead. \(\sin x\) drops the factor \(2\). \(2\csc x\) cancels both factors of \(\sin x\).</p>
+            </div>
+          </li>
+          <li id="question-15" class="quiz-item" data-module="trigonometry" data-topic="4" data-topic-title="Solving Trigonometric Equations" data-answer="a">
+            <p class="q-topic">Question 15 · Trigonometry &amp; the Unit Circle · Topic 4</p>
+            <fieldset>
+              <legend>Which set is the complete solution of \(2\cos^{2}x-\cos x=0\) on \([0,2\pi)\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q15" value="a"> \( \dfrac{\pi}{3},\ \dfrac{\pi}{2},\ \dfrac{3\pi}{2},\ \dfrac{5\pi}{3} \)</label>
+                <label class="option"><input type="radio" name="q15" value="b"> \( \dfrac{\pi}{3},\ \dfrac{5\pi}{3} \)</label>
+                <label class="option"><input type="radio" name="q15" value="c"> \( \dfrac{\pi}{3},\ \dfrac{2\pi}{3},\ \dfrac{\pi}{2},\ \dfrac{3\pi}{2} \)</label>
+                <label class="option"><input type="radio" name="q15" value="d"> \( \dfrac{\pi}{6},\ \dfrac{\pi}{2},\ \dfrac{3\pi}{2},\ \dfrac{11\pi}{6} \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Factor: \(\cos x\,(2\cos x-1)=0\). So \(\cos x=0\) or \(\cos x=\dfrac{1}{2}\). On \([0,2\pi)\), cosine is \(0\) at \(\dfrac{\pi}{2}\) and \(\dfrac{3\pi}{2}\), and cosine is \(\dfrac{1}{2}\) at \(\dfrac{\pi}{3}\) and \(\dfrac{5\pi}{3}\). Dividing by \(\cos x\) loses the two zeros. Cosine is \(-\dfrac{1}{2}\) at \(\dfrac{2\pi}{3}\), not \(\dfrac{1}{2}\). The reference angle for \(\dfrac{1}{2}\) is \(\dfrac{\pi}{3}\), not \(\dfrac{\pi}{6}\).</p>
+            </div>
+          </li>
+          <li id="question-16" class="quiz-item" data-module="trigonometry" data-topic="5" data-topic-title="Inverse Trig Functions &amp; Their Ranges" data-answer="d">
+            <p class="q-topic">Question 16 · Trigonometry &amp; the Unit Circle · Topic 5</p>
+            <fieldset>
+              <legend>Evaluate \(\tan\left(\arccos\left(-\dfrac{3}{5}\right)\right)\).</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q16" value="a"> \( \dfrac{4}{3} \)</label>
+                <label class="option"><input type="radio" name="q16" value="b"> \( -\dfrac{3}{4} \)</label>
+                <label class="option"><input type="radio" name="q16" value="c"> \( \dfrac{3}{5} \)</label>
+                <label class="option"><input type="radio" name="q16" value="d"> \( -\dfrac{4}{3} \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>The range of arccosine is \([0,\pi]\), so \(\theta=\arccos\left(-\dfrac{3}{5}\right)\) is in quadrant II. Then \(\cos\theta=-\dfrac{3}{5}\) and \(\sin\theta=\sqrt{1-\dfrac{9}{25}}=\dfrac{4}{5}\). Tangent keeps the quadrant II sign: \(\tan\theta=\dfrac{4/5}{-3/5}=-\dfrac{4}{3}\). \(\dfrac{4}{3}\) drops that sign. \(-\dfrac{3}{4}\) swaps the legs. \(\dfrac{3}{5}\) is the absolute value of the cosine.</p>
+            </div>
+          </li>
+          <li id="question-17" class="quiz-item" data-module="lines-limits-prep" data-topic="1" data-topic-title="Slope &amp; Point-Slope Form" data-answer="b">
+            <p class="q-topic">Question 17 · Lines, Rates of Change &amp; Limits Prep · Topic 1</p>
+            <fieldset>
+              <legend>Which equation is the line perpendicular to \(2x+3y=6\) that passes through \((4,-1)\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q17" value="a"> \( y=-\dfrac{2}{3}x+\dfrac{5}{3} \)</label>
+                <label class="option"><input type="radio" name="q17" value="b"> \( y=\dfrac{3}{2}x-7 \)</label>
+                <label class="option"><input type="radio" name="q17" value="c"> \( y=-\dfrac{3}{2}x+5 \)</label>
+                <label class="option"><input type="radio" name="q17" value="d"> \( y=\dfrac{3}{2}x-5 \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Rewrite \(2x+3y=6\) as \(y=-\dfrac{2}{3}x+2\). A perpendicular slope is the negative reciprocal \(\dfrac{3}{2}\). Through \((4,-1)\): \(y+1=\dfrac{3}{2}(x-4)\), so \(y=\dfrac{3}{2}x-7\). The slope \(-\dfrac{2}{3}\) is parallel to the given line. The slope \(-\dfrac{3}{2}\) is only the reciprocal, and the product of the slopes is \(+1\) rather than \(-1\). \(y=\dfrac{3}{2}x-5\) has the right slope but passes through \((4,1)\), not \((4,-1)\).</p>
+            </div>
+          </li>
+          <li id="question-18" class="quiz-item" data-module="lines-limits-prep" data-topic="2" data-topic-title="Average Rate of Change &amp; Secant Lines" data-answer="c">
+            <p class="q-topic">Question 18 · Lines, Rates of Change &amp; Limits Prep · Topic 2</p>
+            <fieldset>
+              <legend>What is the average rate of change of \(f(x)=x^{2}-2x\) on \([1,4]\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q18" value="a"> \( \dfrac{1}{3} \)</label>
+                <label class="option"><input type="radio" name="q18" value="b"> \( 9 \)</label>
+                <label class="option"><input type="radio" name="q18" value="c"> \( 3 \)</label>
+                <label class="option"><input type="radio" name="q18" value="d"> \( 6 \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>\(f(4)=16-8=8\) and \(f(1)=1-2=-1\). The average rate is \(\dfrac{8-(-1)}{4-1}=\dfrac{9}{3}=3\). \(\dfrac{1}{3}\) inverts the quotient. \(9\) is the change in output before dividing by the change in input. \(6\) is the derivative \(f'(4)=2\cdot 4-2\), an instantaneous rate at the right endpoint.</p>
+            </div>
+          </li>
+          <li id="question-19" class="quiz-item" data-module="lines-limits-prep" data-topic="3" data-topic-title="Vertical &amp; Horizontal Asymptotes and Holes" data-answer="a">
+            <p class="q-topic">Question 19 · Lines, Rates of Change &amp; Limits Prep · Topic 3</p>
+            <fieldset>
+              <legend>Which statement describes the discontinuities of \(f(x)=\dfrac{x^{2}-4}{x^{2}+x-6}\)?</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q19" value="a"> Hole at \(\left(2,\dfrac{4}{5}\right)\) and vertical asymptote \(x=-3\)</label>
+                <label class="option"><input type="radio" name="q19" value="b"> Vertical asymptotes at \(x=2\) and \(x=-3\), and no hole</label>
+                <label class="option"><input type="radio" name="q19" value="c"> Hole at \(x=-3\) and vertical asymptote \(x=2\)</label>
+                <label class="option"><input type="radio" name="q19" value="d"> Hole at \(\left(2,-4\right)\) and vertical asymptote \(x=-3\)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>Factor: \(x^{2}-4=(x-2)(x+2)\) and \(x^{2}+x-6=(x+3)(x-2)\). The factor \(x-2\) cancels, so \(x=2\) is a hole, not a vertical asymptote. The factor \(x+3\) stays in the denominator, so \(x=-3\) is a vertical asymptote. For \(x\neq 2\), \(f(x)=\dfrac{x+2}{x+3}\), and the hole is \(\left(2,\dfrac{4}{5}\right)\). Calling both denominator zeros asymptotes skips the cancel. Swapping them swaps the hole and the asymptote. The height \(-4\) is \(\dfrac{2+2}{2-3}\), from the denominator \(x-3\) instead of \(x+3\).</p>
+            </div>
+          </li>
+          <li id="question-20" class="quiz-item" data-module="lines-limits-prep" data-topic="4" data-topic-title="End Behavior &amp; Limits at Infinity" data-answer="d">
+            <p class="q-topic">Question 20 · Lines, Rates of Change &amp; Limits Prep · Topic 4</p>
+            <fieldset>
+              <legend>Evaluate \(\lim_{x\to\infty}\dfrac{\sqrt{9x^{2}+5}}{2x-1}\).</legend>
+              <div class="options">
+                <label class="option"><input type="radio" name="q20" value="a"> \( -\dfrac{3}{2} \)</label>
+                <label class="option"><input type="radio" name="q20" value="b"> \( \dfrac{9}{2} \)</label>
+                <label class="option"><input type="radio" name="q20" value="c"> \( 3 \)</label>
+                <label class="option"><input type="radio" name="q20" value="d"> \( \dfrac{3}{2} \)</label>
+              </div>
+            </fieldset>
+            <div class="q-feedback" hidden>
+              <p class="q-feedback-lead"></p>
+              <p>For \(x&gt;0\), \(\sqrt{x^{2}}=x\), not \(-x\). Factor \(x\) from the root and the denominator: \(\dfrac{\sqrt{9+\dfrac{5}{x^{2}}}}{2-\dfrac{1}{x}}\). As \(x\to\infty\) this tends to \(\dfrac{\sqrt{9}}{2}=\dfrac{3}{2}\). The value \(-\dfrac{3}{2}\) is the limit as \(x\to-\infty\). \(\dfrac{9}{2}\) skips the square root on the leading coefficient. \(3\) drops the \(2\) in the denominator.</p>
+            </div>
           </li>
         </ol>
         <div class="quiz-actions">
-          <button type="button" class="btn" id="grade-diagnostic">See my recommendations</button>
+          <button type="button" class="btn" id="grade-diagnostic">Check my answers</button>
         </div>
       </form>
-      <div id="quiz-results" class="quiz-results" role="region" aria-live="polite" hidden></div>
+      <div id="quiz-results" class="quiz-results" role="region" aria-live="polite" aria-label="Diagnostic results" hidden></div>
     </div>
 
     <section class="section-intro" aria-labelledby="how-heading">
@@ -283,7 +484,7 @@
     </section>
     <div class="card">
       <ol class="how-list">
-        <li>Take the diagnostic. It points at specific modules instead of asking you to redo all of pre-calculus.</li>
+        <li>Take the diagnostic. A perfect module can wait. Three out of four still sends you to the exact topic you missed, and two or fewer means work that whole module.</li>
         <li>On a module page, read the formulas, study the worked examples, then try the self-checks before you open a solution.</li>
         <li>Come back during the semester. Each module has its own address, so you can reopen one topic without hunting through a packet.</li>
       </ol>

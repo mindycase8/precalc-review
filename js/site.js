@@ -92,9 +92,44 @@
       if (item && item.querySelector("input:checked")) {
         item.classList.remove("needs-answer");
       }
-      if (!results.hidden) {
-        results.hidden = true;
+      stripMarks(form);
+      clearResults(results);
+      var still = form.querySelectorAll(".quiz-item.needs-answer");
+      if (!still.length) {
+        alertBox.hidden = true;
+      } else if (!alertBox.hidden) {
+        alertBox.textContent = unansweredMessage(still.length);
       }
+    });
+  }
+
+  function unansweredMessage(count) {
+    return count === 1
+      ? "One question still needs an answer. It is marked so every topic can be included."
+      : count + " questions still need an answer. They are marked so every topic can be included.";
+  }
+
+  function clearResults(results) {
+    results.hidden = true;
+    while (results.firstChild) {
+      results.removeChild(results.firstChild);
+    }
+  }
+
+  function stripMarks(form) {
+    Array.prototype.forEach.call(form.querySelectorAll(".quiz-item"), function (item) {
+      item.classList.remove("is-correct", "is-incorrect", "is-graded");
+      var feedback = item.querySelector(".q-feedback");
+      if (feedback) {
+        feedback.hidden = true;
+      }
+      Array.prototype.forEach.call(item.querySelectorAll(".option"), function (label) {
+        label.classList.remove("is-correct-option", "is-wrong-option");
+        var tag = label.querySelector(".option-tag");
+        if (tag && tag.parentNode) {
+          tag.parentNode.removeChild(tag);
+        }
+      });
     });
   }
 
@@ -110,11 +145,10 @@
     });
 
     if (unanswered.length) {
-      results.hidden = true;
+      stripMarks(form);
+      clearResults(results);
       alertBox.hidden = false;
-      alertBox.textContent = unanswered.length === 1
-        ? "One question still needs an answer. It is marked so every topic can be included."
-        : unanswered.length + " questions still need an answer. They are marked so every topic can be included.";
+      alertBox.textContent = unansweredMessage(unanswered.length);
       var focusTarget = unanswered[0].querySelector("input");
       if (focusTarget) {
         focusTarget.focus();
@@ -123,6 +157,7 @@
       return;
     }
 
+    stripMarks(form);
     alertBox.hidden = true;
     var byModule = {};
     TRACK.forEach(function (entry) {
@@ -130,7 +165,7 @@
     });
 
     var correctCount = 0;
-    items.forEach(function (item, index) {
+    items.forEach(function (item) {
       var moduleId = item.getAttribute("data-module");
       var bucket = byModule[moduleId];
       var chosen = item.querySelector("input:checked");
@@ -140,12 +175,17 @@
         if (right) {
           bucket.correct += 1;
         } else {
-          bucket.missed.push(index + 1);
+          bucket.missed.push({
+            moduleId: moduleId,
+            topic: item.getAttribute("data-topic"),
+            title: item.getAttribute("data-topic-title") || ""
+          });
         }
       }
       if (right) {
         correctCount += 1;
       }
+      markItem(item, right);
     });
 
     renderResults(results, correctCount, items.length, byModule);
@@ -170,19 +210,24 @@
 
     var score = document.createElement("p");
     score.className = "score-num";
+    score.setAttribute("aria-label", correctCount + " out of " + total);
     score.appendChild(document.createTextNode(String(correctCount)));
     var denom = document.createElement("span");
-    denom.textContent = "/" + total;
+    denom.textContent = " / " + total;
     score.appendChild(denom);
     results.appendChild(score);
 
     var summary = document.createElement("p");
     if (correctCount === total) {
-      summary.textContent = "These five topics look familiar. Skim any module you want a refresher on before the first week. This score stays in this tab only — refreshing the page clears it.";
+      summary.textContent = "Every module is ready on these core skills. A worked solution is under each question. This score stays in this tab only. Refresh or reset clears it.";
     } else {
-      summary.textContent = "Start with the modules marked Review. A focused page beats rereading everything. This score stays in this tab only — refreshing the page clears it.";
+      summary.textContent = "Ready means 4 out of 4. Three out of 4 still lists the topic you missed, and that topic is not optional. Two or fewer means start that module from the beginning. A worked solution is under each question. This score stays in this tab only. Refresh or reset clears it.";
     }
     results.appendChild(summary);
+
+    var breakdown = document.createElement("h3");
+    breakdown.textContent = "Module breakdown";
+    results.appendChild(breakdown);
 
     var list = document.createElement("ul");
     list.className = "rec-list";
@@ -190,33 +235,44 @@
     TRACK.forEach(function (entry) {
       var id = entry[0];
       var info = byModule[id];
-      var needsReview = info.missed.length > 0;
       var item = document.createElement("li");
       item.className = "rec";
+      item.setAttribute("data-module", id);
 
-      var copy = document.createElement("div");
+      var head = document.createElement("div");
+      head.className = "rec-head";
       var title = document.createElement("h3");
-      title.appendChild(document.createTextNode(info.name));
+      title.textContent = info.name;
+      head.appendChild(title);
+      var scoreLine = document.createElement("p");
+      scoreLine.className = "module-score";
+      scoreLine.textContent = info.correct + " / " + info.total;
+      head.appendChild(scoreLine);
+      item.appendChild(head);
+
+      var status = document.createElement("p");
+      status.className = "rec-status";
       var pill = document.createElement("span");
-      pill.className = needsReview ? "pill pill-review" : "pill pill-solid";
-      pill.textContent = needsReview ? "Review" : "Solid";
-      title.appendChild(pill);
-      copy.appendChild(title);
-
       var detail = document.createElement("p");
-      if (needsReview) {
-        detail.textContent = "Revisit question" + (info.missed.length > 1 ? "s " : " ") + formatList(info.missed) + ".";
+      if (info.correct === info.total) {
+        pill.className = "pill pill-ready";
+        pill.textContent = "Ready";
+        detail.textContent = "Ready — solid on this module's core skills.";
+      } else if (info.total > 0 && info.correct === info.total - 1) {
+        pill.className = "pill pill-target";
+        pill.textContent = "Targeted refresh needed";
+        detail.textContent = "Targeted refresh needed. Do not skip the topic below.";
       } else {
-        detail.textContent = "Both questions matched the review standard.";
+        pill.className = "pill pill-start";
+        pill.textContent = "Start here";
+        detail.textContent = "Start here — full module review recommended.";
       }
-      copy.appendChild(detail);
-      item.appendChild(copy);
-
-      var link = document.createElement("a");
-      link.className = needsReview ? "btn" : "btn btn-secondary";
-      link.href = "calc1/" + id + ".html";
-      link.textContent = needsReview ? "Review this module" : "Skim this module";
-      item.appendChild(link);
+      status.appendChild(pill);
+      item.appendChild(status);
+      item.appendChild(detail);
+      if (info.missed.length) {
+        appendTopicLinks(item, info.missed);
+      }
       list.appendChild(item);
     });
 
@@ -225,23 +281,10 @@
     var reset = document.createElement("button");
     reset.type = "button";
     reset.className = "btn btn-secondary";
-    reset.textContent = "Clear and try again";
+    reset.id = "reset-diagnostic";
+    reset.textContent = "Reset diagnostic";
     reset.addEventListener("click", function () {
-      var form = document.getElementById("diagnostic-form");
-      if (form) {
-        form.reset();
-        Array.prototype.forEach.call(form.querySelectorAll(".needs-answer"), function (node) {
-          node.classList.remove("needs-answer");
-        });
-      }
-      results.hidden = true;
-      while (results.firstChild) {
-        results.removeChild(results.firstChild);
-      }
-      var first = form && form.querySelector("input");
-      if (first) {
-        first.focus();
-      }
+      resetDiagnostic(results);
     });
     var actions = document.createElement("div");
     actions.className = "quiz-actions";
@@ -249,14 +292,79 @@
     results.appendChild(actions);
   }
 
-  function formatList(numbers) {
-    if (numbers.length === 1) {
-      return String(numbers[0]);
+  function markItem(item, right) {
+    item.classList.add("is-graded");
+    item.classList.add(right ? "is-correct" : "is-incorrect");
+    var answer = item.getAttribute("data-answer");
+    Array.prototype.forEach.call(item.querySelectorAll(".option"), function (label) {
+      var input = label.querySelector("input");
+      if (!input) {
+        return;
+      }
+      if (input.value === answer) {
+        label.classList.add("is-correct-option");
+        label.appendChild(optionTag("Correct answer"));
+      } else if (input.checked) {
+        label.classList.add("is-wrong-option");
+        label.appendChild(optionTag("Your answer"));
+      }
+    });
+    var feedback = item.querySelector(".q-feedback");
+    if (!feedback) {
+      return;
     }
-    if (numbers.length === 2) {
-      return numbers[0] + " and " + numbers[1];
+    var lead = feedback.querySelector(".q-feedback-lead");
+    if (lead) {
+      lead.textContent = right ? "Correct." : "Not quite.";
     }
-    return numbers.slice(0, -1).join(", ") + ", and " + numbers[numbers.length - 1];
+    feedback.hidden = false;
+  }
+
+  function optionTag(text) {
+    var tag = document.createElement("span");
+    tag.className = "option-tag";
+    tag.textContent = text;
+    return tag;
+  }
+
+  function topicHref(moduleId, topic) {
+    var embedded = document.documentElement.classList.contains("is-embedded");
+    var query = embedded ? "?embed=1" : "";
+    return "calc1/" + moduleId + ".html" + query + "#topic-" + topic;
+  }
+
+  function appendTopicLinks(parent, missed) {
+    var list = document.createElement("ul");
+    list.className = "miss-links";
+    missed.forEach(function (miss) {
+      var li = document.createElement("li");
+      var link = document.createElement("a");
+      link.href = topicHref(miss.moduleId, miss.topic);
+      link.textContent = "Review Topic " + miss.topic + ": " + miss.title + " \u2192";
+      li.appendChild(link);
+      list.appendChild(li);
+    });
+    parent.appendChild(list);
+  }
+
+  function resetDiagnostic(results) {
+    var form = document.getElementById("diagnostic-form");
+    var alertBox = document.getElementById("quiz-alert");
+    if (form) {
+      form.reset();
+      Array.prototype.forEach.call(form.querySelectorAll(".needs-answer"), function (node) {
+        node.classList.remove("needs-answer");
+      });
+      stripMarks(form);
+    }
+    if (alertBox) {
+      alertBox.hidden = true;
+    }
+    clearResults(results);
+    var first = form && form.querySelector("input");
+    if (first) {
+      first.focus();
+    }
   }
 
   function initPractice() {

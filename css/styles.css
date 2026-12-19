@@ -541,11 +541,15 @@ fieldset {
 }
 
 legend {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   font-family: var(--serif);
   font-size: 1.16rem;
   font-weight: 700;
   padding: 0;
   margin-bottom: 0.65rem;
+  white-space: normal;
 }
 
 .options {
@@ -555,7 +559,8 @@ legend {
 
 .option {
   display: flex;
-  gap: 0.7rem;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.7rem;
   align-items: flex-start;
   padding: 0.7rem 0.8rem;
   border: 1.5px solid var(--line);
@@ -563,6 +568,7 @@ legend {
   background: var(--surface);
   cursor: pointer;
   min-width: 0;
+  max-width: 100%;
 }
 
 .option:hover {
@@ -580,6 +586,64 @@ legend {
   height: 1.1rem;
   accent-color: var(--accent);
   flex: none;
+}
+
+.option.is-correct-option {
+  border-color: var(--accent);
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+.option.is-wrong-option {
+  border-color: var(--charcoal);
+  background: #f4f6f8;
+  box-shadow: inset 4px 0 0 var(--charcoal);
+}
+
+.option-tag {
+  flex: 1 0 100%;
+  margin-left: 1.8rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+}
+
+.option.is-wrong-option .option-tag {
+  color: var(--ink);
+}
+
+.quiz-item.is-graded {
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+}
+
+.quiz-item.is-incorrect.is-graded {
+  border-left-color: var(--charcoal);
+}
+
+.q-feedback {
+  margin: 0.75rem 0 0.1rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  background: var(--sky);
+  border-left: 5px solid var(--accent);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.quiz-item.is-incorrect .q-feedback {
+  background: #f4f6f8;
+  border-left-color: var(--charcoal);
+}
+
+.q-feedback-lead {
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+}
+
+.q-feedback p:last-child {
+  margin-bottom: 0;
 }
 
 .quiz-actions {
@@ -613,12 +677,63 @@ legend {
 }
 
 .rec {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.8rem 1rem;
-  align-items: center;
-  padding: 0.85rem 0;
+  display: block;
+  padding: 0.95rem 0;
   border-top: 1px solid var(--line);
+}
+
+.rec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+.module-score {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.rec-status {
+  margin: 0.45rem 0 0;
+}
+
+.rec-status .pill {
+  margin-left: 0;
+}
+
+.miss-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  list-style: none;
+  margin: 0.7rem 0 0;
+  padding: 0;
+}
+
+.miss-links a {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #fff;
+  background: var(--charcoal);
+  border: 2px solid var(--columbia);
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+}
+
+.miss-links a:hover,
+.miss-links a:focus-visible {
+  background: var(--columbia);
+  color: var(--black);
 }
 
 .rec h3 {
@@ -643,13 +758,19 @@ legend {
   vertical-align: 0.1em;
 }
 
-.pill-review {
+.pill-solid,
+.pill-ready {
+  background: var(--accent);
+  color: #fff;
+}
+
+.pill-target {
   background: var(--sky-deep);
   color: var(--accent-deep);
 }
 
-.pill-solid {
-  background: var(--accent);
+.pill-start {
+  background: var(--charcoal);
   color: #fff;
 }
 
@@ -1244,11 +1365,6 @@ legend {
     align-items: flex-start;
   }
 
-  .rec {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
   .hero {
     padding-top: 1.15rem;
   }
@@ -1269,6 +1385,8 @@ legend {
   .card,
   .example,
   .option,
+  .q-feedback,
+  .miss-links a,
   .pager-link,
   .snippet,
   .video-walkthrough,

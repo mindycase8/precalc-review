@@ -1,12 +1,12 @@
 # Pre-Calculus Review
 
-A static review site for Moorpark College calculus students. Calculus 1 readiness is the live track: five module pages plus a short diagnostic on the course hub. Calculus 2 and Calculus 3 are placeholder cards so later modules can be added the same way.
+A static review site for Moorpark College calculus students. Calculus 1 readiness is the live track: five module pages plus a 20-question diagnostic on the course hub. Calculus 2 and Calculus 3 are placeholder cards so later modules can be added the same way.
 
 The published address is [https://mindycase8.github.io/precalc-review/](https://mindycase8.github.io/precalc-review/).
 
 The site is plain HTML, CSS, and JavaScript. There is no build step and no bundler. GitHub Pages serves the files in this repository from the root of the `main` branch. Math is typeset in the browser with [KaTeX](https://katex.org/) from a CDN.
 
-Students do not log in. The diagnostic scores in the browser tab and is cleared on refresh. The site does not use analytics, cookies, or a database.
+Students do not log in. The diagnostic scores in the browser tab and is cleared on refresh or reset. The site does not use analytics, cookies, or a database.
 
 ## Turn on GitHub Pages
 
