@@ -156,8 +156,38 @@
       <div class="topic-block">
         <h3>Practice</h3>
         <p>Try these before you open a solution. Nothing is submitted.</p>
-        <div class="problem" data-variant="-5,-4">
-          <h4>Problem 1</h4>
+                <div class="problem" data-variant="poly,1,3,1,2,-3,4">
+          <h4>Practice 1 · GCF Factoring</h4>
+          <p class="problem-prompt" aria-live="polite">Factor out the greatest common factor of \(6x^{3}-9x^{2}+12x\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-gcf-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-gcf-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-gcf">Generate new<span class="visually-hidden"> GCF Factoring problem</span></button>
+          </div>
+          <div class="reveal" id="alg-gcf-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The coefficients share a factor of \(3\), and every term has at least \(x\).</p><p>Leave a positive leading coefficient inside the parentheses.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-gcf-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(6x^{3}-9x^{2}+12x=3x(2x^{2}-3x+4)\).</p><p>The quadratic \(2x^{2}-3x+4\) has discriminant \(-23&lt;0\), so it does not factor further over the reals.</p><p><strong>Answer:</strong> \(3x(2x^{2}-3x+4)\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="2,3,5">
+          <h4>Practice 2 · Difference of Squares</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(18x^{2}-50\) completely.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-diffsq-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-diffsq-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-diffsq">Generate new<span class="visually-hidden"> Difference of Squares problem</span></button>
+          </div>
+          <div class="reveal" id="alg-diffsq-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>First factor out the greatest common factor \(2\). The binomial that remains is a difference of squares.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-diffsq-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(18x^{2}-50=2(9x^{2}-25)\).</p><p>\(9x^{2}-25=(3x-5)(3x+5)\), so the complete factorization is \(2(3x-5)(3x+5)\).</p><p><strong>Answer:</strong> \(2(3x-5)(3x+5)\).</p></div></div>
+          </div>
+        </div>
+<div class="problem" data-variant="-5,-4">
+          <h4>Practice 3 · Trinomial (a = 1)</h4>
           <p class="problem-prompt" aria-live="polite">Factor \(x^{2}-9x+20\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -171,8 +201,53 @@
             <div class="reveal-inner"><div class="solution"><p>\(-4\) and \(-5\) work, because \((-4)(-5)=20\) and \(-4+(-5)=-9\).</p><p><strong>Answer:</strong> \( (x-4)(x-5) \).</p></div></div>
           </div>
         </div>
+        <div class="problem" data-variant="2,1,1,-4">
+          <h4>Practice 4 · AC Method (a ≠ 1)</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(2x^{2}-7x-4\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-ac-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-ac-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-ac">Generate new<span class="visually-hidden"> AC Method (a ≠ 1) problem</span></button>
+          </div>
+          <div class="reveal" id="alg-ac-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The leading coefficient is \(2\), not \(1\). Use the AC method: find two integers that multiply to \(-8\) and add to \(-7\), then split the middle term and factor by grouping.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-ac-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Two integers that multiply to \(-8\) and add to \(-7\) are \(-8\) and \(1\).</p><p>Split the middle term and group: \(2x^{2}-7x-4=(2x+1)(x-4)\).</p><p>Check the leading coefficient \(2\cdot 1=2\) and the constant \(1\cdot (-4)=-4\).</p><p><strong>Answer:</strong> \((2x+1)(x-4)\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="1,2,5">
+          <h4>Practice 5 · Grouping</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(x^{3}+2x^{2}+5x+10\) by grouping.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-group-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-group-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-group">Generate new<span class="visually-hidden"> Grouping problem</span></button>
+          </div>
+          <div class="reveal" id="alg-group-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Group the first two terms and the last two terms. Each pair should produce the common binomial \((x+2)\).</p></div></div>
+          </div>
+          <div class="reveal" id="alg-group-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(x^{3}+2x^{2}+5x+10=x^{2}(x+2)+5(x+2)\).</p><p>Factor out \((x+2)\): \((x^{2}+5)(x+2)\).</p><p>\(x^{2}+5\) has no real linear factors, because \(5&gt;0\).</p><p><strong>Answer:</strong> \((x^{2}+5)(x+2)\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="pos,2,3">
+          <h4>Practice 6 · u-Substitution</h4>
+          <p class="problem-prompt" aria-live="polite">Factor \(x^{4}+5x^{2}+6\) by substituting \(u=x^{2}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-usub-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-usub-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-usub">Generate new<span class="visually-hidden"> u-Substitution problem</span></button>
+          </div>
+          <div class="reveal" id="alg-usub-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The polynomial is quadratic in \(x^{2}\). Set \(u=x^{2}\) and factor \(u^{2}+5u+6\), then return to \(x\).</p></div></div>
+          </div>
+          <div class="reveal" id="alg-usub-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>With \(u=x^{2}\), \((u+2)(u+3)\) gives \((x^{2}+2)(x^{2}+3)\).</p><p>Both constants are positive, so neither quadratic factors further over the reals.</p><p>The complete factorization is \((x^{2}+2)(x^{2}+3)\).</p><p><strong>Answer:</strong> \((x^{2}+2)(x^{2}+3)\).</p></div></div>
+          </div>
+        </div>
         <div class="problem" data-variant="2,3,1">
-          <h4>Problem 2</h4>
+          <h4>Practice 7 · Sum &amp; Difference of Cubes</h4>
           <p class="problem-prompt" aria-live="polite">Factor \(8x^{3}+27\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -238,9 +313,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="1,minus">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Factor &amp; Cancel</h4>
           <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{x^{2}-1}{x^{2}-x}\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -252,6 +327,36 @@
           </div>
           <div class="reveal" id="alg-s3" aria-hidden="true">
             <div class="reveal-inner"><div class="solution"><p>\(\dfrac{(x-1)(x+1)}{x(x-1)}=\dfrac{x+1}{x}\), provided \(x\neq 0\) and \(x\neq 1\).</p><p><strong>Answer:</strong> \( \dfrac{x+1}{x} \) for \( x\neq 0,1 \).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="add,2,1,-3,2">
+          <h4>Practice 2 · Unlike Denominators</h4>
+          <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{2}{x-3}+\dfrac{1}{x+2}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-add-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-add-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rat-add">Generate new<span class="visually-hidden"> Unlike Denominators problem</span></button>
+          </div>
+          <div class="reveal" id="alg-rat-add-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The denominators \(x-3\) and \(x+2\) are different linear factors. The LCD is their product. Multiply each numerator by the factor it is missing.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-rat-add-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>LCD: \((x-3)(x+2)\).</p><p>\(\dfrac{2(x+2)+(x-3)}{(x-3)(x+2)}=\dfrac{3x+1}{(x-3)(x+2)}\).</p><p>Nothing cancels. Exclude \(x=3\) and \(x=-2\).</p><p><strong>Answer:</strong> \(\dfrac{3x+1}{(x-3)(x+2)}\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="mul,2,-3,4,-1">
+          <h4>Practice 3 · Multiply &amp; Divide</h4>
+          <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{x^{2}+x-6}{x^{2}-6x+8}\cdot\dfrac{x-4}{x+1}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-mul-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-mul-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rat-mul">Generate new<span class="visually-hidden"> Multiply &amp; Divide problem</span></button>
+          </div>
+          <div class="reveal" id="alg-rat-mul-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Factor every quadratic, then cancel factors common to a numerator and a denominator. Remember the values excluded by the original denominators.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-rat-mul-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{(x-2)(x+3)}{(x-2)(x-4)}\cdot\dfrac{x-4}{x+1}=\dfrac{x+3}{x+1}\).</p><p>Cancel the common factors \(x-2\) and \(x-4\).</p><p>The simplified expression requires \(x\neq -1,\ x\neq 2,\ x\neq 4\).</p><p><strong>Answer:</strong> \(\dfrac{x+3}{x+1}\).</p></div></div>
           </div>
         </div>
       </div>
@@ -307,7 +412,41 @@
           <p class="example-answer"><strong>Answer:</strong> \( -\dfrac{1}{3x} \) for \( x\neq 0 \) and \( x\neq 3 \).</p>
         </article>
       </div>
-      <p class="topic-back"><a href="#main">Back to top</a></p>
+            <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="1,3,0">
+          <h4>Practice 1 · Single-Term Denominators</h4>
+          <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{\dfrac{1}{x}-\dfrac{1}{3}}{x-3}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-cfrac-single-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-cfrac-single-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-cfrac-single">Generate new<span class="visually-hidden"> Single-Term Denominators problem</span></button>
+          </div>
+          <div class="reveal" id="alg-cfrac-single-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Combine the small fractions in the numerator over \(3x\).</p><p>The numerator difference \(3-(x)\) is \(-(x-3)\). Cancel \(x-3\).</p></div></div>
+          </div>
+          <div class="reveal" id="alg-cfrac-single-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{1}{x}-\dfrac{1}{3}=\dfrac{\left(3-(x)\right)}{3(x)}\).</p><p>\(3-(x)=-(x-3)\), so the numerator of the big fraction is \(\dfrac{-(x-3)}{3(x)}\).</p><p>Divide by \(x-3\) and cancel: \(\dfrac{-(x-3)}{3(x)}=-\dfrac{1}{3x}\).</p><p>Exclude \(x=0\) and \(x=3\).</p><p><strong>Answer:</strong> \(-\dfrac{1}{3x}\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="dq,1,0">
+          <h4>Practice 2 · Binomial Denominators</h4>
+          <p class="problem-prompt" aria-live="polite">Simplify \(\dfrac{\dfrac{1}{x+h}-\dfrac{1}{x}}{h}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-cfrac-bin-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-cfrac-bin-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-cfrac-bin">Generate new<span class="visually-hidden"> Binomial Denominators problem</span></button>
+          </div>
+          <div class="reveal" id="alg-cfrac-bin-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The small denominators are binomials in \(x\) and \(h\). Combine them, then cancel \(h\). This is the difference quotient of \(\dfrac{1}{x}\).</p></div></div>
+          </div>
+          <div class="reveal" id="alg-cfrac-bin-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{1}{x+h}-\dfrac{1}{x}=\dfrac{(x-(x+h))}{x(x+h)}=\dfrac{-h}{x(x+h)}\).</p><p>Divide by \(h\) to get \(-\dfrac{1}{x(x+h)}\), for \(h\neq 0\).</p><p><strong>Answer:</strong> \(-\dfrac{1}{x(x+h)}\).</p></div></div>
+          </div>
+        </div>
+      </div>
+<p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
     <section class="topic" id="topic-4" aria-labelledby="topic-4-heading">
@@ -360,9 +499,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="1/3,6,-1">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Product, Quotient &amp; Power Rules</h4>
           <p class="problem-prompt" aria-live="polite">Rewrite \( (x^{1/3})^{6}\cdot x^{-1} \) as a single power of \(x\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -374,6 +513,36 @@
           </div>
           <div class="reveal" id="alg-s5" aria-hidden="true">
             <div class="reveal-inner"><div class="solution"><p>\((x^{1/3})^{6}\cdot x^{-1}=x^{2}\cdot x^{-1}=x^{1}=x\), for \(x\neq 0\) because of the factor \(x^{-1}\).</p><p><strong>Answer:</strong> \( x \), for \( x\neq 0 \).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="over-root,3,2,1">
+          <h4>Practice 2 · Single-Term Rational Powers</h4>
+          <p class="problem-prompt" aria-live="polite">Rewrite \(\dfrac{3}{\sqrt{x}}\) as a single term with a rational exponent.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rewrite-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rewrite-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rewrite">Generate new<span class="visually-hidden"> Single-Term Rational Powers problem</span></button>
+          </div>
+          <div class="reveal" id="alg-rewrite-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>A root is a fractional exponent, and a factor in a denominator contributes a negative exponent. Reduce the fraction in the exponent.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-rewrite-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(\dfrac{3}{\sqrt{x}}=3x^{-\dfrac{1}{2}}\) for \(x&gt;0\).</p><p>The exponent in lowest terms is \(-\dfrac{1}{2}\).</p><p><strong>Answer:</strong> \(3x^{-\dfrac{1}{2}}\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="-1,1,4">
+          <h4>Practice 3 · Lowest-Exponent Factoring</h4>
+          <p class="problem-prompt" aria-live="polite">Factor out the lowest power of \(x\) from \(x^{-\dfrac{1}{2}}+4x^{\dfrac{1}{2}}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-lowexp-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-lowexp-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-lowexp">Generate new<span class="visually-hidden"> Lowest-Exponent Factoring problem</span></button>
+          </div>
+          <div class="reveal" id="alg-lowexp-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The smaller exponent is \(-\dfrac{1}{2}\). Factor out \(x^{-\dfrac{1}{2}}\). The second exponent is exactly 1 more, so the factor that remains is linear.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-lowexp-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(x^{-\dfrac{1}{2}}+4x^{\dfrac{1}{2}}=x^{-\dfrac{1}{2}}(1+4x)\).</p><p>Distributing \(x^{-\dfrac{1}{2}}\) across \(1+4x\) returns the original terms. This is the form used before the product rule in Calculus 1.</p><p><strong>Answer:</strong> \(x^{-\dfrac{1}{2}}(1+4x)\).</p></div></div>
           </div>
         </div>
       </div>
@@ -431,9 +600,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="2,5,1,-1">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Rationalize the Denominator</h4>
           <p class="problem-prompt" aria-live="polite">Rationalize the denominator of \(\dfrac{2}{\sqrt{5}-1}\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -445,6 +614,21 @@
           </div>
           <div class="reveal" id="alg-s4" aria-hidden="true">
             <div class="reveal-inner"><div class="solution"><p>\(\dfrac{2}{\sqrt{5}-1}\cdot\dfrac{\sqrt{5}+1}{\sqrt{5}+1}=\dfrac{2(\sqrt{5}+1)}{5-1}=\dfrac{2(\sqrt{5}+1)}{4}=\dfrac{\sqrt{5}+1}{2}\).</p><p><strong>Answer:</strong> \( \dfrac{\sqrt{5}+1}{2} \).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="shift,4">
+          <h4>Practice 2 · Rationalize the Numerator</h4>
+          <p class="problem-prompt" aria-live="polite">Rationalize the numerator of \(\dfrac{\sqrt{x+4}-2}{x}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-num-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="alg-rat-num-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="alg-rat-num">Generate new<span class="visually-hidden"> Rationalize the Numerator problem</span></button>
+          </div>
+          <div class="reveal" id="alg-rat-num-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Multiply the numerator and the denominator by the conjugate of the numerator. The numerator becomes a difference of squares, and a common factor cancels.</p></div></div>
+          </div>
+          <div class="reveal" id="alg-rat-num-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Multiply by \(\sqrt{x+4}+2\).</p><p>\((\sqrt{x+4})^{2}-(2)^{2}=x+4-4=x\).</p><p>Cancel \(x\), for \(x\neq 0\), to get \(\dfrac{1}{\sqrt{x+4}+2}\).</p><p><strong>Answer:</strong> \(\dfrac{1}{\sqrt{x+4}+2}\).</p></div></div>
           </div>
         </div>
       </div>
