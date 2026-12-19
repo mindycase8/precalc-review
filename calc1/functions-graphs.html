@@ -135,9 +135,39 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
-        <div class="problem" data-variant="recip,0">
-          <h4>Problem 1</h4>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+                <div class="problem" data-variant="-3,2">
+          <h4>Practice 1 · Evaluate f(x + h)</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=x^{2}-3x+2\). Expand and simplify \(f(x+h)\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-eval-xh-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-eval-xh-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-eval-xh">Generate new<span class="visually-hidden"> Evaluate f(x + h) problem</span></button>
+          </div>
+          <div class="reveal" id="fn-eval-xh-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Substitute \(x+h\) for every \(x\). Expand \((x+h)^{2}\) and distribute the linear term. Do not cancel \(h\) yet; this step stops at the expanded polynomial.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-eval-xh-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(f(x+h)=(x+h)^{2}-3(x+h)+2\).</p><p>\((x+h)^{2}=x^{2}+2xh+h^{2}\), so \(f(x+h)=x^{2}+2xh+h^{2}-3x-3h+2\).</p><p><strong>Answer:</strong> \(x^{2}+2xh+h^{2}-3x-3h+2\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="1,-4">
+          <h4>Practice 2 · Quadratic Difference Quotient</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=x^{2}+x-4\). Simplify the difference quotient \(\dfrac{f(x+h)-f(x)}{h}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dq-quad-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dq-quad-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-dq-quad">Generate new<span class="visually-hidden"> Quadratic Difference Quotient problem</span></button>
+          </div>
+          <div class="reveal" id="fn-dq-quad-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Expand \(f(x+h)\), subtract \(f(x)\), and factor \(h\) from every remaining term. The constant \(-4\) cancels.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-dq-quad-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(f(x+h)-f(x)=2xh+h^{2}+h\).</p><p>Divide by \(h\) to get \(2x+h+1\), for \(h\neq 0\).</p><p><strong>Answer:</strong> \(2x+h+1\).</p></div></div>
+          </div>
+        </div>
+<div class="problem" data-variant="recip,0">
+          <h4>Practice 3 · Rational Difference Quotient</h4>
           <p class="problem-prompt" aria-live="polite">Let \(f(x)=\dfrac{1}{x}\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h1" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -153,6 +183,21 @@
               <p>Divide by \(h\): \(\dfrac{-h}{hx(x+h)}=-\dfrac{1}{x(x+h)}\).</p>
               <p><strong>Answer:</strong> \( -\dfrac{1}{x(x+h)} \), for \( h\neq 0 \), \( x\neq 0 \), and \( x\neq -h \).</p>
             </div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="3">
+          <h4>Practice 4 · Square-Root Difference Quotient</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=\sqrt{x+3}\). Simplify \(\dfrac{f(x+h)-f(x)}{h}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dq-sqrt-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dq-sqrt-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-dq-sqrt">Generate new<span class="visually-hidden"> Square-Root Difference Quotient problem</span></button>
+          </div>
+          <div class="reveal" id="fn-dq-sqrt-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The numerator is a difference of square roots. Multiply by the conjugate \(\sqrt{x+h+3}+\sqrt{x+3}\) before dividing by \(h\).</p></div></div>
+          </div>
+          <div class="reveal" id="fn-dq-sqrt-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Multiply the numerator and denominator by \(\sqrt{x+h+3}+\sqrt{x+3}\).</p><p>\(\dfrac{(x+h+3)-(x+3)}{\sqrt{x+h+3}+\sqrt{x+3}}=\dfrac{h}{\sqrt{x+h+3}+\sqrt{x+3}}\).</p><p>Divide by \(h\) to get \(\dfrac{1}{\sqrt{x+h+3}+\sqrt{x+3}}\), for \(h\neq 0\) and both roots defined.</p><p><strong>Answer:</strong> \(\dfrac{1}{\sqrt{x+h+3}+\sqrt{x+3}}\).</p></div></div>
           </div>
         </div>
       </div>
@@ -215,9 +260,39 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
-        <div class="problem" data-variant="1,5,left">
-          <h4>Problem 1</h4>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+                <div class="problem" data-variant="4,one,1">
+          <h4>Practice 1 · Rational Function</h4>
+          <p class="problem-prompt" aria-live="polite">Find the domain of \(\dfrac{x+1}{x-4}\), in interval notation.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dom-rat-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dom-rat-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-dom-rat">Generate new<span class="visually-hidden"> Rational Function problem</span></button>
+          </div>
+          <div class="reveal" id="fn-dom-rat-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>A rational function is defined where its denominator is not zero. Factor the denominator and exclude each root, even if you could cancel it. The numerator does not create a domain restriction.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-dom-rat-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Denominator zero at \(x=4\).</p><p>Those values are excluded, and every other real number is allowed.</p><p><strong>Answer:</strong> \(\left(-\infty,4\right)\cup\left(4,\infty\right)\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="den-right,-2">
+          <h4>Practice 2 · Even-Root Radical</h4>
+          <p class="problem-prompt" aria-live="polite">Find the domain of \(\dfrac{1}{\sqrt{x+2}}\), in interval notation.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dom-rad-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-dom-rad-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-dom-rad">Generate new<span class="visually-hidden"> Even-Root Radical problem</span></button>
+          </div>
+          <div class="reveal" id="fn-dom-rad-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>An even root requires a nonnegative radicand. If that root is in a denominator, the radicand must be strictly positive.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-dom-rad-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>The radicand must be positive, not just nonnegative, because it is in a denominator. So \(x&gt;-2\).</p><p><strong>Answer:</strong> \(\left(-2,\infty\right)\).</p></div></div>
+          </div>
+        </div>
+<div class="problem" data-variant="1,5,left">
+          <h4>Practice 3 · Logarithm &amp; Radical</h4>
           <p class="problem-prompt" aria-live="polite">Find the domain of \( \sqrt{x-1}+\ln(5-x) \).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h2" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -294,9 +369,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="-2,-3">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Horizontal &amp; Vertical Shifts</h4>
           <p class="problem-prompt" aria-live="polite">Describe how the graph of \(y=\sqrt{x+2}-3\) is obtained from \(y=\sqrt{x}\), and name the new starting point.</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h3" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -311,6 +386,36 @@
               <p>Shift left \(2\) and down \(3\). The point \((0,0)\) moves to \((-2,-3)\). The domain is \([-2,\infty)\).</p>
               <p><strong>Answer:</strong> left \(2\), down \(3\), starting point \((-2,-3)\).</p>
             </div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="vert,sqrt,1,2">
+          <h4>Practice 2 · Reflections &amp; Stretches</h4>
+          <p class="problem-prompt" aria-live="polite">Describe how the graph of \(y=-2\sqrt{x}\) is obtained from \(y=\sqrt{x}\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-reflect-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-reflect-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-reflect">Generate new<span class="visually-hidden"> Reflections &amp; Stretches problem</span></button>
+          </div>
+          <div class="reveal" id="fn-reflect-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>A negative sign outside the function is a reflection across the x-axis. A constant greater than 1 multiplies heights, which is a vertical stretch.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-reflect-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Compared with \(y=\sqrt{x}\), the change is a reflection across the x-axis and vertical stretch by 2.</p><p><strong>Answer:</strong> reflection across the x-axis and vertical stretch by 2.</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="sqrt,2,1,1,3">
+          <h4>Practice 3 · Equation from a Description</h4>
+          <p class="problem-prompt" aria-live="polite">The graph of \(y=\sqrt{x}\) is shifted right 2, reflected across the x-axis, stretched vertically by 3, shifted up 1. Write the equation.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-equation-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-equation-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-equation">Generate new<span class="visually-hidden"> Equation from a Description problem</span></button>
+          </div>
+          <div class="reveal" id="fn-equation-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Horizontal shifts go inside the parentheses or the root, opposite the sign you might expect. Reflect and stretch outside, then apply the vertical shift last.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-equation-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Build the inside first: \(\sqrt{x-2}\).</p><p>Reflect across the x-axis. Multiply heights by 3. Then shift vertically.</p><p>The equation is \(y=-3\sqrt{x-2}+1\).</p><p><strong>Answer:</strong> \(y=-3\sqrt{x-2}+1\).</p></div></div>
           </div>
         </div>
       </div>
@@ -364,7 +469,41 @@
           <p class="example-answer"><strong>Answer:</strong> \(f(-2)=-1\), \(f(0)=0\), and \(f(3)=9\).</p>
         </article>
       </div>
-      <p class="topic-back"><a href="#main">Back to top</a></p>
+            <div class="topic-block">
+        <h3>Practice</h3>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
+        <div class="problem" data-variant="2,-1,1,1,1">
+          <h4>Practice 1 · Evaluate Piecewise</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=2x-1\) when \(x&lt;1\), and let \(f(x)=x^{2}+1\) when \(x\ge 1\). Find \(f(0)\), \(f(1)\), and \(f(2)\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-piece-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-piece-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-piece">Generate new<span class="visually-hidden"> Evaluate Piecewise problem</span></button>
+          </div>
+          <div class="reveal" id="fn-piece-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Check each input against the boundary \(x=1\). The boundary belongs to the second piece because the condition is \(x\ge 1\).</p></div></div>
+          </div>
+          <div class="reveal" id="fn-piece-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(x=0\) satisfies \(x&lt;1\), so \(f(0)=-1\).</p><p>\(x=1\) satisfies \(x\ge 1\), so use \(x^{2}+1\): \(f(1)=2\).</p><p>\(x=2\) also uses the second piece: \(f(2)=5\).</p><p><strong>Answer:</strong> \(f(0)=-1\) and \(f(1)=2\) and \(f(2)=5\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="1,1,1,0,2">
+          <h4>Practice 2 · Match at the Boundary</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=x+1\) when \(x&lt;2\), and let \(f(x)=x^{2}\) when \(x\ge 2\). Do the left-hand and right-hand values agree at \(x=2\)?</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-piece-match-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-piece-match-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-piece-match">Generate new<span class="visually-hidden"> Match at the Boundary problem</span></button>
+          </div>
+          <div class="reveal" id="fn-piece-match-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Substitute \(x=2\) into each formula separately. The function can meet at the boundary only when those two numbers are equal. That is the algebra behind continuity.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-piece-match-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>Left-hand formula at \(x=2\): \(3\).</p><p>Right-hand formula at \(x=2\): \(4\).</p><p>The values differ, so the pieces jump at the boundary.</p><p><strong>Answer:</strong> no, left value 3 and right value 4.</p></div></div>
+          </div>
+        </div>
+      </div>
+<p class="topic-back"><a href="#main">Back to top</a></p>
     </section>
 
     <section class="topic" id="topic-5" aria-labelledby="topic-5-heading">
@@ -414,9 +553,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="1,-4,3">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Evaluate a Composition</h4>
           <p class="problem-prompt" aria-live="polite">Let \(f(x)=x-4\) and \(g(x)=x^{2}\). Compute \((f\circ g)(3)\) and \((g\circ f)(3)\).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h4" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -432,6 +571,36 @@
               <p>\(f(3)=-1\) and \(g(-1)=1\), so \((g\circ f)(3)=1\).</p>
               <p><strong>Answer:</strong> \( 5 \) and \( 1 \). Order changes the value.</p>
             </div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="2,-1,3">
+          <h4>Practice 2 · Formula for (f ∘ g)(x)</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=2x-1\) and \(g(x)=x^{2}+3\). Find a formula for \((f\circ g)(x)\).</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-compose-formula-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-compose-formula-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-compose-formula">Generate new<span class="visually-hidden"> Formula for (f ∘ g)(x) problem</span></button>
+          </div>
+          <div class="reveal" id="fn-compose-formula-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>The function closest to \(x\) acts first. Substitute \(g(x)\) into \(f\).</p></div></div>
+          </div>
+          <div class="reveal" id="fn-compose-formula-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(f(g(x))=f(x^{2}+3)=2(x^{2}+3)-1\).</p><p>Simplify to \(2x^{2}+5\).</p><p><strong>Answer:</strong> \(2x^{2}+5\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="power-quad:(x^{2}+1)^{3}">
+          <h4>Practice 3 · Decompose for the Chain Rule</h4>
+          <p class="problem-prompt" aria-live="polite">Decompose \(h(x)=(x^{2}+1)^{3}\) as \(h(x)=f(g(x))\) with a nontrivial inner function. This is the setup for the Chain Rule.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-decompose-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-decompose-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-decompose">Generate new<span class="visually-hidden"> Decompose for the Chain Rule problem</span></button>
+          </div>
+          <div class="reveal" id="fn-decompose-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Choose the inside function to be the piece you would differentiate first. The outer function is what is done to that result.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-decompose-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>One useful split is inner function \(g(x)=x^{2}+1\) and outer function \(f(u)=u^{3}\).</p><p>Then \(f(g(x))=(x^{2}+1)^{3}\). Other splits exist, but this is the one the Chain Rule wants.</p><p><strong>Answer:</strong> \(f(u)=u^{3}\) and \(g(x)=x^{2}+1\).</p></div></div>
           </div>
         </div>
       </div>
@@ -485,9 +654,9 @@
 
       <div class="topic-block">
         <h3>Practice</h3>
-        <p>Try this before you open a solution. Nothing is submitted.</p>
+        <p>Try these before you open a solution. Nothing is submitted.</p>
         <div class="problem" data-variant="frac,4,1">
-          <h4>Problem 1</h4>
+          <h4>Practice 1 · Inverse of a Linear Function</h4>
           <p class="problem-prompt" aria-live="polite">Find \(f^{-1}(x)\) if \( f(x)=\dfrac{x+1}{4} \).</p>
           <div class="practice-actions">
             <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-h5" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
@@ -503,6 +672,36 @@
               <p>Check: \(f(4x-1)=\dfrac{(4x-1)+1}{4}=x\).</p>
               <p><strong>Answer:</strong> \( f^{-1}(x)=4x-1 \).</p>
             </div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="rad,2,1">
+          <h4>Practice 2 · Inverse of a Radical or Rational Function</h4>
+          <p class="problem-prompt" aria-live="polite">Find \(f^{-1}(x)\) if \(f(x)=\sqrt{x-2}+1\), and state the domain of the inverse.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-inv-other-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-inv-other-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-inv-other">Generate new<span class="visually-hidden"> Inverse of a Radical or Rational Function problem</span></button>
+          </div>
+          <div class="reveal" id="fn-inv-other-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Set \(y=\sqrt{x-2}+1\). Isolate the root, square both sides, then swap the names. The range of \(f\) is the domain of the inverse.</p></div></div>
+          </div>
+          <div class="reveal" id="fn-inv-other-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>The range of \(f\) is \(\left[1,\infty\right)\), because a principal square root is at least 0 and then we add 1.</p><p>Isolate the root by subtracting 1, square both sides, and swap names to get \(x=(x-1)^{2}+2\).</p><p>So \(f^{-1}(x)=(x-1)^{2}+2\) for \(x\in\left[1,\infty\right)\).</p><p><strong>Answer:</strong> \(f^{-1}(x)=(x-1)^{2}+2\) and \(\left[1,\infty\right)\).</p></div></div>
+          </div>
+        </div>
+        <div class="problem" data-variant="3,-2">
+          <h4>Practice 3 · Verify Inverses</h4>
+          <p class="problem-prompt" aria-live="polite">Let \(f(x)=3x-2\) and \(g(x)=\dfrac{x+2}{3}\). Show that \(f\) and \(g\) are inverses by computing both compositions.</p>
+          <div class="practice-actions">
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-inv-check-h" data-label-show="Show hint" data-label-hide="Hide hint">Show hint</button>
+            <button type="button" class="toggle" aria-expanded="false" aria-controls="fn-inv-check-s" data-label-show="Show solution" data-label-hide="Hide solution">Show solution</button>
+            <button type="button" class="generate-btn" data-generator="fn-inv-check">Generate new<span class="visually-hidden"> Verify Inverses problem</span></button>
+          </div>
+          <div class="reveal" id="fn-inv-check-h" aria-hidden="true">
+            <div class="reveal-inner"><div class="hint"><p>Inverses undo each other. Compute \(f(g(x))\) and \(g(f(x))\). Both should simplify to \(x\).</p></div></div>
+          </div>
+          <div class="reveal" id="fn-inv-check-s" aria-hidden="true">
+            <div class="reveal-inner"><div class="solution"><p>\(f(g(x))=3\cdot\dfrac{x+2}{3}-2=x\).</p><p>\(g(f(x))=\dfrac{(3x-2)+2}{3}=x\).</p><p>Both compositions equal \(x\), so the functions are inverses.</p><p><strong>Answer:</strong> \(f(g(x))=x\) and \(g(f(x))=x\).</p></div></div>
           </div>
         </div>
       </div>
