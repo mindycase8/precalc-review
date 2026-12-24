@@ -1,11 +1,12 @@
 /* Shared behavior for the Pre-Calculus Review site.
-   Typesets math, opens hints and solutions, scores the diagnostic
+   Typesets math with MathJax, opens hints and solutions, scores the diagnostic
    in memory only, and copies Canvas iframe snippets.
    Nothing is stored, sent, or written to localStorage. */
 (function () {
   "use strict";
 
   var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var mathQueue = Promise.resolve();
 
   function embedClass() {
     var framed = false;
@@ -20,19 +21,61 @@
     }
   }
 
-  function typesetMath(root) {
-    if (typeof window.renderMathInElement !== "function") {
-      return;
-    }
-    window.renderMathInElement(root || document.body, {
-      delimiters: [
-        { left: "\\[", right: "\\]", display: true },
-        { left: "\\(", right: "\\)", display: false }
-      ],
-      throwOnError: false,
-      strict: "ignore",
-      trust: false
+  function standaloneHref() {
+    var url = new URL(window.location.href);
+    url.searchParams.delete("embed");
+    var search = url.searchParams.toString();
+    return url.pathname + (search ? "?" + search : "") + url.hash;
+  }
+
+  function initEmbedOpen() {
+    var href = standaloneHref();
+    Array.prototype.forEach.call(document.querySelectorAll("a.embed-open"), function (link) {
+      link.setAttribute("href", href);
     });
+  }
+
+  function mathJaxReady() {
+    if (window.MathJax && window.MathJax.startup && window.MathJax.startup.promise) {
+      return window.MathJax.startup.promise;
+    }
+    return new Promise(function (resolve) {
+      var tries = 0;
+      (function wait() {
+        if (window.MathJax && window.MathJax.startup && window.MathJax.startup.promise) {
+          window.MathJax.startup.promise.then(resolve, resolve);
+          return;
+        }
+        tries += 1;
+        if (tries > 200) {
+          resolve();
+          return;
+        }
+        window.setTimeout(wait, 50);
+      })();
+    });
+  }
+
+  function clearMath(nodes) {
+    if (window.MathJax && typeof window.MathJax.typesetClear === "function") {
+      window.MathJax.typesetClear(nodes);
+    }
+  }
+
+  function typesetMath(nodes) {
+    mathQueue = mathQueue.then(function () {
+      return mathJaxReady().then(function () {
+        if (!window.MathJax || typeof window.MathJax.typesetPromise !== "function") {
+          return;
+        }
+        return window.MathJax.typesetPromise(nodes);
+      });
+    }).catch(function (err) {
+      if (window.console && console.error) {
+        console.error(err && err.message ? err.message : err);
+      }
+    });
+    return mathQueue;
   }
 
   function initToggles() {
@@ -388,17 +431,20 @@
         if (!prompt || !hint || !solution) {
           return;
         }
-        prompt.innerHTML = variant.prompt;
-        hint.innerHTML = variant.hint;
-        solution.innerHTML = variant.solution;
-        card.setAttribute("data-variant", variant.key);
-        Array.prototype.forEach.call(card.querySelectorAll(".toggle[aria-controls]"), function (toggle) {
-          var panel = document.getElementById(toggle.getAttribute("aria-controls"));
-          if (panel) {
-            setToggle(toggle, panel, false);
-          }
+        mathJaxReady().then(function () {
+          clearMath([prompt, hint, solution]);
+          prompt.innerHTML = variant.prompt;
+          hint.innerHTML = variant.hint;
+          solution.innerHTML = variant.solution;
+          card.setAttribute("data-variant", variant.key);
+          Array.prototype.forEach.call(card.querySelectorAll(".toggle[aria-controls]"), function (toggle) {
+            var panel = document.getElementById(toggle.getAttribute("aria-controls"));
+            if (panel) {
+              setToggle(toggle, panel, false);
+            }
+          });
+          return typesetMath([card]);
         });
-        typesetMath(card);
       });
     });
   }
@@ -464,7 +510,7 @@
   }
 
   function start() {
-    typesetMath();
+    initEmbedOpen();
     initToggles();
     initPractice();
     initDiagnostic();
