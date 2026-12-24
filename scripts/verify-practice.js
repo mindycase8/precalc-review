@@ -1,26 +1,51 @@
 /* Independent checks for every practice generator.
    Run: node scripts/verify-practice.js
-   Requires katex@0.16.11 (npm install katex@0.16.11). */
+   Requires mathjax-full@3 (npm install mathjax-full@3). */
 const fs = require("fs");
 const path = require("path");
 const gen = require("../js/generators.js");
 
-function loadKatex() {
+function loadMathJax() {
   const candidates = [
-    "katex",
-    "/tmp/katex-check/node_modules/katex"
+    "mathjax-full/js/mathjax.js",
+    "/tmp/mathjax-check/node_modules/mathjax-full/js/mathjax.js"
   ];
+  let mathjax;
+  let TeX;
+  let CHTML;
+  let liteAdaptor;
+  let RegisterHTMLHandler;
+  let AllPackages;
   for (let i = 0; i < candidates.length; i++) {
+    const base = candidates[i].replace(/\/mathjax\.js$/, "");
     try {
-      return require(candidates[i]);
+      mathjax = require(candidates[i]).mathjax;
+      TeX = require(base + "/input/tex.js").TeX;
+      CHTML = require(base + "/output/chtml.js").CHTML;
+      liteAdaptor = require(base + "/adaptors/liteAdaptor.js").liteAdaptor;
+      RegisterHTMLHandler = require(base + "/handlers/html.js").RegisterHTMLHandler;
+      AllPackages = require(base + "/input/tex/AllPackages.js").AllPackages;
+      break;
     } catch (err) {
-      /* try the next location */
+      mathjax = null;
     }
   }
-  throw new Error("Install katex@0.16.11 before running this script.");
+  if (!mathjax) {
+    throw new Error("Install mathjax-full@3 before running this script.");
+  }
+  const adaptor = liteAdaptor();
+  RegisterHTMLHandler(adaptor);
+  const tex = new TeX({ packages: AllPackages, formatError: function (_jax, err) { throw err; } });
+  const chtml = new CHTML();
+  const html = mathjax.document("", { InputJax: tex, OutputJax: chtml });
+  return {
+    render: function (fragment, display) {
+      html.convert(fragment, { display: !!display, end: Infinity });
+    }
+  };
 }
 
-const katex = loadKatex();
+const mathjax = loadMathJax();
 const ROUNDS = 60;
 let rendered = 0;
 let checked = 0;
@@ -59,10 +84,10 @@ function inspect(id, variant) {
   if (/\+\s*0(?!\d)|-\s*0(?!\d)/.test(decoded)) fail(id, "zero term");
   mathFragments(blob).forEach(function (fragment) {
     try {
-      katex.renderToString(fragment, { throwOnError: true, strict: "ignore", trust: false });
+      mathjax.render(fragment, false);
       rendered += 1;
     } catch (err) {
-      fail(id, "KaTeX: " + err.message + " in " + fragment.slice(0, 120));
+      fail(id, "MathJax: " + err.message + " in " + fragment.slice(0, 120));
     }
   });
   verifyMath(id, variant);
@@ -407,4 +432,4 @@ if (failures.length) {
   process.exit(1);
 }
 
-console.log("Checked " + checked + " problems, rendered " + rendered + " KaTeX fragments, " + gen.ids.length + " generators × " + ROUNDS + ".");
+console.log("Checked " + checked + " problems, rendered " + rendered + " MathJax fragments, " + gen.ids.length + " generators × " + ROUNDS + ".");

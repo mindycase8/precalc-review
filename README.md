@@ -4,7 +4,7 @@ A static review site for Moorpark College calculus students. Calculus 1 readines
 
 The published address is [https://mindycase8.github.io/precalc-review/](https://mindycase8.github.io/precalc-review/).
 
-The site is plain HTML, CSS, and JavaScript. There is no build step and no bundler. GitHub Pages serves the files in this repository from the root of the `main` branch. Math is typeset in the browser with [KaTeX](https://katex.org/) from a CDN.
+The site is plain HTML, CSS, and JavaScript. There is no build step and no bundler. GitHub Pages serves the files in this repository from the root of the `main` branch. Math is typeset in the browser with [MathJax v3](https://docs.mathjax.org/en/v3.2/) from a CDN, with Assistive MathML, semantic enrichment, speech, and the keyboard explorer enabled.
 
 Students do not log in. The diagnostic scores in the browser tab and is cleared on refresh or reset. The site does not use analytics, cookies, or a database.
 
@@ -22,7 +22,7 @@ After the first deploy finishes, the hub is at `https://mindycase8.github.io/pre
 2. Click the pencil icon (**Edit this file**).
 3. Change the wording or the math, then commit directly to `main`. Pages rebuilds from that commit.
 
-Use these delimiters so KaTeX can find the math:
+Use these delimiters so MathJax can find the math:
 
 - Inline: `\(` ... `\)`
 - Display: `\[` ... `\]`
@@ -36,7 +36,7 @@ JavaScript behavior (math rendering, hint toggles, practice problem generators, 
 Open [canvas-embeds.html](canvas-embeds.html) for a copy button on each iframe. The short version:
 
 1. In Canvas, edit the page and switch the Rich Content Editor to HTML view with the `</>` button.
-2. Paste an iframe whose `src` ends in `?embed=1`. That query hides this site’s header and footer inside Canvas.
+2. Paste a snippet whose iframe `src` ends in `?embed=1`. That query hides this site’s header and footer inside Canvas. Each snippet also includes an **Open … in a new tab** link above the iframe.
 3. Return to the visual editor and save.
 4. If the frame is too short or too tall, change the `height` value (in pixels) in the snippet.
 
@@ -64,7 +64,8 @@ Then open `http://localhost:8080/` and `http://localhost:8080/?embed=1`.
 | `calc1/lines-limits-prep.html` | Lines, rates of change, and limits prep |
 | `canvas-embeds.html` | Canvas iframe snippets |
 | `css/styles.css` | Shared layout, including embed mode |
-| `js/site.js` | Math rendering, toggles, diagnostic, copy buttons, practice refresh |
+| `js/mathjax-config.js` | MathJax v3 accessibility configuration |
+| `js/site.js` | Math rendering, toggles, diagnostic, copy buttons, practice refresh, embed new-tab links |
 | `js/generators.js` | Client-side practice problem generators |
 
 A `.nojekyll` file is included so GitHub Pages serves the files as they are, without running Jekyll.
